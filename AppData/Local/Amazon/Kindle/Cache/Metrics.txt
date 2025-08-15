@@ -1,0 +1,4 @@
+64251:250212:073020 Mazama: C Application:MZMA_AppExit:
+64251:250212:072913 Mazama: I CSynchronizationManager:LaunchSyncSucceeded:Timer=2146:
+64251:250212:072913 Mazama: I CSendMetricsCommand:SendMetricsCommand:BatchCount=0,Success=1:
+64251:250212:072912 Mazama: I CProcessTodoAnnotationsCommand:ProcessTodoAnnotationsSuccess:

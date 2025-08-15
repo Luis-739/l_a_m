@@ -1,0 +1,221 @@
+Log started 02/04/2025 at 01:59:22
+Preferred installation mode : unattended
+Trying to init installer in mode unattended
+Mode unattended successfully initialized
+adskPrintConfigParameters build_mode: Release
+adskPrintConfigParameters bit_width: x64
+adskPrintConfigParameters prefix: 
+adskPrintConfigParameters extractFiles: 0
+adskPrintConfigParameters autoKill: 1
+adskPrintConfigParameters UPI2: {C9DEBFD3-72D9-3A3F-8733-EE2AB4290F0D}
+adskPrintConfigParameters base_install_dir #2: 
+adskPrintConfigParameters installdir: 
+adskSetInstallerPath install base_install_dir: C:\Program Files\Autodesk\AdskIdentityManager
+adskSetInstallerPath installdir: C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0
+adskSetInstallerPath project.windowsSoftwareRegistryPrefix: 
+Setting variable tmp_directory_list from cmd /c dir /AD /B "C:\Program Files\Autodesk\AdskIdentityManager"
+Script exit code: 1
+
+Script output:
+ 
+
+Script stderr:
+ No se encuentra el archivo
+
+Error al ejecutar cmd /c dir /AD /B "C:\Program Files\Autodesk\AdskIdentityManager" : No se encuentra el archivo
+Top Installed version 0.0.0.0
+Setting variable tmp_directory_list from cmd /c dir /AD /B "C:\Program Files\Autodesk\AdskIdentityManager"
+Script exit code: 1
+
+Script output:
+ 
+
+Script stderr:
+ No se encuentra el archivo
+
+Error al ejecutar cmd /c dir /AD /B "C:\Program Files\Autodesk\AdskIdentityManager" : No se encuentra el archivo
+Top Installed version 0.0.0.0
+Old version 0.0.0.0
+Preparándose para Instalar
+Preparándose para Instalar
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0
+Descomprimiendo ficheros
+Ya existe el directorio: C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0
+Descomprimiendo ficheros
+Ya existe el directorio: C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\cs-CZ
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\de-DE
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\en-US
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\es-ES
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\fr-FR
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\font
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\image
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\style
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\scripts
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\tests
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\hu-HU
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\it-IT
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\ja-JP
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\ko-KR
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\pl-PL
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\platforms
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\plugins
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\plugins\imageformats
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\pt-BR
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\pt-PT
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\ru-RU
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\SSOPlugin
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\SSOPlugin\Current
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\SSOPlugin\Current(WoW64)
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\zh-CN
+Creando el directorio C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\zh-TW
+Descomprimiendo ficheros
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdIDSDKLog.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdskProxyManager.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\Qt5WinExtras.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\UPICA.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\vcruntime140.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\vcruntime140_1.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\WebView2Loader.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\font\Artifakt Element Bold.woff
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\font\Artifakt Element Regular.woff
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\font\Artifakt Element Semi Bold.woff
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\plugins\imageformats\qgif.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\plugins\imageformats\qico.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\SSOPlugin\Current\AdIDSDKLog.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\SSOPlugin\Current(WoW64)\AdIDSDKLog.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdskIdentityManager.ico
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\msvcp140_1.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\senddmp.exe.config
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\cs-CZ\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\en-US\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\es-ES\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\fr-FR\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\style\style.css
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\hu-HU\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\ja-JP\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\ko-KR\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\pl-PL\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\ru-RU\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdpSDK.config
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdpSDKGlobal.config
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdSkIdentityManager.config
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdskIdentityManagerInstall.config
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\IdSDKVersionCompatibility.config
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\IDServicesConfigs.config
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\SSOClient.config
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\IDServicesConfigs-Federal.config
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\environment_commercial.bat
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\environment_federal_us.bat
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\de-DE\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\sign_in.html
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\image\close.svg
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\image\icon.svg
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\image\logo.svg
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\cs-CZ.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\de-DE.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\en-US.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\es-ES.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\fr-FR.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\hu-HU.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\it-IT.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\ja-JP.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\ko-KR.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\nl-NL.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\pl-PL.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\pt-BR.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\pt-PT.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\ru-RU.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\zh-CN.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\lang\zh-TW.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\scripts\language.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\scripts\utility.js
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\it-IT\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\pt-BR\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\pt-PT\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\zh-CN\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\zh-TW\senddmp.resources.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\IdServices.logconfig
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdskIdentityManager.upiconfig
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\ADPClientService.exe
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdpSDKCore.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdpSDKUI.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdpSDKUtil.exe
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdpSDKWrapper.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdskIdentityManager.exe
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\AdSSOServices.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\cer_core.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\IdServicesCore.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\libcrypto-1_1-x64.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\libssl-1_1-x64.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\log4cplusU_Ad_2.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\Microsoft.Diagnostics.Runtime.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\msvcp140.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\Qt5Core.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\Qt5Gui.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\Qt5Widgets.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\senddmp.exe
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\sqlite3.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\UPI.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\html\assets\image\background.png
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\platforms\qwindows.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\plugins\imageformats\qjpeg.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\SSOPlugin\Current\IdSDKPlugin.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\SSOPlugin\Current\log4cplusU_Ad_2.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\SSOPlugin\Current(WoW64)\IdSDKPlugin.dll
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\SSOPlugin\Current(WoW64)\log4cplusU_Ad_2.dll
+Ya existe el directorio: C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0
+Descomprimiendo ficheros
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\IdIPCServer.dll
+Ya existe el directorio: C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0
+Descomprimiendo ficheros
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\custom_uninstall.exe
+Ya existe el directorio: C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0
+Descomprimiendo ficheros
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\vcredist_x64.exe
+Ya existe el directorio: C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0
+Descomprimiendo ficheros
+Extrayendo C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0\MicrosoftEdgeWebview2Setup.exe
+Setting variable install_guid from cmd /c powershell -Command [guid]::NewGuid().ToString(); [Environment]::Exit($LASTEXITCODE)
+Script exit code: 0
+
+Script output:
+ ba18feb0-4a4c-4a31-98f9-c23470ff4def
+
+Script stderr:
+ 
+
+Create link to installer version folder
+Executing cmd  /c mklink /D "C:\Program Files\Autodesk\AdskIdentityManager\Current" "C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0"
+Script exit code: 0
+
+Script output:
+ v¡nculo simb¢lico creado para C:\Program Files\Autodesk\AdskIdentityManager\Current <<===>> C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0
+
+Script stderr:
+ 
+
+Creando el desinstalador
+Creando el desinstalador 25% 
+Creando el desinstalador 50% 
+Creando el desinstalador 75% 
+Creando el desinstalador 100% 
+Instalación completada
+VC 2015-2019 x64 Redist installed on the system. Version=14.29.30156.0
+Instalando dependencias...
+Executing C:\Program Files\Autodesk\AdskIdentityManager\1.10.4.0/vcredist_x64.exe /q /norestart
+Script exit code: 0
+
+Script output:
+ 
+
+Script stderr:
+ 
+
+WebView2 already installed on the system, skipping installation.
+Log finished 02/04/2025 at 02:00:01
+Exiting with code 0

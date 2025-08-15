@@ -1,0 +1,521 @@
+2025-02-04T00:57:01.011 [Bootstrap: 2456, single] [Bootstrap INFO] ======================== Start Bootstrap ========================
+2025-02-04T00:57:01.171 [Bootstrap: 2456, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   ====================================== 
+2025-02-04T00:57:01.171 [Bootstrap: 2456, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]    
+2025-02-04T00:57:01.171 [Bootstrap: 2456, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   Setup starting... 
+2025-02-04T00:57:01.171 [Bootstrap: 2456, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   version:  1.27.0.4 
+2025-02-04T00:57:01.172 [Bootstrap: 2456, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]    
+2025-02-04T00:57:01.172 [Bootstrap: 2456, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   ====================================== 
+2025-02-04T00:57:01.173 [Bootstrap: 2456, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   silent mode: off 
+2025-02-04T00:57:01.277 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   ==> OS Language found is [ es-MX ]. 
+2025-02-04T00:57:01.279 [Bootstrap: 2456, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: D:\AutoCAD_2023_English_Win_64bit\ODIS\strings.xml 
+2025-02-04T00:57:01.308 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Loading es-MX strings. 
+2025-02-04T00:57:01.308 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Language not found in string.xml 
+2025-02-04T00:57:01.308 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Default to en-US strings. 
+2025-02-04T00:57:01.376 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::initdata ]   Initialize data 
+2025-02-04T00:57:01.376 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::initJson ]   ==> Load and parse bootstrap.json 
+2025-02-04T00:57:01.551 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::initCmdL ]   ==> Load and parse command line 
+2025-02-04T00:57:01.551 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> Load and parse environment 
+2025-02-04T00:57:01.551 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> ODIS_ALLOWUPDATE:  undefined 
+2025-02-04T00:57:01.551 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::validate ]   ==> Validate data 
+2025-02-04T00:57:01.551 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::validate ]     ==> Data 
+2025-02-04T00:57:01.551 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::validate ]         - UPI2 id:              {73A78CE1-E03A-3415-826E-91A699E39B17} 
+2025-02-04T00:57:01.551 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::validate ]         - Environment:          prd 
+2025-02-04T00:57:01.551 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::validate ]         - State:                live 
+2025-02-04T00:57:01.551 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::validate ]         - Serial Number:         
+2025-02-04T00:57:01.551 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::validate ]         - Product Key:           
+2025-02-04T00:57:01.552 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::validate ]         - Static ODIS version:  1.27.0.548 
+2025-02-04T00:57:01.552 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::validate ]         - Path to odisver.xml:  C:\ProgramData\Autodesk\ODIS\ 
+2025-02-04T00:57:01.552 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::validate ]         - Hide EULA:            false 
+2025-02-04T00:57:01.552 [Bootstrap: 2456, single] [Bootstrap INFO] [ BSData::validate ]         - Trial:                false 
+2025-02-04T00:57:01.559 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ D:\AutoCAD_2023_English_Win_64bit\setup.xml ]. 
+2025-02-04T00:57:01.559 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ D:\AutoCAD_2023_English_Win_64bit\setup.xml ] exists. 
+2025-02-04T00:57:01.559 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ D:\AutoCAD_2023_English_Win_64bit\ODIS\AdODIS-installer.exe ]. 
+2025-02-04T00:57:01.559 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ D:\AutoCAD_2023_English_Win_64bit\ODIS\AdODIS-installer.exe ] exists. 
+2025-02-04T00:57:01.559 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ D:\AutoCAD_2023_English_Win_64bit\ODIS\odisver.xml ]. 
+2025-02-04T00:57:01.560 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ D:\AutoCAD_2023_English_Win_64bit\ODIS\odisver.xml ] exists. 
+2025-02-04T00:57:01.560 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-04T00:57:01.560 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- Executing local media installation 
+2025-02-04T00:57:01.560 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-04T00:57:01.560 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   selectODIS 
+2025-02-04T00:57:01.560 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   prodEnv: 1 , noUpdate flag: 0 , NoUpdateBypass flag: 0 
+2025-02-04T00:57:01.560 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   ==> bEnableODISUpdate:  1 
+2025-02-04T00:57:01.560 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   Check for installed version of ODIS. 
+2025-02-04T00:57:01.561 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   ==> installedOdisVerFile=[ C:\ProgramData\Autodesk\ODIS\odisver.xml ] 
+2025-02-04T00:57:01.561 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\ProgramData\Autodesk\ODIS\odisver.xml ]. 
+2025-02-04T00:57:01.561 [Bootstrap: 2456, single] [Bootstrap WARN] [ BS_Setup::DetectFile ]   File, [ C:\ProgramData\Autodesk\ODIS\odisver.xml ] does not exist. 
+2025-02-04T00:57:01.561 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryMediaODIS ]   Check if ODIS can be launched by local media. 
+2025-02-04T00:57:01.561 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ D:\AutoCAD_2023_English_Win_64bit\ODIS\AdODIS-installer.exe ]. 
+2025-02-04T00:57:01.561 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ D:\AutoCAD_2023_English_Win_64bit\ODIS\AdODIS-installer.exe ] exists. 
+2025-02-04T00:57:01.561 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ==> Local Media ODIS version is  1.27.0.548 
+2025-02-04T00:57:01.561 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ==> Update ODIS with local media version:  1.27.0.548 
+2025-02-04T00:57:01.562 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ODIS is to be launched from local media: D:\AutoCAD_2023_English_Win_64bit\ODIS\ 
+2025-02-04T00:57:01.562 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ==> ODIS can be launched by local media. 
+2025-02-04T00:57:01.562 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryOnlineODIS ]   Check online for latest version of ODIS ( Environment: prd , State: live ) 
+2025-02-04T00:57:01.587 [Bootstrap: 2456, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Sending a HTTP POST request to url: https://compsvc.delivery.autodesk.com/compsvc/componentService/component/latest/v1 
+2025-02-04T00:57:01.588 [Bootstrap: 2456, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Generating headers for POST request. 
+2025-02-04T00:57:01.955 [Bootstrap: 2456, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Response Code Received: 200 
+2025-02-04T00:57:01.956 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ RestClient::GetUpi2 ]   component service response: {"upi2":"{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}","buildNumber":"1.44.0.502"} 
+2025-02-04T00:57:01.956 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::tryOnlineODIS ]   ==> Online ODIS version is  1.44.0.502 
+2025-02-04T00:57:01.956 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::tryOnlineODIS ]   ==> Update ODIS with online version:  1.44.0.502 
+2025-02-04T00:57:01.956 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::tryOnlineODIS ]   ODIS is to be launched from online build: 1.44.0.502 
+2025-02-04T00:57:01.956 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::resolveManifest ]   resolveManifest 
+2025-02-04T00:57:01.956 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ D:\AutoCAD_2023_English_Win_64bit\setup.xml ]. 
+2025-02-04T00:57:01.957 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ D:\AutoCAD_2023_English_Win_64bit\setup.xml ] exists. 
+2025-02-04T00:57:01.970 [Bootstrap: 2456, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: D:\AutoCAD_2023_English_Win_64bit\setup.xml 
+2025-02-04T00:57:02.010 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::CheckAnalyticsDisabled ]   CONFIG JSON: File not found:  D:\AutoCAD_2023_English_Win_64bit\SetupRes\configuration.json 
+2025-02-04T00:57:02.297 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"b5ce7db0-5827-4504-94b5-8e322cb269ca","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_meta":{"bootstrap_json":"upi2:{73A78CE1-E03A-3415-826E-91A699E39B17}"###"signature:HUTwWTxysp/VUKUUAi7xciI6pHPwP/lLO5cmwvGO2/8="###"state:live"###"env:prd"###"prodLang:en-US"###"url:https://dds.autodesk.com"###"odisver:1.27.0.548"},"product_meta":{"odis_session_id":"b5ce7db0-5827-4504-94b5-8e322cb269ca","odis_events_category":"Bootstrap","installation_id":"1029262d-1cc9-431c-ad43-1b3e517cdd26","target_product_name":"Autodesk AutoCAD 2023 - English","target_product_line_name":"ACD","target_product_id":"{73A78CE1-E03A-3415-826E-91A699E39B17}","target_product_release_id":"2023"}} 
+2025-02-04T00:57:02.314 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::downloadDDA ]   downloadDDA 
+2025-02-04T00:57:02.314 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::downloadAndUnzipManifest ]   downloadAndUnzipManifest: upi2: {ACFF5B80-34D7-3E08-A65A-7F275931C8C6} env: prd 
+2025-02-04T00:57:02.314 [Bootstrap: 2456, single] [Bootstrap INFO] [ BS_Setup::downloadFile ]   downloadFile: https://manifest.delivery.autodesk.com/manifest/manifestService/manifestDownload/v1/{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}?access_id=C1396DD9DD2B5B972BD3B7F378AFD&version=1.0&nonce=1234&timestamp=123456&signature=K/2Wac5L11nW4kfOuyQZIGobyMHBAG6b+7X7/56/NOY= 
+2025-02-04T00:57:03.775 [Bootstrap: 2456, single] [Bootstrap WARN] [] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe ] Subject:[ Autodesk, Inc ] Success 
+2025-02-04T00:57:03.775 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::ExecuteCommand ]   Signature validated successfully for [ D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe ] 
+2025-02-04T00:57:03.775 [Bootstrap: 2456, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Launching process:  "D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe" -u "https://manifest.delivery.autodesk.com/manifest/manifestService/manifestDownload/v1/{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}?access_id=C1396DD9DD2B5B972BD3B7F378AFD&version=1.0&nonce=1234&timestamp=123456&signature=K/2Wac5L11nW4kfOuyQZIGobyMHBAG6b+7X7/56/NOY=" -p "C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}.zip" --productname Bootstrap --productversion 1.27.0.4 
+2025-02-04T00:57:05.507 [Bootstrap: 2456, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Process completed. System exit code  0 Process exit code 0 
+2025-02-04T00:57:05.507 [Bootstrap: 2456, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Success 
+2025-02-04T00:57:05.507 [Bootstrap: 2456, single] [Bootstrap INFO] [ BS_Setup::downloadAndUnzipManifest ]   Manifest downloaded. [ C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}.zip ]. 
+2025-02-04T00:57:05.516 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ UnzipHandler::createFolder ]   Directory already exists 
+2025-02-04T00:57:05.516 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ UnzipHandler::createFolder ]   Directory already exists 
+2025-02-04T00:57:05.516 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ UnzipHandler::createFolder ]   Directory already exists 
+2025-02-04T00:57:05.517 [Bootstrap: 2456, single] [Bootstrap INFO] [ BS_Setup::downloadAndUnzipManifest ]   Files are extracted to [ C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6} ]. 
+2025-02-04T00:57:05.517 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::downloadDDA ]   Detecting file, [ C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}\setup.xml ]. 
+2025-02-04T00:57:05.518 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::downloadDDA ]   File, [ C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}\setup.xml ] exists. 
+2025-02-04T00:57:05.518 [Bootstrap: 2456, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}\setup.xml 
+2025-02-04T00:57:05.530 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::downloadDDA ]   OfflineTimeoutInterval =  540 
+2025-02-04T00:57:05.530 [Bootstrap: 2456, single] [Bootstrap INFO] [ BS_Setup::downloadFileToTemp ]   downloadFileToTemp: url: https://up1.autodesk.com/2020/AUTODESKINSTALLSERVICE/ACFF5B80-34D7-3E08-A65A-7F275931C8C6/AdODIS-installer.exe filename: AdODIS-installer.exe offlineTimeoutInterval: 540 
+2025-02-04T00:57:05.530 [Bootstrap: 2456, single] [Bootstrap INFO] [ BS_Setup::downloadFile ]   downloadFile: https://up1.autodesk.com/2020/AUTODESKINSTALLSERVICE/ACFF5B80-34D7-3E08-A65A-7F275931C8C6/AdODIS-installer.exe 
+2025-02-04T00:57:05.573 [Bootstrap: 2456, single] [Bootstrap WARN] [] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe ] Subject:[ Autodesk, Inc ] Success 
+2025-02-04T00:57:05.573 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ BS_Setup::ExecuteCommand ]   Signature validated successfully for [ D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe ] 
+2025-02-04T00:57:05.573 [Bootstrap: 2456, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Launching process:  "D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe" -u "https://up1.autodesk.com/2020/AUTODESKINSTALLSERVICE/ACFF5B80-34D7-3E08-A65A-7F275931C8C6/AdODIS-installer.exe" -p "C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685\AdODIS-installer.exe" --productname Bootstrap --productversion 1.27.0.4 --maxtime 540 
+2025-02-04T00:57:09.350 [Bootstrap: 2456, single] [Bootstrap FATAL] [ BootstrapFrame::OnWindowClose ]   User clicked X button to close installation 
+2025-02-04T00:57:09.352 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::cancelSetup ]   BS_ERROR_203 User cancelled the installation 
+2025-02-04T00:57:10.855 [Bootstrap: 2456, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Process completed. System exit code  0 Process exit code 0 
+2025-02-04T00:57:10.855 [Bootstrap: 2456, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Success 
+2025-02-04T00:57:10.855 [Bootstrap: 2456, single] [Bootstrap DEBUG] [ Autodesk::Setup::extractDDA ]   extractDDA 
+2025-02-04T00:57:10.855 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Setup::extractDDA ]   Cancellation happened, before extract 
+2025-02-04T00:57:10.857 [Bootstrap: 2456, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"b5ce7db0-5827-4504-94b5-8e322cb269ca","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_errors":{"BS_ERROR_311","BS_ERROR_203"},"operation_meta":{"bootstrap_error_code":"BS_ERROR_311, BS_ERROR_203","bootstrap_error_context":"odisver xml path does not exist###user cancelled installation","bootstrap_execution":"cancel","bootstrap_execution_time":"8.665615"},"product_meta":{"odis_session_id":"b5ce7db0-5827-4504-94b5-8e322cb269ca","odis_events_category":"Bootstrap","installation_id":"1029262d-1cc9-431c-ad43-1b3e517cdd26","target_product_name":"Autodesk AutoCAD 2023 - English","target_product_line_name":"ACD","target_product_id":"{73A78CE1-E03A-3415-826E-91A699E39B17}","target_product_release_id":"2023"}} 
+2025-02-04T00:57:11.228 [Bootstrap: 2456, single] [Bootstrap INFO] [ BootstrapApp::OnExit ]   Deleted Instance checker Successfully 
+2025-02-04T00:57:14.628 [Bootstrap: 5992, single] [Bootstrap INFO] ======================== Start Bootstrap ========================
+2025-02-04T00:57:14.654 [Bootstrap: 5992, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   ====================================== 
+2025-02-04T00:57:14.654 [Bootstrap: 5992, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]    
+2025-02-04T00:57:14.654 [Bootstrap: 5992, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   Setup starting... 
+2025-02-04T00:57:14.655 [Bootstrap: 5992, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   version:  1.27.0.4 
+2025-02-04T00:57:14.655 [Bootstrap: 5992, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]    
+2025-02-04T00:57:14.655 [Bootstrap: 5992, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   ====================================== 
+2025-02-04T00:57:14.655 [Bootstrap: 5992, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   silent mode: off 
+2025-02-04T00:57:14.663 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   ==> OS Language found is [ es-MX ]. 
+2025-02-04T00:57:14.663 [Bootstrap: 5992, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: D:\AutoCAD_2023_English_Win_64bit\ODIS\strings.xml 
+2025-02-04T00:57:14.664 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Loading es-MX strings. 
+2025-02-04T00:57:14.664 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Language not found in string.xml 
+2025-02-04T00:57:14.664 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Default to en-US strings. 
+2025-02-04T00:57:14.664 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::initdata ]   Initialize data 
+2025-02-04T00:57:14.664 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::initJson ]   ==> Load and parse bootstrap.json 
+2025-02-04T00:57:14.665 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::initCmdL ]   ==> Load and parse command line 
+2025-02-04T00:57:14.665 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> Load and parse environment 
+2025-02-04T00:57:14.665 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> ODIS_ALLOWUPDATE:  undefined 
+2025-02-04T00:57:14.665 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::validate ]   ==> Validate data 
+2025-02-04T00:57:14.666 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::validate ]     ==> Data 
+2025-02-04T00:57:14.666 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::validate ]         - UPI2 id:              {73A78CE1-E03A-3415-826E-91A699E39B17} 
+2025-02-04T00:57:14.666 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::validate ]         - Environment:          prd 
+2025-02-04T00:57:14.666 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::validate ]         - State:                live 
+2025-02-04T00:57:14.666 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::validate ]         - Serial Number:         
+2025-02-04T00:57:14.666 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::validate ]         - Product Key:           
+2025-02-04T00:57:14.666 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::validate ]         - Static ODIS version:  1.27.0.548 
+2025-02-04T00:57:14.666 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::validate ]         - Path to odisver.xml:  C:\ProgramData\Autodesk\ODIS\ 
+2025-02-04T00:57:14.666 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::validate ]         - Hide EULA:            false 
+2025-02-04T00:57:14.666 [Bootstrap: 5992, single] [Bootstrap INFO] [ BSData::validate ]         - Trial:                false 
+2025-02-04T00:57:14.666 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ D:\AutoCAD_2023_English_Win_64bit\setup.xml ]. 
+2025-02-04T00:57:14.667 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ D:\AutoCAD_2023_English_Win_64bit\setup.xml ] exists. 
+2025-02-04T00:57:14.667 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ D:\AutoCAD_2023_English_Win_64bit\ODIS\AdODIS-installer.exe ]. 
+2025-02-04T00:57:14.667 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ D:\AutoCAD_2023_English_Win_64bit\ODIS\AdODIS-installer.exe ] exists. 
+2025-02-04T00:57:14.667 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ D:\AutoCAD_2023_English_Win_64bit\ODIS\odisver.xml ]. 
+2025-02-04T00:57:14.667 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ D:\AutoCAD_2023_English_Win_64bit\ODIS\odisver.xml ] exists. 
+2025-02-04T00:57:14.667 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-04T00:57:14.667 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- Executing local media installation 
+2025-02-04T00:57:14.668 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-04T00:57:14.668 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   selectODIS 
+2025-02-04T00:57:14.668 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   prodEnv: 1 , noUpdate flag: 0 , NoUpdateBypass flag: 0 
+2025-02-04T00:57:14.668 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   ==> bEnableODISUpdate:  1 
+2025-02-04T00:57:14.668 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   Check for installed version of ODIS. 
+2025-02-04T00:57:14.668 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   ==> installedOdisVerFile=[ C:\ProgramData\Autodesk\ODIS\odisver.xml ] 
+2025-02-04T00:57:14.668 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\ProgramData\Autodesk\ODIS\odisver.xml ]. 
+2025-02-04T00:57:14.668 [Bootstrap: 5992, single] [Bootstrap WARN] [ BS_Setup::DetectFile ]   File, [ C:\ProgramData\Autodesk\ODIS\odisver.xml ] does not exist. 
+2025-02-04T00:57:14.668 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryMediaODIS ]   Check if ODIS can be launched by local media. 
+2025-02-04T00:57:14.669 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ D:\AutoCAD_2023_English_Win_64bit\ODIS\AdODIS-installer.exe ]. 
+2025-02-04T00:57:14.669 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ D:\AutoCAD_2023_English_Win_64bit\ODIS\AdODIS-installer.exe ] exists. 
+2025-02-04T00:57:14.669 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ==> Local Media ODIS version is  1.27.0.548 
+2025-02-04T00:57:14.669 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ==> Update ODIS with local media version:  1.27.0.548 
+2025-02-04T00:57:14.669 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ODIS is to be launched from local media: D:\AutoCAD_2023_English_Win_64bit\ODIS\ 
+2025-02-04T00:57:14.669 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ==> ODIS can be launched by local media. 
+2025-02-04T00:57:14.669 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryOnlineODIS ]   Check online for latest version of ODIS ( Environment: prd , State: live ) 
+2025-02-04T00:57:14.669 [Bootstrap: 5992, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Sending a HTTP POST request to url: https://compsvc.delivery.autodesk.com/compsvc/componentService/component/latest/v1 
+2025-02-04T00:57:14.670 [Bootstrap: 5992, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Generating headers for POST request. 
+2025-02-04T00:57:14.958 [Bootstrap: 5992, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Response Code Received: 200 
+2025-02-04T00:57:14.958 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ RestClient::GetUpi2 ]   component service response: {"upi2":"{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}","buildNumber":"1.44.0.502"}$ 
+2025-02-04T00:57:14.958 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::tryOnlineODIS ]   ==> Online ODIS version is  1.44.0.502 
+2025-02-04T00:57:14.958 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::tryOnlineODIS ]   ==> Update ODIS with online version:  1.44.0.502 
+2025-02-04T00:57:14.959 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::tryOnlineODIS ]   ODIS is to be launched from online build: 1.44.0.502 
+2025-02-04T00:57:14.959 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::resolveManifest ]   resolveManifest 
+2025-02-04T00:57:14.959 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ D:\AutoCAD_2023_English_Win_64bit\setup.xml ]. 
+2025-02-04T00:57:14.959 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ D:\AutoCAD_2023_English_Win_64bit\setup.xml ] exists. 
+2025-02-04T00:57:14.959 [Bootstrap: 5992, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: D:\AutoCAD_2023_English_Win_64bit\setup.xml 
+2025-02-04T00:57:14.960 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::CheckAnalyticsDisabled ]   CONFIG JSON: File not found:  D:\AutoCAD_2023_English_Win_64bit\SetupRes\configuration.json 
+2025-02-04T00:57:14.968 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"979e0530-6303-4b69-8fbc-cf736a231349","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_meta":{"bootstrap_json":"upi2:{73A78CE1-E03A-3415-826E-91A699E39B17}"###"signature:HUTwWTxysp/VUKUUAi7xciI6pHPwP/lLO5cmwvGO2/8="###"state:live"###"env:prd"###"prodLang:en-US"###"url:https://dds.autodesk.com"###"odisver:1.27.0.548"},"product_meta":{"odis_session_id":"979e0530-6303-4b69-8fbc-cf736a231349","odis_events_category":"Bootstrap","installation_id":"9b4d4e05-3539-4033-834f-a786b7248039","target_product_name":"Autodesk AutoCAD 2023 - English","target_product_line_name":"ACD","target_product_id":"{73A78CE1-E03A-3415-826E-91A699E39B17}","target_product_release_id":"2023"}} 
+2025-02-04T00:57:14.983 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::downloadDDA ]   downloadDDA 
+2025-02-04T00:57:14.983 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::downloadAndUnzipManifest ]   downloadAndUnzipManifest: upi2: {ACFF5B80-34D7-3E08-A65A-7F275931C8C6} env: prd 
+2025-02-04T00:57:14.983 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::downloadFile ]   downloadFile: https://manifest.delivery.autodesk.com/manifest/manifestService/manifestDownload/v1/{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}?access_id=C1396DD9DD2B5B972BD3B7F378AFD&version=1.0&nonce=1234&timestamp=123456&signature=K/2Wac5L11nW4kfOuyQZIGobyMHBAG6b+7X7/56/NOY= 
+2025-02-04T00:57:14.985 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::downloadFile ]   specific download directory fullpath, [ C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}  removed. Number of files removed = [ 3 ]. 
+2025-02-04T00:57:15.064 [Bootstrap: 5992, single] [Bootstrap WARN] [] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe ] Subject:[ Autodesk, Inc ] Success 
+2025-02-04T00:57:15.064 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::ExecuteCommand ]   Signature validated successfully for [ D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe ] 
+2025-02-04T00:57:15.065 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Launching process:  "D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe" -u "https://manifest.delivery.autodesk.com/manifest/manifestService/manifestDownload/v1/{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}?access_id=C1396DD9DD2B5B972BD3B7F378AFD&version=1.0&nonce=1234&timestamp=123456&signature=K/2Wac5L11nW4kfOuyQZIGobyMHBAG6b+7X7/56/NOY=" -p "C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}.zip" --productname Bootstrap --productversion 1.27.0.4 
+2025-02-04T00:57:16.452 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Process completed. System exit code  0 Process exit code 0 
+2025-02-04T00:57:16.453 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Success 
+2025-02-04T00:57:16.453 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::downloadAndUnzipManifest ]   Manifest downloaded. [ C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}.zip ]. 
+2025-02-04T00:57:16.467 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ UnzipHandler::createFolder ]   Directory already exists 
+2025-02-04T00:57:16.468 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ UnzipHandler::createFolder ]   Directory already exists 
+2025-02-04T00:57:16.468 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ UnzipHandler::createFolder ]   Directory already exists 
+2025-02-04T00:57:16.469 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::downloadAndUnzipManifest ]   Files are extracted to [ C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6} ]. 
+2025-02-04T00:57:16.469 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::downloadDDA ]   Detecting file, [ C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}\setup.xml ]. 
+2025-02-04T00:57:16.469 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::downloadDDA ]   File, [ C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}\setup.xml ] exists. 
+2025-02-04T00:57:16.469 [Bootstrap: 5992, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: C:\Autodesk\WI\{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}\setup.xml 
+2025-02-04T00:57:16.470 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::downloadDDA ]   OfflineTimeoutInterval =  540 
+2025-02-04T00:57:16.471 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::downloadFileToTemp ]   downloadFileToTemp: url: https://up1.autodesk.com/2020/AUTODESKINSTALLSERVICE/ACFF5B80-34D7-3E08-A65A-7F275931C8C6/AdODIS-installer.exe filename: AdODIS-installer.exe offlineTimeoutInterval: 540 
+2025-02-04T00:57:16.471 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::downloadFile ]   downloadFile: https://up1.autodesk.com/2020/AUTODESKINSTALLSERVICE/ACFF5B80-34D7-3E08-A65A-7F275931C8C6/AdODIS-installer.exe 
+2025-02-04T00:57:16.503 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::downloadFile ]   specific download directory fullpath, [ C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685  removed. Number of files removed = [ 3 ]. 
+2025-02-04T00:57:16.544 [Bootstrap: 5992, single] [Bootstrap WARN] [] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe ] Subject:[ Autodesk, Inc ] Success 
+2025-02-04T00:57:16.544 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::ExecuteCommand ]   Signature validated successfully for [ D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe ] 
+2025-02-04T00:57:16.545 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Launching process:  "D:\AutoCAD_2023_English_Win_64bit\ODIS\DownloadManager.exe" -u "https://up1.autodesk.com/2020/AUTODESKINSTALLSERVICE/ACFF5B80-34D7-3E08-A65A-7F275931C8C6/AdODIS-installer.exe" -p "C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685\AdODIS-installer.exe" --productname Bootstrap --productversion 1.27.0.4 --maxtime 540 
+2025-02-04T00:57:21.701 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Process completed. System exit code  0 Process exit code 0 
+2025-02-04T00:57:21.701 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Success 
+2025-02-04T00:57:21.702 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ Autodesk::Setup::extractDDA ]   extractDDA 
+2025-02-04T00:57:21.702 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::extractDDA ]   Copying  C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685\AdODIS-installer.exe  to  C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685\ODIS\AdODIS-installer.exe 
+2025-02-04T00:57:25.405 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::extractDDA ]   Extracting DDA 
+2025-02-04T00:57:27.415 [Bootstrap: 5992, single] [Bootstrap WARN] [] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685\AdODIS-installer.exe ] Subject:[ Autodesk, Inc ] Success 
+2025-02-04T00:57:27.415 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::ExecuteCommand ]   Signature validated successfully for [ C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685\AdODIS-installer.exe ] 
+2025-02-04T00:57:27.415 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Launching process:  "C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685\AdODIS-installer.exe" --mode unattended --prefix "C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685" --xmlFilePath "C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685" --useService 0 
+2025-02-04T00:58:02.803 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Process completed. System exit code  0 Process exit code 0 
+2025-02-04T00:58:02.803 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Success 
+2025-02-04T00:58:02.810 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::runDDA ]   DDA will be launched by online (ie., from the temp directory). 
+2025-02-04T00:58:02.810 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"979e0530-6303-4b69-8fbc-cf736a231349","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_meta":{"bootstrap_chosen_odis_version":"1.44.0.502","bootstrap_install_source":"online","bootstrap_media_odis_version":"1.27.0.548","bootstrap_online_odis_version":"1.44.0.502"},"product_meta":{"odis_session_id":"979e0530-6303-4b69-8fbc-cf736a231349","odis_events_category":"Bootstrap","installation_id":"9b4d4e05-3539-4033-834f-a786b7248039","target_product_name":"Autodesk AutoCAD 2023 - English","target_product_line_name":"ACD","target_product_id":"{73A78CE1-E03A-3415-826E-91A699E39B17}","target_product_release_id":"2023"}} 
+2025-02-04T00:58:02.812 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Setup::runDDA ]   Launching DDA 
+2025-02-04T00:58:02.962 [Bootstrap: 5992, single] [Bootstrap WARN] [] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+2025-02-04T00:58:02.962 [Bootstrap: 5992, single] [Bootstrap DEBUG] [ BS_Setup::ExecuteCommand ]   Signature validated successfully for [ C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685\Installer.exe ] 
+2025-02-04T00:58:02.962 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Set working directory: C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685 
+2025-02-04T00:58:02.964 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"979e0530-6303-4b69-8fbc-cf736a231349","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_meta":{"bootstrap_props":"--install_mode install --manifest D:\AutoCAD_2023_English_Win_64bit\setup.xml --manifest_xsd %TEMP%\download_dest\15945792850613725685\SetupRes\manifest.xsd --url_root https://dds.autodesk.com --installation_id 9b4d4e05-3539-4033-834f-a786b7248039 --install_source D:\AutoCAD_2023_English_Win_64bit --offline_mode --trigger_point local --installer_version 1.44.0.502"},"product_meta":{"odis_session_id":"979e0530-6303-4b69-8fbc-cf736a231349","odis_events_category":"Bootstrap","installation_id":"9b4d4e05-3539-4033-834f-a786b7248039","target_product_name":"Autodesk AutoCAD 2023 - English","target_product_line_name":"ACD","target_product_id":"{73A78CE1-E03A-3415-826E-91A699E39B17}","target_product_release_id":"2023"}} 
+2025-02-04T00:58:02.964 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Launching process:  C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685\Installer.exe --install_mode install --manifest D:\AutoCAD_2023_English_Win_64bit\setup.xml --manifest_xsd C:\Users\l_a_m\AppData\Local\Temp\download_dest\15945792850613725685\SetupRes\manifest.xsd --url_root https://dds.autodesk.com --installation_id 9b4d4e05-3539-4033-834f-a786b7248039 --install_source D:\AutoCAD_2023_English_Win_64bit --offline_mode --trigger_point local --installer_version 1.44.0.502 
+2025-02-04T01:07:19.848 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Process completed. System exit code  0 Process exit code 0 
+2025-02-04T01:07:19.879 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Restore working directory: D:\AutoCAD_2023_English_Win_64bit 
+2025-02-04T01:07:19.879 [Bootstrap: 5992, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Success 
+2025-02-04T01:07:19.907 [Bootstrap: 5992, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"979e0530-6303-4b69-8fbc-cf736a231349","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_errors":{"BS_ERROR_311"},"operation_meta":{"bootstrap_error_code":"BS_ERROR_311","bootstrap_error_context":"odisver xml path does not exist","bootstrap_execution":"fail","bootstrap_execution_time":"48.189629"},"product_meta":{"odis_session_id":"979e0530-6303-4b69-8fbc-cf736a231349","odis_events_category":"Bootstrap","installation_id":"9b4d4e05-3539-4033-834f-a786b7248039","target_product_name":"Autodesk AutoCAD 2023 - English","target_product_line_name":"ACD","target_product_id":"{73A78CE1-E03A-3415-826E-91A699E39B17}","target_product_release_id":"2023"}} 
+2025-02-04T01:07:19.984 [Bootstrap: 5992, single] [Bootstrap INFO] [ BootstrapApp::OnExit ]   Deleted Instance checker Successfully 
+2025-02-08T17:20:27.790 [Bootstrap: 11528, single] [Bootstrap INFO] ======================== Start Bootstrap ========================
+2025-02-08T17:20:27.802 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   ====================================== 
+2025-02-08T17:20:27.803 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]    
+2025-02-08T17:20:27.803 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   Autodesk ODIS Bootstrap 
+2025-02-08T17:20:27.803 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   version:  1.37.2.6 
+2025-02-08T17:20:27.803 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]    
+2025-02-08T17:20:27.803 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   ====================================== 
+2025-02-08T17:20:27.803 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupApp::Init ]   Autodesk::Bootstrap::SetupApp::Init 
+2025-02-08T17:20:27.804 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupGuiApp::PreInit ]   Autodesk::Bootstrap::SetupGuiApp::PreInit 
+2025-02-08T17:20:27.849 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   Setup starting... 
+2025-02-08T17:20:27.849 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   silent mode: off 
+2025-02-08T17:20:27.858 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   ==> OS Language found is [ es-MX ]. 
+2025-02-08T17:20:27.859 [Bootstrap: 11528, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\ODIS\strings.xml 
+2025-02-08T17:20:27.859 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Loading es-MX strings. 
+2025-02-08T17:20:27.860 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Language not found in string.xml 
+2025-02-08T17:20:27.860 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Default to en-US strings. 
+2025-02-08T17:20:27.860 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::initdata ]   Initialize data 
+2025-02-08T17:20:27.860 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::initJson ]   ==> Load and parse bootstrap.json 
+2025-02-08T17:20:27.862 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::initCmdL ]   ==> Load and parse command line 
+2025-02-08T17:20:27.862 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> Load and parse environment 
+2025-02-08T17:20:27.862 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> ODIS_ALLOWUPDATE:  undefined 
+2025-02-08T17:20:27.862 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::validate ]   ==> Validate data 
+2025-02-08T17:20:27.862 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::validate ]     ==> Data 
+2025-02-08T17:20:27.863 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::validate ]         - UPI2 id:              {B0C7C531-7513-3604-A5E9-51EAE2517EFC} 
+2025-02-08T17:20:27.863 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::validate ]         - Environment:          prd 
+2025-02-08T17:20:27.863 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::validate ]         - State:                live 
+2025-02-08T17:20:27.863 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::validate ]         - Serial Number:         
+2025-02-08T17:20:27.863 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::validate ]         - Product Key:           
+2025-02-08T17:20:27.863 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::validate ]         - Static ODIS version:  1.37.2.32 
+2025-02-08T17:20:27.863 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::validate ]         - Path to odisver.xml:  C:\ProgramData\Autodesk\ODIS\ 
+2025-02-08T17:20:27.863 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::validate ]         - Hide EULA:            false 
+2025-02-08T17:20:27.863 [Bootstrap: 11528, single] [Bootstrap INFO] [ BSData::validate ]         - Trial:                false 
+2025-02-08T17:20:27.863 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\setup.xml ]. 
+2025-02-08T17:20:27.864 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\setup.xml ] exists. 
+2025-02-08T17:20:27.864 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\ODIS\AdODIS-installer.exe ]. 
+2025-02-08T17:20:27.864 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\ODIS\AdODIS-installer.exe ] exists. 
+2025-02-08T17:20:27.864 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\ODIS\odisver.xml ]. 
+2025-02-08T17:20:27.864 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\ODIS\odisver.xml ] exists. 
+2025-02-08T17:20:27.864 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-08T17:20:27.865 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- Executing local media installation 
+2025-02-08T17:20:27.865 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-08T17:20:27.865 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   selectODIS 
+2025-02-08T17:20:27.865 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   prodEnv: 1 , noUpdate flag: 0 , NoUpdateBypass flag: 0 
+2025-02-08T17:20:27.865 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   ==> bEnableODISUpdate:  1 
+2025-02-08T17:20:27.865 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   Check for installed version of ODIS. 
+2025-02-08T17:20:27.865 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   ==> installedOdisVerFile=[ C:\ProgramData\Autodesk\ODIS\odisver.xml ] 
+2025-02-08T17:20:27.865 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\ProgramData\Autodesk\ODIS\odisver.xml ]. 
+2025-02-08T17:20:27.876 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\ProgramData\Autodesk\ODIS\odisver.xml ] exists. 
+2025-02-08T17:20:27.877 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::ReadDdaverXmlFile ]   ReadDdaverXmlFile C:\ProgramData\Autodesk\ODIS\odisver.xml 
+2025-02-08T17:20:27.877 [Bootstrap: 11528, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: C:\ProgramData\Autodesk\ODIS\odisver.xml 
+2025-02-08T17:20:27.901 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ]. 
+2025-02-08T17:20:27.901 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ] exists. 
+2025-02-08T17:20:27.901 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Setup::tryInstalledODIS ]   ==> Installed version of ODIS is  2.12.0.118 
+2025-02-08T17:20:27.901 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Setup::tryInstalledODIS ]   ODIS is to be launched from installed DDA: 2.12.0.118 C:\Program Files\Autodesk\AdODIS\V1 
+2025-02-08T17:20:27.901 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Setup::tryInstalledODIS ]   ODIS is installed. 
+2025-02-08T17:20:27.902 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryMediaODIS ]   Check if ODIS can be launched by local media. 
+2025-02-08T17:20:27.902 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\ODIS\AdODIS-installer.exe ]. 
+2025-02-08T17:20:27.902 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\ODIS\AdODIS-installer.exe ] exists. 
+2025-02-08T17:20:27.902 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ==> Local Media ODIS version is  1.37.2.32 
+2025-02-08T17:20:27.902 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryOnlineODIS ]   Check online for latest version of ODIS ( Environment: prd , State: live ) 
+2025-02-08T17:20:27.902 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ RestClient::SendPOSTRequest ]   Executing POST request to https://compsvc.delivery.autodesk.com/compsvc/componentService/component/latest/v1 with request body:  {"cnonce":"nonce","state":"live","timestamp":"123456","upgradeCode":"{BEC01EA1-3942-3A39-9863-47536D7CDEB1}"} 
+2025-02-08T17:20:27.902 [Bootstrap: 11528, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Sending a HTTP POST request to url: https://compsvc.delivery.autodesk.com/compsvc/componentService/component/latest/v1 
+2025-02-08T17:20:27.903 [Bootstrap: 11528, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Generating headers for POST request. 
+2025-02-08T17:20:33.989 [Bootstrap: 11528, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Error: CURL Error Code : 6 . 
+2025-02-08T17:20:33.989 [Bootstrap: 11528, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  AdHttpLibException thrown with error code: 1006 . 
+2025-02-08T17:20:33.989 [Bootstrap: 11528, single] [Bootstrap WARN] [ RestClient::SendPOSTRequest ]   SendPOSTRequest failed. Error code: 1006  
+2025-02-08T17:20:33.989 [Bootstrap: 11528, single] [Bootstrap ERROR] [ Autodesk::Setup::tryOnlineODIS ]   ERROR! Calling latest component API failed. 
+2025-02-08T17:20:33.989 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Setup::resolveManifest ]   resolveManifest 
+2025-02-08T17:20:33.989 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\setup.xml ]. 
+2025-02-08T17:20:33.990 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\setup.xml ] exists. 
+2025-02-08T17:20:33.990 [Bootstrap: 11528, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\setup.xml 
+2025-02-08T17:20:33.990 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::CheckAnalyticsDisabled ]   CONFIG JSON: File not found:  C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\SetupRes\configuration.json 
+2025-02-08T17:20:34.057 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"174ad935-02e1-423c-a43a-ca826c2bdd87","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_meta":{"bootstrap_json":"upi2:{B0C7C531-7513-3604-A5E9-51EAE2517EFC}"###"signature:FaFCjbAvkBRPaIlUT+jdulvfj1GS4751vGEn5LRokYU="###"state:live"###"env:prd"###"prodLang:en-US"###"url:https://dds.autodesk.com"###"odisver:1.37.2.32"},"product_meta":{"odis_session_id":"174ad935-02e1-423c-a43a-ca826c2bdd87","odis_events_category":"Bootstrap","installation_id":"cc116cba-57de-4093-9332-0e1d9a78e48e","target_product_name":"Autodesk AutoCAD 2024 - Español (Spanish)","target_product_line_name":"ACD","target_product_id":"{B0C7C531-7513-3604-A5E9-51EAE2517EFC}","target_product_release_id":"2024"}} 
+2025-02-08T17:20:34.057 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupGuiApp::PostInit ]   Autodesk::Bootstrap::SetupGuiApp::PostInit 
+2025-02-08T17:20:34.058 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupGuiApp::OnRun ]   Autodesk::Bootstrap::SetupGuiApp::OnRun 
+2025-02-08T17:20:34.059 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Setup::runDDA ]   DDA will be launched by the installed DDA. 
+2025-02-08T17:20:34.059 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"174ad935-02e1-423c-a43a-ca826c2bdd87","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_meta":{"bootstrap_chosen_odis_version":"2.12.0.118","bootstrap_install_source":"installed","bootstrap_installed_odis_version":"2.12.0.118","bootstrap_media_odis_version":"1.37.2.32","bootstrap_online_odis_version":""},"product_meta":{"odis_session_id":"174ad935-02e1-423c-a43a-ca826c2bdd87","odis_events_category":"Bootstrap","installation_id":"cc116cba-57de-4093-9332-0e1d9a78e48e","target_product_name":"Autodesk AutoCAD 2024 - Español (Spanish)","target_product_line_name":"ACD","target_product_id":"{B0C7C531-7513-3604-A5E9-51EAE2517EFC}","target_product_release_id":"2024"}} 
+2025-02-08T17:20:34.060 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Setup::runDDA ]   Launching DDA 
+2025-02-08T17:20:34.297 [Bootstrap: 11528, single] [Bootstrap WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+2025-02-08T17:20:34.297 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ BS_Setup::ExecuteCommandHelper ]   Signature validated successfully for [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ] 
+2025-02-08T17:20:34.297 [Bootstrap: 11528, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommandHelper ]   Set working directory: C:\Program Files\Autodesk\AdODIS\V1 
+2025-02-08T17:20:34.299 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"174ad935-02e1-423c-a43a-ca826c2bdd87","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_meta":{"bootstrap_props":"--install_mode install --manifest C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\setup.xml --manifest_xsd C:\Program Files\Autodesk\AdODIS\V1\SetupRes\manifest.xsd --url_root https://dds.autodesk.com --installation_id cc116cba-57de-4093-9332-0e1d9a78e48e --analytics_id P8fo/AGAkmpr6xKMq2Uq6wXgGLM= --download_id {F32C03EB-3922-4739-B61E-7F189346AD0D} --portal_session_id 72D052C31B63D7A4C8C02B0948A02C2A493EFFE162D5D5FDA55D254EE24E3C1B14F4A55758142ADD3FDE4D53B55E32E4 --install_type StandAloneInstall --install_source C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm --offline_mode --trigger_point local --installer_version 2.12.0.118"},"product_meta":{"odis_session_id":"174ad935-02e1-423c-a43a-ca826c2bdd87","odis_events_category":"Bootstrap","installation_id":"cc116cba-57de-4093-9332-0e1d9a78e48e","target_product_name":"Autodesk AutoCAD 2024 - Español (Spanish)","target_product_line_name":"ACD","target_product_id":"{B0C7C531-7513-3604-A5E9-51EAE2517EFC}","target_product_release_id":"2024"}} 
+2025-02-08T17:20:34.299 [Bootstrap: 11528, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Launching process:  C:\Program Files\Autodesk\AdODIS\V1\Installer.exe --install_mode install --manifest C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\setup.xml --manifest_xsd C:\Program Files\Autodesk\AdODIS\V1\SetupRes\manifest.xsd --url_root https://dds.autodesk.com --installation_id cc116cba-57de-4093-9332-0e1d9a78e48e --analytics_id P8fo/AGAkmpr6xKMq2Uq6wXgGLM= --download_id {F32C03EB-3922-4739-B61E-7F189346AD0D} --portal_session_id 72D052C31B63D7A4C8C02B0948A02C2A493EFFE162D5D5FDA55D254EE24E3C1B14F4A55758142ADD3FDE4D53B55E32E4 --install_type StandAloneInstall --install_source C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm --offline_mode --trigger_point local --installer_version 2.12.0.118 
+2025-02-08T17:24:20.294 [Bootstrap: 11528, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Process completed. System exit code  0 Process exit code 1073807364 
+2025-02-08T17:24:20.294 [Bootstrap: 11528, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Restore working directory: F:\Respaldo\29 marzo 2024\Descargas\Cursos\Matriceria\Programas\Autocad\Autocad 2024\AutoCAD.2024_Spanish_64bit 
+2025-02-08T17:24:20.294 [Bootstrap: 11528, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Success 
+2025-02-08T17:24:20.294 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupGuiApp::OnExit ]   Autodesk::Bootstrap::SetupGuiApp::OnExit 
+2025-02-08T17:24:20.294 [Bootstrap: 11528, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupApp::Exit ]   Autodesk::Bootstrap::SetupApp::Exit 
+2025-02-08T17:24:20.295 [Bootstrap: 11528, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"174ad935-02e1-423c-a43a-ca826c2bdd87","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_errors":{"BS_ERROR_318","BS_ERROR_706"},"operation_meta":{"bootstrap_error_code":"BS_ERROR_318, BS_ERROR_706","bootstrap_error_context":"failed to call latest component API###process completed with non-zero exit code: 1073807364","bootstrap_execution":"fail","bootstrap_execution_time":"6.256935"},"product_meta":{"odis_session_id":"174ad935-02e1-423c-a43a-ca826c2bdd87","odis_events_category":"Bootstrap","installation_id":"cc116cba-57de-4093-9332-0e1d9a78e48e","target_product_name":"Autodesk AutoCAD 2024 - Español (Spanish)","target_product_line_name":"ACD","target_product_id":"{B0C7C531-7513-3604-A5E9-51EAE2517EFC}","target_product_release_id":"2024"}} 
+2025-02-08T23:58:12.538 [Bootstrap: 14020, single] [Bootstrap INFO] ======================== Start Bootstrap ========================
+2025-02-08T23:58:12.617 [Bootstrap: 14020, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   ====================================== 
+2025-02-08T23:58:12.617 [Bootstrap: 14020, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]    
+2025-02-08T23:58:12.617 [Bootstrap: 14020, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   Setup starting... 
+2025-02-08T23:58:12.617 [Bootstrap: 14020, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   version:  1.17.0.3 
+2025-02-08T23:58:12.617 [Bootstrap: 14020, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]    
+2025-02-08T23:58:12.617 [Bootstrap: 14020, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   ====================================== 
+2025-02-08T23:58:12.626 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   ==> OS Language found is [ es-MX ]. 
+2025-02-08T23:58:12.626 [Bootstrap: 14020, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\ODIS\strings.xml 
+2025-02-08T23:58:12.628 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Loading es-MX strings. 
+2025-02-08T23:58:12.628 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Language not found in string.xml 
+2025-02-08T23:58:12.628 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Default to en-US strings. 
+2025-02-08T23:58:12.628 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::initdata ]   Initialize data 
+2025-02-08T23:58:12.628 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::initJson ]   ==> Load and parse bootstrap.json 
+2025-02-08T23:58:12.630 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::initCmdL ]   ==> Load and parse command line 
+2025-02-08T23:58:12.630 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> Load and parse environment 
+2025-02-08T23:58:12.630 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> ODIS_ALLOWUPDATE:  undefined 
+2025-02-08T23:58:12.630 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::validate ]   ==> Validate data 
+2025-02-08T23:58:12.630 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::validate ]     ==> Data 
+2025-02-08T23:58:12.630 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::validate ]         - UPI2 id:              {97F96290-2B03-36D0-8DFA-E53BD1ECEE2E} 
+2025-02-08T23:58:12.630 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::validate ]         - Environment:          prd 
+2025-02-08T23:58:12.630 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::validate ]         - Serial Number:         
+2025-02-08T23:58:12.631 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::validate ]         - Product Key:           
+2025-02-08T23:58:12.631 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::validate ]         - Static ODIS version:  1.17.0.22 
+2025-02-08T23:58:12.631 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::validate ]         - Path to odisver.xml:  C:\ProgramData\Autodesk\ODIS\ 
+2025-02-08T23:58:12.631 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::validate ]         - Hide EULA:            false 
+2025-02-08T23:58:12.631 [Bootstrap: 14020, single] [Bootstrap INFO] [ BSData::validate ]         - Trial:                false 
+2025-02-08T23:58:12.631 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\setup.xml ]. 
+2025-02-08T23:58:12.631 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\setup.xml ] exists. 
+2025-02-08T23:58:12.631 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\ODIS\AdODIS-installer.exe ]. 
+2025-02-08T23:58:12.632 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\ODIS\AdODIS-installer.exe ] exists. 
+2025-02-08T23:58:12.632 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\ODIS\odisver.xml ]. 
+2025-02-08T23:58:12.632 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\ODIS\odisver.xml ] exists. 
+2025-02-08T23:58:12.632 [Bootstrap: 14020, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-08T23:58:12.632 [Bootstrap: 14020, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- Executing local media installation 
+2025-02-08T23:58:12.632 [Bootstrap: 14020, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-08T23:58:12.632 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   selectODIS 
+2025-02-08T23:58:12.632 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   prodEnv: 1 , noUpdate flag: 0 , NoUpdateBypass flag: 0 
+2025-02-08T23:58:12.632 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   ==> bEnableODISUpdate:  1 
+2025-02-08T23:58:12.632 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   Check for installed version of ODIS. 
+2025-02-08T23:58:12.633 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   ==> installedOdisVerFile=[ C:\ProgramData\Autodesk\ODIS\odisver.xml ] 
+2025-02-08T23:58:12.633 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\ProgramData\Autodesk\ODIS\odisver.xml ]. 
+2025-02-08T23:58:12.633 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\ProgramData\Autodesk\ODIS\odisver.xml ] exists. 
+2025-02-08T23:58:12.633 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::ReadDdaverXmlFile ]   ReadDdaverXmlFile C:\ProgramData\Autodesk\ODIS\odisver.xml 
+2025-02-08T23:58:12.633 [Bootstrap: 14020, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: C:\ProgramData\Autodesk\ODIS\odisver.xml 
+2025-02-08T23:58:12.641 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ]. 
+2025-02-08T23:58:12.641 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ] exists. 
+2025-02-08T23:58:12.641 [Bootstrap: 14020, single] [Bootstrap INFO] [ Autodesk::Setup::tryInstalledODIS ]   ==> Installed version of ODIS is  2.12.0.118 
+2025-02-08T23:58:12.641 [Bootstrap: 14020, single] [Bootstrap INFO] [ Autodesk::Setup::tryInstalledODIS ]   ODIS is to be launched from installed DDA: 2.12.0.118 C:\Program Files\Autodesk\AdODIS\V1 
+2025-02-08T23:58:12.642 [Bootstrap: 14020, single] [Bootstrap INFO] [ Autodesk::Setup::tryInstalledODIS ]   ODIS is installed. 
+2025-02-08T23:58:12.642 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryMediaODIS ]   Check if ODIS can be launched by local media. 
+2025-02-08T23:58:12.642 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\ODIS\AdODIS-installer.exe ]. 
+2025-02-08T23:58:12.642 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\ODIS\AdODIS-installer.exe ] exists. 
+2025-02-08T23:58:12.642 [Bootstrap: 14020, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ==> Local Media ODIS version is  1.17.0.22 
+2025-02-08T23:58:12.642 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryOnlineODIS ]   Check online for latest version of ODIS 
+2025-02-08T23:58:12.642 [Bootstrap: 14020, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Sending a HTTP POST request to url: https://compsvc.delivery.autodesk.com/compsvc/componentService/component/latest/v1 
+2025-02-08T23:58:12.645 [Bootstrap: 14020, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Generating headers for POST request. 
+2025-02-08T23:58:18.710 [Bootstrap: 14020, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Error: CURL Error Code : 6 . 
+2025-02-08T23:58:18.714 [Bootstrap: 14020, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  AdHttpLibException thrown with error code: 1006 . 
+2025-02-08T23:58:18.715 [Bootstrap: 14020, single] [Bootstrap WARN] [ RestClient::GetUpi2 ]   GetUpi2.SendHttpPostRequest failed. Error code: 3  
+2025-02-08T23:58:18.715 [Bootstrap: 14020, single] [Bootstrap ERROR] [ Autodesk::Setup::tryOnlineODIS ]   ERROR! Calling latest component API failed. 
+2025-02-08T23:58:18.716 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ Autodesk::Setup::resolveManifest ]   resolveManifest 
+2025-02-08T23:58:18.716 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\setup.xml ]. 
+2025-02-08T23:58:18.716 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\setup.xml ] exists. 
+2025-02-08T23:58:18.725 [Bootstrap: 14020, single] [Bootstrap INFO] [ Autodesk::Setup::runDDA ]   DDA will be launched by the installed DDA. 
+2025-02-08T23:58:18.725 [Bootstrap: 14020, single] [Bootstrap INFO] [ Autodesk::Setup::runDDA ]   Launching DDA 
+2025-02-08T23:58:19.102 [Bootstrap: 14020, single] [Bootstrap DEBUG] [ BS_Setup::ExecuteCommand ]   Signature validated successfully for [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ] 
+2025-02-08T23:58:19.102 [Bootstrap: 14020, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Set working directory: C:\Program Files\Autodesk\AdODIS\V1 
+2025-02-08T23:58:19.102 [Bootstrap: 14020, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Launching process:  "C:\Program Files\Autodesk\AdODIS\V1\Installer.exe --install_mode install --manifest C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm\setup.xml --manifest_xsd C:\Program Files\Autodesk\AdODIS\V1\SetupRes\manifest.xsd --url_root https://dds.autodesk.com --install_source C:\Autodesk\Inventor_Pro_2022_Spanish_Win_64bit_Dlm --offline_mode --trigger_point local --installer_version 2.12.0.118" 
+2025-02-09T00:15:41.164 [Bootstrap: 14020, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Process completed. System exit code  0 Process exit code 0 
+2025-02-09T00:15:41.164 [Bootstrap: 14020, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Restore working directory: F:\Respaldo\29 marzo 2024\Descargas\Cursos\Matriceria\Programas\Inventor\Inventor.Pro.2022_Spanish_64bit 
+2025-02-09T00:15:41.164 [Bootstrap: 14020, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Success 
+2025-02-09T00:15:41.165 [Bootstrap: 14020, single] [Bootstrap INFO] [ BootstrapApp::OnExit ]   Deleted Instance checker Successfully 
+2025-02-09T19:04:57.557 [Bootstrap: 13632, single] [Bootstrap INFO] ======================== Start Bootstrap ========================
+2025-02-09T19:04:57.558 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   ====================================== 
+2025-02-09T19:04:57.558 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]    
+2025-02-09T19:04:57.558 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   Autodesk ODIS Bootstrap 
+2025-02-09T19:04:57.559 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   version:  1.30.0.5 
+2025-02-09T19:04:57.559 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]    
+2025-02-09T19:04:57.559 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   ====================================== 
+2025-02-09T19:04:57.559 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupApp::Init ]   Autodesk::Bootstrap::SetupApp::Init 
+2025-02-09T19:04:57.559 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupGuiApp::PreInit ]   Autodesk::Bootstrap::SetupGuiApp::PreInit 
+2025-02-09T19:04:57.616 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   Setup starting... 
+2025-02-09T19:04:57.616 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::SetupApp::Init ]   silent mode: off 
+2025-02-09T19:04:57.629 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   ==> OS Language found is [ es-MX ]. 
+2025-02-09T19:04:57.630 [Bootstrap: 13632, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\ODIS\strings.xml 
+2025-02-09T19:04:57.631 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Loading es-MX strings. 
+2025-02-09T19:04:57.631 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Language not found in string.xml 
+2025-02-09T19:04:57.632 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Default to en-US strings. 
+2025-02-09T19:04:57.632 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::initdata ]   Initialize data 
+2025-02-09T19:04:57.632 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::initJson ]   ==> Load and parse bootstrap.json 
+2025-02-09T19:04:57.633 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::initCmdL ]   ==> Load and parse command line 
+2025-02-09T19:04:57.634 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> Load and parse environment 
+2025-02-09T19:04:57.634 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> ODIS_ALLOWUPDATE:  undefined 
+2025-02-09T19:04:57.634 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::validate ]   ==> Validate data 
+2025-02-09T19:04:57.634 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::validate ]     ==> Data 
+2025-02-09T19:04:57.634 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::validate ]         - UPI2 id:              {DA66134E-803F-32C7-AB31-F1167D447C1B} 
+2025-02-09T19:04:57.634 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::validate ]         - Environment:          prd 
+2025-02-09T19:04:57.634 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::validate ]         - State:                live 
+2025-02-09T19:04:57.634 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::validate ]         - Serial Number:         
+2025-02-09T19:04:57.634 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::validate ]         - Product Key:           
+2025-02-09T19:04:57.635 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::validate ]         - Static ODIS version:  1.30.0.516 
+2025-02-09T19:04:57.635 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::validate ]         - Path to odisver.xml:  C:\ProgramData\Autodesk\ODIS\ 
+2025-02-09T19:04:57.635 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::validate ]         - Hide EULA:            false 
+2025-02-09T19:04:57.636 [Bootstrap: 13632, single] [Bootstrap INFO] [ BSData::validate ]         - Trial:                false 
+2025-02-09T19:04:57.636 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\setup.xml ]. 
+2025-02-09T19:04:57.638 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\setup.xml ] exists. 
+2025-02-09T19:04:57.638 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\ODIS\AdODIS-installer.exe ]. 
+2025-02-09T19:04:57.638 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\ODIS\AdODIS-installer.exe ] exists. 
+2025-02-09T19:04:57.638 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\ODIS\odisver.xml ]. 
+2025-02-09T19:04:57.639 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\ODIS\odisver.xml ] exists. 
+2025-02-09T19:04:57.639 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-09T19:04:57.639 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- Executing local media installation 
+2025-02-09T19:04:57.639 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-09T19:04:57.639 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   selectODIS 
+2025-02-09T19:04:57.639 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   prodEnv: 1 , noUpdate flag: 0 , NoUpdateBypass flag: 0 
+2025-02-09T19:04:57.640 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   ==> bEnableODISUpdate:  1 
+2025-02-09T19:04:57.640 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   Check for installed version of ODIS. 
+2025-02-09T19:04:57.640 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   ==> installedOdisVerFile=[ C:\ProgramData\Autodesk\ODIS\odisver.xml ] 
+2025-02-09T19:04:57.640 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\ProgramData\Autodesk\ODIS\odisver.xml ]. 
+2025-02-09T19:04:57.640 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\ProgramData\Autodesk\ODIS\odisver.xml ] exists. 
+2025-02-09T19:04:57.641 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::ReadDdaverXmlFile ]   ReadDdaverXmlFile C:\ProgramData\Autodesk\ODIS\odisver.xml 
+2025-02-09T19:04:57.641 [Bootstrap: 13632, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: C:\ProgramData\Autodesk\ODIS\odisver.xml 
+2025-02-09T19:04:57.649 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ]. 
+2025-02-09T19:04:57.649 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ] exists. 
+2025-02-09T19:04:57.650 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Setup::tryInstalledODIS ]   ==> Installed version of ODIS is  2.12.0.118 
+2025-02-09T19:04:57.650 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Setup::tryInstalledODIS ]   ODIS is to be launched from installed DDA: 2.12.0.118 C:\Program Files\Autodesk\AdODIS\V1 
+2025-02-09T19:04:57.650 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Setup::tryInstalledODIS ]   ODIS is installed. 
+2025-02-09T19:04:57.650 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryMediaODIS ]   Check if ODIS can be launched by local media. 
+2025-02-09T19:04:57.650 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\ODIS\AdODIS-installer.exe ]. 
+2025-02-09T19:04:57.650 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\ODIS\AdODIS-installer.exe ] exists. 
+2025-02-09T19:04:57.651 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ==> Local Media ODIS version is  1.30.0.516 
+2025-02-09T19:04:57.651 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryOnlineODIS ]   Check online for latest version of ODIS ( Environment: prd , State: live ) 
+2025-02-09T19:04:57.651 [Bootstrap: 13632, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Sending a HTTP POST request to url: https://compsvc.delivery.autodesk.com/compsvc/componentService/component/latest/v1 
+2025-02-09T19:04:57.656 [Bootstrap: 13632, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Generating headers for POST request. 
+2025-02-09T19:04:57.990 [Bootstrap: 13632, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Response Code Received: 200 
+2025-02-09T19:04:57.991 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ RestClient::GetUpi2 ]   component service response: {"upi2":"{ACFF5B80-34D7-3E08-A65A-7F275931C8C6}","buildNumber":"1.44.0.502"} 
+2025-02-09T19:04:57.992 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Setup::tryOnlineODIS ]   ==> Online ODIS version is  1.44.0.502 
+2025-02-09T19:04:57.992 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Setup::resolveManifest ]   resolveManifest 
+2025-02-09T19:04:57.992 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\setup.xml ]. 
+2025-02-09T19:04:57.993 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\setup.xml ] exists. 
+2025-02-09T19:04:57.993 [Bootstrap: 13632, single] [Bootstrap WARN] [ BS_Setup::OpenXmlFile ]   OpenXmlFile: C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\setup.xml 
+2025-02-09T19:04:57.995 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::CheckAnalyticsDisabled ]   CONFIG JSON: File not found:  C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\SetupRes\configuration.json 
+2025-02-09T19:04:58.132 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"e5426bc7-52b5-4803-845e-506603a7848b","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_meta":{"bootstrap_json":"upi2:{DA66134E-803F-32C7-AB31-F1167D447C1B}"###"signature:Urs1UGbHFobRNXSAz4RRlUj6rIFcQvLrizz2S2+zTYQ="###"state:live"###"env:prd"###"prodLang:en-US"###"url:https://dds.autodesk.com"###"odisver:1.30.0.516"},"product_meta":{"odis_session_id":"e5426bc7-52b5-4803-845e-506603a7848b","odis_events_category":"Bootstrap","installation_id":"d47d3903-3092-4e4f-851d-ec94f8a58519","target_product_name":"Autodesk Maya 2023","target_product_line_name":"MAYA","target_product_id":"{DA66134E-803F-32C7-AB31-F1167D447C1B}","target_product_release_id":"2023"}} 
+2025-02-09T19:04:58.133 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupGuiApp::PostInit ]   Autodesk::Bootstrap::SetupGuiApp::PostInit 
+2025-02-09T19:04:58.133 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupGuiApp::OnRun ]   Autodesk::Bootstrap::SetupGuiApp::OnRun 
+2025-02-09T19:04:58.139 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Setup::runDDA ]   DDA will be launched by the installed DDA. 
+2025-02-09T19:04:58.139 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"e5426bc7-52b5-4803-845e-506603a7848b","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_meta":{"bootstrap_chosen_odis_version":"2.12.0.118","bootstrap_install_source":"installed","bootstrap_installed_odis_version":"2.12.0.118","bootstrap_media_odis_version":"1.30.0.516","bootstrap_online_odis_version":"1.44.0.502"},"product_meta":{"odis_session_id":"e5426bc7-52b5-4803-845e-506603a7848b","odis_events_category":"Bootstrap","installation_id":"d47d3903-3092-4e4f-851d-ec94f8a58519","target_product_name":"Autodesk Maya 2023","target_product_line_name":"MAYA","target_product_id":"{DA66134E-803F-32C7-AB31-F1167D447C1B}","target_product_release_id":"2023"}} 
+2025-02-09T19:04:58.140 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Setup::runDDA ]   Launching DDA 
+2025-02-09T19:04:58.701 [Bootstrap: 13632, single] [Bootstrap WARN] [] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+2025-02-09T19:04:58.702 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ BS_Setup::ExecuteCommand ]   Signature validated successfully for [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ] 
+2025-02-09T19:04:58.702 [Bootstrap: 13632, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Set working directory: C:\Program Files\Autodesk\AdODIS\V1 
+2025-02-09T19:04:58.705 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"e5426bc7-52b5-4803-845e-506603a7848b","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_meta":{"bootstrap_props":"--install_mode install --manifest C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\setup.xml --manifest_xsd C:\Program Files\Autodesk\AdODIS\V1\SetupRes\manifest.xsd --url_root https://dds.autodesk.com --installation_id d47d3903-3092-4e4f-851d-ec94f8a58519 --install_source C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm --offline_mode --trigger_point local --installer_version 2.12.0.118"},"product_meta":{"odis_session_id":"e5426bc7-52b5-4803-845e-506603a7848b","odis_events_category":"Bootstrap","installation_id":"d47d3903-3092-4e4f-851d-ec94f8a58519","target_product_name":"Autodesk Maya 2023","target_product_line_name":"MAYA","target_product_id":"{DA66134E-803F-32C7-AB31-F1167D447C1B}","target_product_release_id":"2023"}} 
+2025-02-09T19:04:58.706 [Bootstrap: 13632, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Launching process:  C:\Program Files\Autodesk\AdODIS\V1\Installer.exe --install_mode install --manifest C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm\setup.xml --manifest_xsd C:\Program Files\Autodesk\AdODIS\V1\SetupRes\manifest.xsd --url_root https://dds.autodesk.com --installation_id d47d3903-3092-4e4f-851d-ec94f8a58519 --install_source C:\Autodesk\Autodesk_Maya_2023_3_Update_Windows_64bit_dlm --offline_mode --trigger_point local --installer_version 2.12.0.118 
+2025-02-09T19:15:37.692 [Bootstrap: 13632, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Process completed. System exit code  0 Process exit code 0 
+2025-02-09T19:15:37.692 [Bootstrap: 13632, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Restore working directory: F:\Respaldo\29 marzo 2024\Descargas\Cursos\Autocad licencia vitalicia CADMASTER\Instalador de programas\Otros programas de autodesk\Maya 2023 programa\Maya.2023.3_ML_64bit 
+2025-02-09T19:15:37.694 [Bootstrap: 13632, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Success 
+2025-02-09T19:15:37.694 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupGuiApp::OnExit ]   Autodesk::Bootstrap::SetupGuiApp::OnExit 
+2025-02-09T19:15:37.695 [Bootstrap: 13632, single] [Bootstrap DEBUG] [ Autodesk::Bootstrap::SetupApp::Exit ]   Autodesk::Bootstrap::SetupApp::Exit 
+2025-02-09T19:15:37.705 [Bootstrap: 13632, single] [Bootstrap INFO] [ Autodesk::Bootstrap::AnalyticsManager::TrackAdpEvent ]   TrackEvent data:  {"operationId":"e5426bc7-52b5-4803-845e-506603a7848b","operationStage":"BOOTSTRAP","operationStatus":"OP_ENDED","operationType":"install","operation_meta":{"bootstrap_execution":"success","bootstrap_execution_time":"0.581401"},"product_meta":{"odis_session_id":"e5426bc7-52b5-4803-845e-506603a7848b","odis_events_category":"Bootstrap","installation_id":"d47d3903-3092-4e4f-851d-ec94f8a58519","target_product_name":"Autodesk Maya 2023","target_product_line_name":"MAYA","target_product_id":"{DA66134E-803F-32C7-AB31-F1167D447C1B}","target_product_release_id":"2023"}} 
+2025-02-09T19:15:37.861 [Bootstrap: 13632, single] [Bootstrap INFO] [ wWinMain ]   Bootstrap exit code: 0 
+2025-02-10T01:31:32.693 [Bootstrap: 5132, single] [Bootstrap INFO] ======================== Start Bootstrap ========================
+2025-02-10T01:31:32.732 [Bootstrap: 5132, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   ====================================== 
+2025-02-10T01:31:32.732 [Bootstrap: 5132, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]    
+2025-02-10T01:31:32.733 [Bootstrap: 5132, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   Setup starting... 
+2025-02-10T01:31:32.733 [Bootstrap: 5132, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   version:  1.16.0.6 
+2025-02-10T01:31:32.733 [Bootstrap: 5132, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]    
+2025-02-10T01:31:32.733 [Bootstrap: 5132, single] [Bootstrap INFO] [ BootstrapApp::OnInit ]   ====================================== 
+2025-02-10T01:31:32.741 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   ==> OS Language found is [ es-MX ]. 
+2025-02-10T01:31:32.752 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Loading es-MX strings. 
+2025-02-10T01:31:32.752 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Language not found in string.xml 
+2025-02-10T01:31:32.753 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSStrings::loadStrings ]   Default to en-US strings. 
+2025-02-10T01:31:32.753 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::initdata ]   Initialize data 
+2025-02-10T01:31:32.753 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::initJson ]   ==> Load and parse bootstrap.json 
+2025-02-10T01:31:32.763 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::initCmdL ]   ==> Load and parse command line 
+2025-02-10T01:31:32.763 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> Load and parse environment 
+2025-02-10T01:31:32.763 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::initEnvV ]   ==> ODIS_ALLOWUPDATE:  undefined 
+2025-02-10T01:31:32.763 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::validate ]   ==> Validate data 
+2025-02-10T01:31:32.763 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::validate ]     ==> Data 
+2025-02-10T01:31:32.763 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::validate ]         - UPI2 id:              {9D725D29-4BE6-3ED9-A585-F4D5E20CECEE} 
+2025-02-10T01:31:32.763 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::validate ]         - Environment:          prd 
+2025-02-10T01:31:32.763 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::validate ]         - Serial Number:         
+2025-02-10T01:31:32.763 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::validate ]         - Product Key:           
+2025-02-10T01:31:32.763 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::validate ]         - Static ODIS version:  1.16.0.31 
+2025-02-10T01:31:32.764 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::validate ]         - Path to odisver.xml:  C:\ProgramData\Autodesk\ODIS\ 
+2025-02-10T01:31:32.764 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::validate ]         - Hide EULA:            false 
+2025-02-10T01:31:32.764 [Bootstrap: 5132, single] [Bootstrap INFO] [ BSData::validate ]         - Trial:                false 
+2025-02-10T01:31:32.764 [Bootstrap: 5132, single] [Bootstrap DEBUG] 
+2025-02-10T01:31:32.764 [Bootstrap: 5132, single] [Bootstrap DEBUG] 
+2025-02-10T01:31:32.764 [Bootstrap: 5132, single] [Bootstrap DEBUG] 
+2025-02-10T01:31:32.764 [Bootstrap: 5132, single] [Bootstrap DEBUG] 
+2025-02-10T01:31:32.764 [Bootstrap: 5132, single] [Bootstrap DEBUG] 
+2025-02-10T01:31:32.764 [Bootstrap: 5132, single] [Bootstrap DEBUG] 
+2025-02-10T01:31:32.765 [Bootstrap: 5132, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-10T01:31:32.765 [Bootstrap: 5132, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- Executing local media installation 
+2025-02-10T01:31:32.765 [Bootstrap: 5132, single] [Bootstrap INFO] [ Autodesk::Setup::setLocalMediaInstallMode ]    -- 
+2025-02-10T01:31:32.765 [Bootstrap: 5132, single] [Bootstrap DEBUG] [ Autodesk::Setup::selectODIS ]   ==> bEnableODISUpdate:  1 
+2025-02-10T01:31:32.765 [Bootstrap: 5132, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   Check for installed version of ODIS. 
+2025-02-10T01:31:32.765 [Bootstrap: 5132, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryInstalledODIS ]   ==> installedOdisVerFile=[ C:\ProgramData\Autodesk\ODIS\odisver.xml ] 
+2025-02-10T01:31:32.765 [Bootstrap: 5132, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\ProgramData\Autodesk\ODIS\odisver.xml ]. 
+2025-02-10T01:31:32.765 [Bootstrap: 5132, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\ProgramData\Autodesk\ODIS\odisver.xml ] exists. 
+2025-02-10T01:31:32.772 [Bootstrap: 5132, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   Detecting [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ]. 
+2025-02-10T01:31:32.772 [Bootstrap: 5132, single] [Bootstrap DEBUG] [ BS_Setup::DetectFile ]   File, [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ] exists. 
+2025-02-10T01:31:32.773 [Bootstrap: 5132, single] [Bootstrap INFO] [ Autodesk::Setup::tryInstalledODIS ]   ==> Installed version of ODIS is  2.12.0.118 
+2025-02-10T01:31:32.773 [Bootstrap: 5132, single] [Bootstrap INFO] [ Autodesk::Setup::tryInstalledODIS ]   ODIS is installed. 
+2025-02-10T01:31:32.773 [Bootstrap: 5132, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryMediaODIS ]   Check if ODIS can be launched by local media. 
+2025-02-10T01:31:32.773 [Bootstrap: 5132, single] [Bootstrap DEBUG] 
+2025-02-10T01:31:32.773 [Bootstrap: 5132, single] [Bootstrap DEBUG] 
+2025-02-10T01:31:32.773 [Bootstrap: 5132, single] [Bootstrap INFO] [ Autodesk::Setup::tryMediaODIS ]   ==> Local Media ODIS version is  1.16.0.31 
+2025-02-10T01:31:32.773 [Bootstrap: 5132, single] [Bootstrap DEBUG] [ Autodesk::Setup::tryOnlineODIS ]   Check online for latest version of ODIS 
+2025-02-10T01:31:32.773 [Bootstrap: 5132, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Sending a HTTP POST request to url: https://compsvc.delivery.autodesk.com/compsvc/componentService/component/latest/v1 
+2025-02-10T01:31:32.774 [Bootstrap: 5132, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Generating headers for POST request. 
+2025-02-10T01:31:33.072 [Bootstrap: 5132, single] [Bootstrap INFO] [ RestClient::AdHttpLibLogHandler ]   [AdHttpLib]  Response Code Received: 200 
+2025-02-10T01:31:33.072 [Bootstrap: 5132, single] [Bootstrap INFO] [ Autodesk::Setup::tryOnlineODIS ]   ==> Online ODIS version is  1.44.0.502 
+2025-02-10T01:31:33.072 [Bootstrap: 5132, single] [Bootstrap DEBUG] 
+2025-02-10T01:31:33.073 [Bootstrap: 5132, single] [Bootstrap DEBUG] 
+2025-02-10T01:31:33.074 [Bootstrap: 5132, single] [Bootstrap INFO] [ Autodesk::Setup::runDDA ]   DDA will be launched by the installed DDA. 
+2025-02-10T01:31:33.074 [Bootstrap: 5132, single] [Bootstrap INFO] [ Autodesk::Setup::runDDA ]   Launching DDA 
+2025-02-10T01:31:33.265 [Bootstrap: 5132, single] [Bootstrap DEBUG] [ BS_Setup::ExecuteCommand ]   Signature validated successfully for [ C:\Program Files\Autodesk\AdODIS\V1\Installer.exe ] 
+2025-02-10T01:31:33.265 [Bootstrap: 5132, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]   Launching process:  "C:\Program Files\Autodesk\AdODIS\V1\Installer.exe" --install_mode install --manifest "F:\Respaldo\29 marzo 2024\Descargas\Cursos\Crea Diseños 3D para Manualidades Papercraft\AUTODESKMAYA2022\setup.xml" --manifest_xsd "C:\Program Files\Autodesk\AdODIS\V1\SetupRes\manifest.xsd" --url_root https://dds.autodesk.com --install_source ""F:\Respaldo\29 marzo 2024\Descargas\Cursos\Crea Diseños 3D para Manualidades Papercraft\AUTODESKMAYA2022"" --offline_mode --trigger_point local --installer_version 2.12.0.118 
+2025-02-10T01:42:06.056 [Bootstrap: 5132, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Process completed. System exit code  0 Process exit code 0 
+2025-02-10T01:42:06.057 [Bootstrap: 5132, single] [Bootstrap INFO] [ BS_Setup::ExecuteCommand ]     => Success 
+2025-02-10T01:42:06.058 [Bootstrap: 5132, single] [Bootstrap INFO] [ BootstrapApp::OnExit ]   Deleted Instance checker Successfully 

@@ -1,0 +1,454 @@
+[2025-02-02 16:08:27:498] [INFO][CMetricsManager] Reporting the following metric 250202:160827 Mazama: I Application:MZMA_OpenAfterFirstTimeInstall:
+[2025-02-02 16:08:32:784] [INFO][CMetricsManager] Reporting the following metric 250202:160832 Mazama: I Application:MZMA_OpenAfterInstallOrUpgrade:
+[2025-02-02 16:08:32:802] [INFO][CMetricsManager] Reporting the following metric 250202:160832 Mazama: I Application:Locale_es_MX:
+[2025-02-02 16:08:32:882] [INFO][CMetricsManager] Reporting the following metric 250202:160832 Mazama: I Application:AppOpenAutoProxy:
+[2025-02-02 16:08:32:883] [WARN][MazamaDeviceIdentifier] The random number is not available in the user settings
+[2025-02-02 16:08:32:896] [INFO][FalApplication] Initializing message manager
+[2025-02-02 16:08:32:898] [WARN][CMetricsManager] Error opening existing metrics file on disk (file may not exist).
+[2025-02-02 16:08:32:898] [INFO][CMetricsManager] Reporting the following metric 250202:160832 Mazama: I MetricsManager:MetricsStorageLoadFailed:
+[2025-02-02 16:08:32:933] [INFO][CLocalLibrary] [LastAccessDate] Found version 0; migrating to version 1
+[2025-02-02 16:08:33:89] [INFO][CLocalLibrary] [LastAccessDate] Migration to version 1 successful
+[2025-02-02 16:08:33:99] [INFO][CMetricsManager] Reporting the following metric 250202:160833 Mazama: I CLocalLibrary:LocalContent_TypeCount:FORMAT_0=0,FORMAT_1=0,FORMAT_2=0,FORMAT_3=0,FORMAT_4=0,FORMAT_5=0,FORMAT_6=0:
+[2025-02-02 16:08:33:130] [INFO][NetworkConnectivityMonitorWin32] Initial network connectivity: 1
+[2025-02-02 16:08:33:131] [INFO][InternetConnectivityMonitor] Network connectivity changed
+[2025-02-02 16:08:33:331] [INFO][InternetConnectivityMonitor] Internet connection detected
+[2025-02-02 16:08:33:331] [INFO][NetworkManager] 	Network Finished: https://www.amazon.com/ping status=200
+[2025-02-02 16:08:33:332] [INFO][CMetricsManager] Reporting the following metric 250202:160833 Mazama: C Application:MZMA_AppInit:Timer=463,applicationShutdownByOSRatio=0,crashCount=0,crashDuringShutdownByOSRatio=0,crashOnCloseCount=0,crashOnCloseRatio=0,crashRatio=0:
+[2025-02-02 16:08:33:447] [INFO][CMetricsManager] Persisting metrics
+[2025-02-02 16:08:33:481] [INFO][CMetricsManager] Reporting the following metric 250202:160833 Mazama: I Application:ScreenResolution_1600x900:
+[2025-02-02 16:08:33:481] [INFO][CMetricsManager] Reporting the following metric 250202:160833 Mazama: I Application:UserOSWindows:
+[2025-02-02 16:08:33:481] [INFO][CMetricsManager] Reporting the following metric 250202:160833 Mazama: I Application:MZMA_CPUArchitecture_x86_64:
+[2025-02-02 16:08:33:482] [INFO][CMetricsManager] Reporting the following metric 250202:160833 Mazama: I Application:UserOSWindows_10_0:
+[2025-02-02 16:08:33:482] [INFO][CMetricsManager] Reporting the following metric 250202:160833 Mazama: I Application:UserOSWindows_GUI_LogicalDPI_100:
+[2025-02-02 16:08:33:482] [INFO][CMetricsManager] Reporting the following metric 250202:160833 Mazama: I Application:MZMA_OpenWithAutomaticUpdatesEnabled:
+[2025-02-02 16:08:33:572] [INFO][CMetricsManager] Reporting the following metric 250202:160833 Mazama: I RendererTest:Triggered:
+[2025-02-02 16:08:33:686] [INFO][CMetricsManager] Reporting the following metric 250202:160833 Mazama: I RendererTest:PlatformInformationRetrieval:Timer=113:
+[2025-02-02 16:08:33:686] [INFO][CMetricsManager] Reporting the following metric 250202:160833 Mazama: I DictionaryHandler:DictionaryEnabledAtStartup:
+[2025-02-02 16:08:34:913] [INFO][CMetricsManager] Reporting the following metric 250202:160834 Mazama: I BookListStateManager:AppStartInTileView:
+[2025-02-02 16:08:34:916] [INFO][CMetricsManager] Reporting the following metric 250202:160834 Mazama: I ToolBarWrapper:MZMA_SortByAuthor:
+[2025-02-02 16:08:35:129] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I Application:ThemeEngineAppliedLightTheme:
+[2025-02-02 16:08:35:341] [INFO][LibraryManager] Loading libraries
+[2025-02-02 16:08:35:341] [INFO][LibraryManager] Reporting local library metrics
+[2025-02-02 16:08:35:341] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I Library:LocalContentTypeCountTopaz:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:08:35:341] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I Library:LocalContentTypeCountMobi7:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:08:35:341] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I Library:LocalContentTypeCountMobi8:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:08:35:341] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I Library:LocalContentTypeCountYJ:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:08:35:341] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I Library:LocalContentTypeCountMOP:Owned,Sideloaded:
+[2025-02-02 16:08:35:341] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I Library:LocalContentTypeCountPDF:Owned,Sideloaded:
+[2025-02-02 16:08:35:342] [INFO][LibraryManager] Local library metrics reported.
+[2025-02-02 16:08:35:358] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I AppStateManager:MZMA_ShowLib:
+[2025-02-02 16:08:35:472] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I Library:MZMA_LoadLibraryTime:Timer=113:
+[2025-02-02 16:08:35:472] [INFO][ReaderPluginRegistry] Loading plugins...
+[2025-02-02 16:08:35:473] [INFO][ReaderPluginRegistry] Found plugin:flashcardsplugin.dll
+[2025-02-02 16:08:35:524] [INFO][ReaderPluginRegistry] Plugin flashcardsplugin was successfully loaded with ID:flashcardsplugin
+[2025-02-02 16:08:35:524] [INFO][flashcardsplugin/Flashcards:FlashcardsPlugin] Initializing Flashcards plugin version x.y.z
+[2025-02-02 16:08:35:524] [WARN][CMetricsManager] Metric timer InitializeTime canceled that doesn't exist...
+[2025-02-02 16:08:35:524] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I KRX:PluginInitTimeSuccess_flashcardsplugin:Timer=0:
+[2025-02-02 16:08:35:525] [INFO][ReaderPluginRegistry] Found plugin:KeduFTUEPlugin.dll
+[2025-02-02 16:08:35:621] [INFO][ReaderPluginRegistry] Plugin KeduFTUEPlugin was successfully loaded with ID:keduftueplugin
+[2025-02-02 16:08:35:625] [WARN][KRXReaderController] Plugins cache root directory is missing, will re-create it
+[2025-02-02 16:08:35:789] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I KRX:PluginInitTimeSuccess_KeduFTUEPlugin:Timer=167:
+[2025-02-02 16:08:35:789] [INFO][ReaderPluginRegistry] Found plugin:kloplugin.dll
+[2025-02-02 16:08:35:825] [INFO][ReaderPluginRegistry] Plugin kloplugin was successfully loaded with ID:KloPlugin
+[2025-02-02 16:08:35:825] [INFO][kloplugin/Klo:Plugin] Initializing X-Ray plugin version: x.y.z
+[2025-02-02 16:08:35:825] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I KRX:PluginInitTimeSuccess_kloplugin:Timer=0:
+[2025-02-02 16:08:35:826] [INFO][ReaderPluginRegistry] Found plugin:notebookexportplugin.dll
+[2025-02-02 16:08:35:860] [INFO][ReaderPluginRegistry] Plugin notebookexportplugin was successfully loaded with ID:notebookexportplugin
+[2025-02-02 16:08:35:860] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I KRX:PluginInitTimeSuccess_notebookexportplugin:Timer=0:
+[2025-02-02 16:08:35:860] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I KRX:PluginsLoadedSuccess:
+[2025-02-02 16:08:35:860] [INFO][CMetricsManager] Reporting the following metric 250202:160835 Mazama: I KRX:PluginsLoadTime:Timer=387:
+[2025-02-02 16:08:36:353] [INFO][RegistrationDialogWrapper] showEvent
+[2025-02-02 16:08:36:353] [INFO][RegistrationDialogWrapper] reloadWebview
+[2025-02-02 16:08:36:394] [INFO][RegistrationDialogWrapper] Loading registration URL: https://www.amazon.es/ap/signin?openid.oa2.client_id=device%3A5034536872346e746e4a53376e53373672537437533872416e47366e72433753536450417230503923413258494d4d3741435334475553&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns.oa2=http%3A%2F%2Fwww.amazon.com%2Fap%2Fext%2Foauth%2F2&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.oa2.scope=device_auth_access&openid.oa2.response_type=code&openid.oa2.code_challenge=6EXZOD4nhm69bIYz5u-sbr8gsEWO9BK6u48RHv53TQU&openid.oa2.code_challenge_method=S256&openid.return_to=https%3A%2F%2Fwww.amazon.es%2F&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&accountStatusPolicy=P1&pageId=amzn_mazama_pc_aui&openid.assoc_handle=amzn_mazama_desktop_es&disableLoginPrepopulate=1
+[2025-02-02 16:08:36:403] [INFO][CMetricsManager] Reporting the following metric 250202:160836 Mazama: I AppStateManager:AppOpenWithPhlDisabled:
+[2025-02-02 16:08:36:403] [INFO][CMetricsManager] Reporting the following metric 250202:160836 Mazama: I Application:AppLoadTime:Timer=11544:
+[2025-02-02 16:08:36:406] [INFO][CMetricsManager] Reporting the following metric 250202:160836 Mazama: I RendererTest:Finished:Timer=2833:
+[2025-02-02 16:08:36:406] [INFO][CMetricsManager] Reporting the following metric 250202:160836 Mazama: I RendererTest:Success:UserOSWindows_10_0:
+[2025-02-02 16:08:36:406] [INFO][DeviceInformationLogger] This device is eligible for YJ
+[2025-02-02 16:08:36:465] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 2 msec
+[2025-02-02 16:08:36:641] [INFO][RegistrationDialogWrapper] Webview finished loading with code=1
+[2025-02-02 16:08:36:641] [INFO][CMetricsManager] Reporting the following metric 250202:160836 Mazama: I RegistrationDialogWrapper:RegistrationWebViewLoadTimer:Timer=245:
+[2025-02-02 16:08:37:86] [INFO][RegistrationDialogWrapper] Registration: URL changed to https://www.amazon.es/ap/signin?openid.oa2.client_id=device%3A5034536872346e746e4a53376e53373672537437533872416e47366e72433753536450417230503923413258494d4d3741435334475553&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns.oa2=http%3A%2F%2Fwww.amazon.com%2Fap%2Fext%2Foauth%2F2&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.oa2.scope=device_auth_access&openid.oa2.response_type=code&openid.oa2.code_challenge=6EXZOD4nhm69bIYz5u-sbr8gsEWO9BK6u48RHv53TQU&openid.oa2.code_challenge_method=S256&openid.return_to=https%3A%2F%2Fwww.amazon.es%2F&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&accountStatusPolicy=P1&pageId=amzn_mazama_pc_aui&openid.assoc_handle=amzn_mazama_desktop_es&disableLoginPrepopulate=1
+[2025-02-02 16:08:37:88] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:08:37:88] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:08:37:89] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:08:37:94] [INFO][AxWebView] Cookie successfully set for sending. Name: frc
+[2025-02-02 16:08:37:94] [INFO][CMetricsManager] Reporting the following metric 250202:160837 Mazama: I AxWebView:MZMA_SetCookieSuccessfully:
+[2025-02-02 16:08:37:230] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 4 msec
+[2025-02-02 16:08:37:255] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 8 msec
+[2025-02-02 16:08:37:264] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 16 msec
+[2025-02-02 16:08:37:281] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 32 msec
+[2025-02-02 16:08:37:322] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 64 msec
+[2025-02-02 16:08:37:399] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 128 msec
+[2025-02-02 16:08:37:538] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 256 msec
+[2025-02-02 16:08:37:803] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 512 msec
+[2025-02-02 16:08:38:1] [INFO][RegistrationDialogWrapper] Webview finished loading with code=1
+[2025-02-02 16:08:39:478] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 1024 msec
+[2025-02-02 16:08:40:506] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 2048 msec
+[2025-02-02 16:08:42:567] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 4096 msec
+[2025-02-02 16:08:46:675] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 8192 msec
+[2025-02-02 16:08:54:890] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Never got a directed ID; giving up initialization
+[2025-02-02 16:11:33:252] [INFO][RegistrationDialogWrapper] Registration: URL changed to about:blank
+[2025-02-02 16:11:33:257] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:11:33:257] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:11:33:260] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:11:33:260] [ERROR][AxWebView] Cookie failed to set. Name: frc Error code : 0
+[2025-02-02 16:11:33:260] [INFO][CMetricsManager] Reporting the following metric 250202:161133 Mazama: W AxWebView:MZMA_FailedToSetCookie:
+[2025-02-02 16:11:59:354] [INFO][RegistrationDialogWrapper] Registration: URL changed to https://www.amazon.es/ap/signin?openid.oa2.client_id=device%3A5034536872346e746e4a53376e53373672537437533872416e47366e72433753536450417230503923413258494d4d3741435334475553&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns.oa2=http%3A%2F%2Fwww.amazon.com%2Fap%2Fext%2Foauth%2F2&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.oa2.scope=device_auth_access&openid.oa2.response_type=code&openid.oa2.code_challenge=6EXZOD4nhm69bIYz5u-sbr8gsEWO9BK6u48RHv53TQU&openid.oa2.code_challenge_method=S256&openid.return_to=https%3A%2F%2Fwww.amazon.es%2F&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&accountStatusPolicy=P1&pageId=amzn_mazama_pc_aui&openid.assoc_handle=amzn_mazama_desktop_es&disableLoginPrepopulate=1#
+[2025-02-02 16:11:59:355] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:11:59:355] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:11:59:356] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:11:59:356] [INFO][AxWebView] Cookie successfully set for sending. Name: frc
+[2025-02-02 16:11:59:356] [INFO][CMetricsManager] Reporting the following metric 250202:161159 Mazama: I AxWebView:MZMA_SetCookieSuccessfully:
+[2025-02-02 16:12:00:801] [INFO][RegistrationDialogWrapper] Registration: URL changed to https://www.amazon.es/ap/signin?openid.oa2.client_id=device%3A5034536872346e746e4a53376e53373672537437533872416e47366e72433753536450417230503923413258494d4d3741435334475553&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns.oa2=http%3A%2F%2Fwww.amazon.com%2Fap%2Fext%2Foauth%2F2&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.oa2.scope=device_auth_access&openid.oa2.response_type=code&openid.oa2.code_challenge=6EXZOD4nhm69bIYz5u-sbr8gsEWO9BK6u48RHv53TQU&openid.oa2.code_challenge_method=S256&openid.return_to=https%3A%2F%2Fwww.amazon.es%2F&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&accountStatusPolicy=P1&pageId=amzn_mazama_pc_aui&openid.assoc_handle=amzn_mazama_desktop_es&disableLoginPrepopulate=1#
+[2025-02-02 16:12:00:803] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:12:00:803] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:12:00:804] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:12:00:804] [INFO][AxWebView] Cookie successfully set for sending. Name: frc
+[2025-02-02 16:12:00:804] [INFO][CMetricsManager] Reporting the following metric 250202:161200 Mazama: I AxWebView:MZMA_SetCookieSuccessfully:
+[2025-02-02 16:12:05:795] [INFO][RegistrationDialogWrapper] onDialogFinished result=0
+[2025-02-02 16:12:16:589] [ERROR][OdotMessageManager] Cannot create ODOT deviceMessage
+[2025-02-02 16:12:16:589] [INFO][CMetricsManager] Reporting the following metric 250202:161216 Mazama: C Application:MZMA_AppExit:
+[2025-02-02 16:12:16:596] [INFO][CMetricsManager] Persisting metrics
+[2025-02-02 16:12:22:702] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I Application:Locale_es_MX:
+[2025-02-02 16:12:22:723] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I Application:AppOpenAutoProxy:
+[2025-02-02 16:12:22:724] [INFO][FalApplication] Initializing message manager
+[2025-02-02 16:12:22:725] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I MetricsManager:MetricsStorageLoadSucceeded:
+[2025-02-02 16:12:22:742] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I CLocalLibrary:LocalContent_TypeCount:FORMAT_0=0,FORMAT_1=0,FORMAT_2=0,FORMAT_3=0,FORMAT_4=0,FORMAT_5=0,FORMAT_6=0:
+[2025-02-02 16:12:22:754] [INFO][NetworkConnectivityMonitorWin32] Initial network connectivity: 1
+[2025-02-02 16:12:22:754] [INFO][InternetConnectivityMonitor] Network connectivity changed
+[2025-02-02 16:12:22:810] [INFO][InternetConnectivityMonitor] Internet connection detected
+[2025-02-02 16:12:22:810] [INFO][NetworkManager] 	Network Finished: https://www.amazon.com/ping status=200
+[2025-02-02 16:12:22:811] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: C Application:MZMA_AppInit:Timer=89,applicationShutdownByOSRatio=0,crashCount=0,crashDuringShutdownByOSRatio=0,crashOnCloseCount=0,crashOnCloseRatio=0,crashRatio=0:
+[2025-02-02 16:12:22:823] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I Application:ScreenResolution_1600x900:
+[2025-02-02 16:12:22:824] [INFO][CMetricsManager] Persisting metrics
+[2025-02-02 16:12:22:824] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I Application:UserOSWindows:
+[2025-02-02 16:12:22:824] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I Application:MZMA_CPUArchitecture_x86_64:
+[2025-02-02 16:12:22:824] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I Application:UserOSWindows_10_0:
+[2025-02-02 16:12:22:824] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I Application:UserOSWindows_GUI_LogicalDPI_100:
+[2025-02-02 16:12:22:824] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I Application:MZMA_OpenWithAutomaticUpdatesEnabled:
+[2025-02-02 16:12:22:829] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I RendererTest:Triggered:
+[2025-02-02 16:12:22:921] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I RendererTest:PlatformInformationRetrieval:Timer=92:
+[2025-02-02 16:12:22:922] [INFO][CMetricsManager] Reporting the following metric 250202:161222 Mazama: I DictionaryHandler:DictionaryEnabledAtStartup:
+[2025-02-02 16:12:23:359] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I BookListStateManager:AppStartInTileView:
+[2025-02-02 16:12:23:361] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I ToolBarWrapper:MZMA_SortByAuthor:
+[2025-02-02 16:12:23:436] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I Application:ThemeEngineAppliedLightTheme:
+[2025-02-02 16:12:23:513] [INFO][LibraryManager] Loading libraries
+[2025-02-02 16:12:23:514] [INFO][LibraryManager] Reporting local library metrics
+[2025-02-02 16:12:23:514] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I Library:LocalContentTypeCountTopaz:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:12:23:514] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I Library:LocalContentTypeCountMobi7:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:12:23:514] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I Library:LocalContentTypeCountMobi8:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:12:23:514] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I Library:LocalContentTypeCountYJ:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:12:23:514] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I Library:LocalContentTypeCountMOP:Owned,Sideloaded:
+[2025-02-02 16:12:23:514] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I Library:LocalContentTypeCountPDF:Owned,Sideloaded:
+[2025-02-02 16:12:23:514] [INFO][LibraryManager] Local library metrics reported.
+[2025-02-02 16:12:23:533] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I AppStateManager:MZMA_ShowLib:
+[2025-02-02 16:12:23:607] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I Library:MZMA_LoadLibraryTime:Timer=74:
+[2025-02-02 16:12:23:608] [INFO][ReaderPluginRegistry] Loading plugins...
+[2025-02-02 16:12:23:608] [INFO][ReaderPluginRegistry] Found plugin:flashcardsplugin.dll
+[2025-02-02 16:12:23:641] [INFO][ReaderPluginRegistry] Plugin flashcardsplugin was successfully loaded with ID:flashcardsplugin
+[2025-02-02 16:12:23:641] [INFO][flashcardsplugin/Flashcards:FlashcardsPlugin] Initializing Flashcards plugin version x.y.z
+[2025-02-02 16:12:23:641] [WARN][CMetricsManager] Metric timer InitializeTime canceled that doesn't exist...
+[2025-02-02 16:12:23:641] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I KRX:PluginInitTimeSuccess_flashcardsplugin:Timer=0:
+[2025-02-02 16:12:23:641] [INFO][ReaderPluginRegistry] Found plugin:KeduFTUEPlugin.dll
+[2025-02-02 16:12:23:692] [INFO][ReaderPluginRegistry] Plugin KeduFTUEPlugin was successfully loaded with ID:keduftueplugin
+[2025-02-02 16:12:23:697] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I KRX:PluginInitTimeSuccess_KeduFTUEPlugin:Timer=4:
+[2025-02-02 16:12:23:697] [INFO][ReaderPluginRegistry] Found plugin:kloplugin.dll
+[2025-02-02 16:12:23:722] [INFO][ReaderPluginRegistry] Plugin kloplugin was successfully loaded with ID:KloPlugin
+[2025-02-02 16:12:23:722] [INFO][kloplugin/Klo:Plugin] Initializing X-Ray plugin version: x.y.z
+[2025-02-02 16:12:23:722] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I KRX:PluginInitTimeSuccess_kloplugin:Timer=0:
+[2025-02-02 16:12:23:722] [INFO][ReaderPluginRegistry] Found plugin:notebookexportplugin.dll
+[2025-02-02 16:12:23:747] [INFO][ReaderPluginRegistry] Plugin notebookexportplugin was successfully loaded with ID:notebookexportplugin
+[2025-02-02 16:12:23:748] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I KRX:PluginInitTimeSuccess_notebookexportplugin:Timer=0:
+[2025-02-02 16:12:23:748] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I KRX:PluginsLoadedSuccess:
+[2025-02-02 16:12:23:748] [INFO][CMetricsManager] Reporting the following metric 250202:161223 Mazama: I KRX:PluginsLoadTime:Timer=140:
+[2025-02-02 16:12:24:84] [INFO][RegistrationDialogWrapper] showEvent
+[2025-02-02 16:12:24:84] [INFO][RegistrationDialogWrapper] reloadWebview
+[2025-02-02 16:12:24:85] [INFO][RegistrationDialogWrapper] Loading registration URL: https://www.amazon.es/ap/signin?openid.oa2.client_id=device%3A5034536872346e746e4a53376e53373672537437533872416e47366e72433753536450417230503923413258494d4d3741435334475553&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns.oa2=http%3A%2F%2Fwww.amazon.com%2Fap%2Fext%2Foauth%2F2&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.oa2.scope=device_auth_access&openid.oa2.response_type=code&openid.oa2.code_challenge=pBIyp1Ahh8CRkrweJTdh6iSoFnR3LrvS1XIouhrQC50&openid.oa2.code_challenge_method=S256&openid.return_to=https%3A%2F%2Fwww.amazon.es%2F&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&accountStatusPolicy=P1&pageId=amzn_mazama_pc_aui&openid.assoc_handle=amzn_mazama_desktop_es&disableLoginPrepopulate=1
+[2025-02-02 16:12:24:92] [INFO][CMetricsManager] Reporting the following metric 250202:161224 Mazama: I AppStateManager:AppOpenWithPhlDisabled:
+[2025-02-02 16:12:24:93] [INFO][CMetricsManager] Reporting the following metric 250202:161224 Mazama: I Application:AppLoadTime:Timer=5407:
+[2025-02-02 16:12:24:93] [INFO][CMetricsManager] Reporting the following metric 250202:161224 Mazama: I RendererTest:Finished:Timer=1264:
+[2025-02-02 16:12:24:93] [INFO][CMetricsManager] Reporting the following metric 250202:161224 Mazama: I RendererTest:Success:UserOSWindows_10_0:
+[2025-02-02 16:12:24:93] [INFO][DeviceInformationLogger] This device is eligible for YJ
+[2025-02-02 16:12:24:110] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 2 msec
+[2025-02-02 16:12:24:185] [INFO][RegistrationDialogWrapper] Webview finished loading with code=1
+[2025-02-02 16:12:24:186] [INFO][CMetricsManager] Reporting the following metric 250202:161224 Mazama: I RegistrationDialogWrapper:RegistrationWebViewLoadTimer:Timer=100:
+[2025-02-02 16:12:24:343] [INFO][RegistrationDialogWrapper] Registration: URL changed to https://www.amazon.es/ap/signin?openid.oa2.client_id=device%3A5034536872346e746e4a53376e53373672537437533872416e47366e72433753536450417230503923413258494d4d3741435334475553&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns.oa2=http%3A%2F%2Fwww.amazon.com%2Fap%2Fext%2Foauth%2F2&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.oa2.scope=device_auth_access&openid.oa2.response_type=code&openid.oa2.code_challenge=pBIyp1Ahh8CRkrweJTdh6iSoFnR3LrvS1XIouhrQC50&openid.oa2.code_challenge_method=S256&openid.return_to=https%3A%2F%2Fwww.amazon.es%2F&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&accountStatusPolicy=P1&pageId=amzn_mazama_pc_aui&openid.assoc_handle=amzn_mazama_desktop_es&disableLoginPrepopulate=1
+[2025-02-02 16:12:24:344] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:12:24:345] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:12:24:346] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:12:24:347] [INFO][AxWebView] Cookie successfully set for sending. Name: frc
+[2025-02-02 16:12:24:347] [INFO][CMetricsManager] Reporting the following metric 250202:161224 Mazama: I AxWebView:MZMA_SetCookieSuccessfully:
+[2025-02-02 16:12:24:376] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 4 msec
+[2025-02-02 16:12:24:402] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 8 msec
+[2025-02-02 16:12:24:410] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 16 msec
+[2025-02-02 16:12:24:427] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 32 msec
+[2025-02-02 16:12:24:482] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 64 msec
+[2025-02-02 16:12:24:561] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 128 msec
+[2025-02-02 16:12:24:786] [INFO][RegistrationDialogWrapper] Webview finished loading with code=1
+[2025-02-02 16:12:25:67] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 256 msec
+[2025-02-02 16:12:25:345] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 512 msec
+[2025-02-02 16:12:25:860] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 1024 msec
+[2025-02-02 16:12:26:889] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 2048 msec
+[2025-02-02 16:12:28:945] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 4096 msec
+[2025-02-02 16:12:33:53] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Failed to get directed ID; trying again in 8192 msec
+[2025-02-02 16:12:41:255] [WARN][flashcardsplugin/Flashcards:FlashcardsPlugin] Never got a directed ID; giving up initialization
+[2025-02-02 16:12:41:584] [INFO][RegistrationDialogWrapper] Registration: URL changed to about:blank
+[2025-02-02 16:12:41:585] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:12:41:585] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:12:41:586] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:12:41:586] [ERROR][AxWebView] Cookie failed to set. Name: frc Error code : 0
+[2025-02-02 16:12:41:586] [INFO][CMetricsManager] Reporting the following metric 250202:161241 Mazama: W AxWebView:MZMA_FailedToSetCookie:
+[2025-02-02 16:13:52:944] [INFO][RegistrationDialogWrapper] onMarketplaceComboBoxChanged selectionIndex=1
+[2025-02-02 16:13:52:945] [INFO][RegistrationDialogWrapper] reloadWebview
+[2025-02-02 16:13:52:947] [INFO][RegistrationDialogWrapper] Loading registration URL: https://www.amazon.com/ap/signin?openid.oa2.client_id=device%3A5034536872346e746e4a53376e53373672537437533872416e47366e72433753536450417230503923413258494d4d3741435334475553&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns.oa2=http%3A%2F%2Fwww.amazon.com%2Fap%2Fext%2Foauth%2F2&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.oa2.scope=device_auth_access&openid.oa2.response_type=code&openid.oa2.code_challenge=ypUJ_7_17MIuKdiN68aa6atp3zjlpcixJfjpFghD-4c&openid.oa2.code_challenge_method=S256&openid.return_to=https%3A%2F%2Fwww.amazon.com%2F&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&accountStatusPolicy=P1&pageId=amzn_mazama_pc_aui&openid.assoc_handle=amzn_mazama_desktop_us&disableLoginPrepopulate=1
+[2025-02-02 16:13:52:948] [INFO][RegistrationDialogWrapper] Registration: URL changed to https://www.amazon.com/ap/signin?openid.oa2.client_id=device%3A5034536872346e746e4a53376e53373672537437533872416e47366e72433753536450417230503923413258494d4d3741435334475553&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns.oa2=http%3A%2F%2Fwww.amazon.com%2Fap%2Fext%2Foauth%2F2&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.oa2.scope=device_auth_access&openid.oa2.response_type=code&openid.oa2.code_challenge=ypUJ_7_17MIuKdiN68aa6atp3zjlpcixJfjpFghD-4c&openid.oa2.code_challenge_method=S256&openid.return_to=https%3A%2F%2Fwww.amazon.com%2F&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&accountStatusPolicy=P1&pageId=amzn_mazama_pc_aui&openid.assoc_handle=amzn_mazama_desktop_us&disableLoginPrepopulate=1
+[2025-02-02 16:13:52:950] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:13:52:950] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:13:52:951] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:13:52:951] [INFO][AxWebView] Cookie successfully set for sending. Name: frc
+[2025-02-02 16:13:52:951] [INFO][CMetricsManager] Reporting the following metric 250202:161352 Mazama: I AxWebView:MZMA_SetCookieSuccessfully:
+[2025-02-02 16:13:53:182] [INFO][RegistrationDialogWrapper] Webview finished loading with code=1
+[2025-02-02 16:13:53:182] [INFO][CMetricsManager] Reporting the following metric 250202:161353 Mazama: I RegistrationDialogWrapper:RegistrationWebViewLoadTimer:Timer=234:
+[2025-02-02 16:14:08:967] [INFO][RegistrationDialogWrapper] Registration: URL changed to https://www.amazon.com/ap/signin/130-8144265-9498146
+[2025-02-02 16:14:08:968] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:14:08:968] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:14:08:969] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:14:08:969] [INFO][AxWebView] Cookie successfully set for sending. Name: frc
+[2025-02-02 16:14:08:969] [INFO][CMetricsManager] Reporting the following metric 250202:161408 Mazama: I AxWebView:MZMA_SetCookieSuccessfully:
+[2025-02-02 16:14:09:356] [INFO][RegistrationDialogWrapper] Webview finished loading with code=1
+[2025-02-02 16:15:06:844] [INFO][RegistrationDialogWrapper] Registration: URL changed to https://www.amazon.com/ap/signin
+[2025-02-02 16:15:06:846] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:15:06:846] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:15:06:847] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:15:06:847] [INFO][AxWebView] Cookie successfully set for sending. Name: frc
+[2025-02-02 16:15:06:847] [INFO][CMetricsManager] Reporting the following metric 250202:161506 Mazama: I AxWebView:MZMA_SetCookieSuccessfully:
+[2025-02-02 16:15:07:584] [INFO][RegistrationDialogWrapper] Registration: URL changed to https://www.amazon.com/ap/mfa?ie=UTF8&arb=f6875357-3f23-44bd-8278-daccfe2fe7a3&mfa.arb.value=f6875357-3f23-44bd-8278-daccfe2fe7a3&mfa.arb.key=arb
+[2025-02-02 16:15:07:585] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:15:07:585] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:15:07:586] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:15:07:586] [INFO][AxWebView] Cookie successfully set for sending. Name: frc
+[2025-02-02 16:15:07:587] [INFO][CMetricsManager] Reporting the following metric 250202:161507 Mazama: I AxWebView:MZMA_SetCookieSuccessfully:
+[2025-02-02 16:15:07:587] [INFO][RegistrationDialogWrapper] Webview finished loading with code=1
+[2025-02-02 16:15:24:273] [INFO][RegistrationDialogWrapper] Registration: URL changed to https://www.amazon.com/ap/signin
+[2025-02-02 16:15:24:275] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:15:24:275] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:15:24:276] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:15:24:276] [INFO][AxWebView] Cookie successfully set for sending. Name: frc
+[2025-02-02 16:15:24:276] [INFO][CMetricsManager] Reporting the following metric 250202:161524 Mazama: I AxWebView:MZMA_SetCookieSuccessfully:
+[2025-02-02 16:15:24:962] [INFO][RegistrationDialogWrapper] Registration: URL changed to https://www.amazon.com/?openid.assoc_handle=amzn_mazama_desktop_us&openid.claimed_id=https%3A%2F%2Fwww.amazon.com%2Fap%2Fid%2Famzn1.account.AFRUFQD6CVS43XYP55TMA2ISOV2Q&openid.identity=https%3A%2F%2Fwww.amazon.com%2Fap%2Fid%2Famzn1.account.AFRUFQD6CVS43XYP55TMA2ISOV2Q&openid.mode=id_res&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.op_endpoint=https%3A%2F%2Fwww.amazon.com%2Fap%2Fsignin&openid.response_nonce=2025-02-02T16%3A15%3A25Z2213273730822284130&openid.return_to=https%3A%2F%2Fwww.amazon.com%2F&openid.signed=assoc_handle%2Cclaimed_id%2Cidentity%2Cmode%2Cns%2Cop_endpoint%2Cresponse_nonce%2Creturn_to%2Cns.pape%2Cpape.auth_policies%2Cpape.auth_time%2Coa2.authorization_code%2Csigned&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.auth_policies=http%3A%2F%2Fschemas.openid.net%2Fpape%2Fpolicies%2F2007%2F06%2Fmulti-factor&openid.pape.auth_time=2025-02-02T16%3A15%3A07Z&openid.sig=SxTeDtCPCbyTuVB22fvHBI3Yrey56WuYzU3Gpbyu7k0%3D&serial=&openid.oa2.authorization_code=ANduqtdDXBrTtPiVPXTnnjjU&openid.ns.oa2=http%3A%2F%2Fwww.amazon.com%2Fap%2Fext%2Foauth%2F2
+[2025-02-02 16:15:24:963] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:15:24:963] [INFO][FraudMetadata] Successfully generated metadata initial vector.
+[2025-02-02 16:15:24:964] [INFO][FraudMetadata] Successfully generated metadata key.
+[2025-02-02 16:15:24:964] [INFO][AxWebView] Cookie successfully set for sending. Name: frc
+[2025-02-02 16:15:24:964] [INFO][CMetricsManager] Reporting the following metric 250202:161524 Mazama: I AxWebView:MZMA_SetCookieSuccessfully:
+[2025-02-02 16:15:24:964] [INFO][CMetricsManager] Reporting the following metric 250202:161524 Mazama: I RegistrationDialogWrapper:MZMA_RegistrationAttemptWithCustomMarketplace:
+[2025-02-02 16:15:24:968] [INFO][RegistrationDialogWrapper] onSubmit
+[2025-02-02 16:15:24:969] [INFO][RegistrationDialogWrapper] Webview finished loading with code=1
+[2025-02-02 16:15:25:382] [INFO][RegistrationPandaRequest] Finished sending a request to panda
+[2025-02-02 16:15:25:383] [INFO][RegistrationRequest] Populating software versions 
+[2025-02-02 16:15:25:383] [INFO][RegistrationRequest] oem_platform = Mazama
+[2025-02-02 16:15:25:383] [INFO][RegistrationRequest] oem_vendor = Kindle
+[2025-02-02 16:15:25:383] [INFO][RegistrationRequest] oem_version = 
+[2025-02-02 16:15:25:384] [INFO][PandaRequest] Querying panda..
+[2025-02-02 16:15:25:385] [INFO][NetworkManager] 	Network Finished: https://api.amazon.com/auth/token status=200
+[2025-02-02 16:15:25:510] [INFO][PandaRequest] Finished sending a request to panda
+[2025-02-02 16:15:25:510] [INFO][NetworkManager] 	Network Finished: https://api.amazon.com/user/profile?access_token=Atna%7CEwICIH5eQfXn0njc5jwb18s-BszT5lpKk0UMoaZAeK2QVt0fvvYHssGVk6XvfeQdd6e0qQWZFek1gS2jh5a6xrlUFJj3QyfsSP6rjlGDq3xJIeMNgpP_WvzX5TY2jhiWEQNtclUsfzjtTCpCsIKe8x6FgYv3u-FWCnOc7GjgrLXvHeglaN7O5xwvSpXsgoNCN73W0f6JYJgi6DzREo-GAYw20kwZDFTP6ACNCUmaYaIMfp1Dr-56REyiSgTDKse7ZobJkc8roqk-8i2KIhaY6GztUSPc4Iss7Ec3lTFZUL6MXnHFmCQ489ddN8GRinNa2yCgXwhc50AYxZpIAolFXrD1DJnUH1ksiXLD1qiGJPibrvcTqA&attributes=email&attributes=mobile_number status=200
+[2025-02-02 16:15:25:849] [INFO][RegistrationRequest] Registration request sent
+
+[2025-02-02 16:15:25:850] [INFO][ServiceResponse] Got errors from  service response 
+[2025-02-02 16:15:25:850] [INFO][ServiceResponse] Got errors from  service response 
+[2025-02-02 16:15:25:850] [INFO][ServiceResponse] Got valid service response without network errors 
+[2025-02-02 16:15:25:850] [INFO][ServiceResponse] Got errors from  service response 
+[2025-02-02 16:15:25:854] [INFO][FalRegistrationManager] Registration success (468ms)
+[2025-02-02 16:15:25:854] [INFO][RegistrationDialogWrapper] RegistrationDialogWrapper:: registrationSucceeded
+[2025-02-02 16:15:25:854] [INFO][CMetricsManager] Reporting the following metric 250202:161525 Mazama: I RegistrationDialogWrapper:MZMA_RegistrationSuccessful:
+[2025-02-02 16:15:25:854] [INFO][RegistrationDialogWrapper] onDialogFinished result=1
+[2025-02-02 16:15:25:859] [INFO][CMetricsManager] Reporting the following metric 250202:161525 Mazama: I RegistrationDialogWrapper:MZMA_RegistrationSuccessWithCustomMarketplace_US:
+[2025-02-02 16:15:25:860] [INFO][CMetricsManager] Reporting the following metric 250202:161525 Mazama: I RegistrationDialogWrapper:MZMA_RegistrationSuccessWithCustomDifferentThanDefaultMarketplace_US:
+[2025-02-02 16:15:25:891] [INFO][CMetricsManager] Reporting the following metric 250202:161525 Mazama: I Library:GetCollectionsForDeviceInitiated:
+[2025-02-02 16:15:26:926] [INFO][NetworkManager] 	Network Finished: https://firs-ta-g7g.amazon.com/FirsProxy/registerDeviceWithToken status=200
+[2025-02-02 16:15:27:70] [INFO][CMetricsManager] Reporting the following metric 250202:161527 Mazama: I Library:GetCollectionsForDeviceSuccess:
+[2025-02-02 16:15:27:70] [INFO][NetworkManager] 	Network Finished: https://cde-ta-g7g.amazon.com/FionaCDEServiceEngine/getCollections?serialNumber=P4Shr4ntnJS7nS76rSt7S8rAnG6nrC7SSdPAr0P9&deviceType=A2XIMM7ACS4GUS status=200
+[2025-02-02 16:15:27:153] [INFO][NetworkManager] 	Network Finished: https://todo-ta-g7g.amazon.com/FionaTodoListProxy/syncMetaData?item_count=1000 status=200
+[2025-02-02 16:15:27:425] [INFO][NetworkManager] 	Network Finished: https://todo-ta-g7g.amazon.com/FionaTodoListProxy/getItems status=200
+[2025-02-02 16:15:27:427] [INFO][LocalTodoManager] Success: Queue on SyncRequest finished 
+[2025-02-02 16:15:27:427] [INFO][CMetricsManager] Reporting the following metric 250202:161527 Mazama: I CProcessTodoAnnotationsCommand:TodoItemAnnotationsAdded:
+[2025-02-02 16:15:27:428] [INFO][CMetricsManager] Reporting the following metric 250202:161527 Mazama: I CProcessTodoAnnotationsCommand:TodoItemAnnotationsAdded:
+[2025-02-02 16:15:27:428] [INFO][CMetricsManager] Reporting the following metric 250202:161527 Mazama: I CProcessTodoAnnotationsCommand:TodoItemAnnotationsAdded:
+[2025-02-02 16:15:27:428] [INFO][LocalTodoManager] Starting to Process the to be done actions
+[2025-02-02 16:15:27:461] [INFO][CMetricsManager] Reporting the following metric 250202:161527 Mazama: I CProcessTodoAnnotationsCommand:ProcessTodoAnnotationsSuccess:
+[2025-02-02 16:15:27:502] [INFO][NetworkManager] 	Network Finished: http://ecx.images-amazon.com/images/P/B07X5TP2QR.01._SX163_SY280_SCRMZZZZZZZ_.jpg status=200
+[2025-02-02 16:15:27:605] [INFO][NetworkManager] 	Network Finished: http://ecx.images-amazon.com/images/P/B07YL21HWK.01._SX163_SY280_SCRMZZZZZZZ_.jpg status=200
+[2025-02-02 16:15:27:724] [INFO][NetworkManager] 	Network Finished: http://ecx.images-amazon.com/images/P/B00OSAZFZI.01._SX163_SY280_SCRMZZZZZZZ_.jpg status=200
+[2025-02-02 16:15:27:740] [INFO][NetworkManager] 	Network Finished: https://firs-ta-g7g.amazon.com/FirsProxy/getDeviceCredentials?reason=TodoItem.GET.NAMS status=200
+[2025-02-02 16:15:27:743] [INFO][LocalTodoManager] Success: on Queue actions.
+[2025-02-02 16:15:27:757] [INFO][NetworkManager] 	Network Finished: http://ecx.images-amazon.com/images/P/B081F6ZLWR.01._SX163_SY280_SCRMZZZZZZZ_.jpg status=200
+[2025-02-02 16:15:27:787] [INFO][NetworkManager] 	Network Finished: http://ecx.images-amazon.com/images/P/B01APSXKJO.01._SX163_SY280_SCRMZZZZZZZ_.jpg status=200
+[2025-02-02 16:15:27:858] [INFO][NetworkManager] 	Network Finished: https://todo-ta-g7g.amazon.com/FionaTodoListProxy/removeItems?type=NAMS&action=GET&key=NewRegistration&complete_status=COMPLETED status=200
+[2025-02-02 16:15:27:859] [INFO][LocalTodoManager] Starting to Process the to be done actions
+[2025-02-02 16:15:27:860] [INFO][LocalTodoManager] Success: on Queue actions.
+[2025-02-02 16:15:27:977] [INFO][NetworkManager] 	Network Finished: https://todo-ta-g7g.amazon.com/FionaTodoListProxy/removeItems?type=ACSR&action=SET&key=NONE&complete_status=COMPLETED status=200
+[2025-02-02 16:15:27:979] [INFO][LocalTodoManager] Starting to Process the to be done actions
+[2025-02-02 16:15:27:979] [INFO][LocalTodoManager] Success: on Queue actions.
+[2025-02-02 16:15:28:96] [INFO][NetworkManager] 	Network Finished: https://todo-ta-g7g.amazon.com/FionaTodoListProxy/removeItems?type=CPFM&action=DOWNLOAD&key=MigrationBroadcast&complete_status=UNRECOGNIZED status=200
+[2025-02-02 16:15:28:101] [INFO][CMetricsManager] Reporting the following metric 250202:161528 Mazama: I CSynchronizationManager:LoginSyncSucceeded:Timer=2209:
+[2025-02-02 16:15:28:101] [INFO][AppStateManager] Callback on sync finished son!
+[2025-02-02 16:15:33:613] [INFO][CMetricsManager] Reporting the following metric 250202:161533 Mazama: C Application:MZMA_AppExit:
+[2025-02-02 16:15:33:616] [INFO][CMetricsManager] Persisting metrics
+[2025-02-02 16:15:40:746] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I Application:Locale_es_MX:
+[2025-02-02 16:15:40:768] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I Application:AppOpenAutoProxy:
+[2025-02-02 16:15:40:769] [INFO][FalApplication] Initializing message manager
+[2025-02-02 16:15:40:770] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I MetricsManager:MetricsStorageLoadSucceeded:
+[2025-02-02 16:15:40:788] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I CLocalLibrary:LocalContent_TypeCount:FORMAT_0=0,FORMAT_1=0,FORMAT_2=0,FORMAT_3=0,FORMAT_4=0,FORMAT_5=0,FORMAT_6=0:
+[2025-02-02 16:15:40:798] [INFO][NetworkConnectivityMonitorWin32] Initial network connectivity: 1
+[2025-02-02 16:15:40:798] [INFO][InternetConnectivityMonitor] Network connectivity changed
+[2025-02-02 16:15:40:863] [INFO][InternetConnectivityMonitor] Internet connection detected
+[2025-02-02 16:15:40:863] [INFO][NetworkManager] 	Network Finished: https://www.amazon.com/ping status=200
+[2025-02-02 16:15:40:864] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: C Application:MZMA_AppInit:Timer=97,applicationShutdownByOSRatio=0,crashCount=0,crashDuringShutdownByOSRatio=0,crashOnCloseCount=0,crashOnCloseRatio=0,crashRatio=0:
+[2025-02-02 16:15:40:867] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I Application:ScreenResolution_1600x900:
+[2025-02-02 16:15:40:867] [INFO][CMetricsManager] Persisting metrics
+[2025-02-02 16:15:40:867] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I Application:UserOSWindows:
+[2025-02-02 16:15:40:867] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I Application:MZMA_CPUArchitecture_x86_64:
+[2025-02-02 16:15:40:867] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I Application:UserOSWindows_10_0:
+[2025-02-02 16:15:40:867] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I Application:UserOSWindows_GUI_LogicalDPI_100:
+[2025-02-02 16:15:40:867] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I Application:MZMA_OpenWithAutomaticUpdatesEnabled:
+[2025-02-02 16:15:40:872] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I RendererTest:Triggered:
+[2025-02-02 16:15:40:932] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I RendererTest:PlatformInformationRetrieval:Timer=60:
+[2025-02-02 16:15:40:932] [INFO][CMetricsManager] Reporting the following metric 250202:161540 Mazama: I DictionaryHandler:DictionaryEnabledAtStartup:
+[2025-02-02 16:15:41:380] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I Library:GetAllDevicesWithCollectionsInitiated:
+[2025-02-02 16:15:41:392] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I BookListStateManager:AppStartInTileView:
+[2025-02-02 16:15:41:394] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I ToolBarWrapper:MZMA_SortByAuthor:
+[2025-02-02 16:15:41:469] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I Application:ThemeEngineAppliedLightTheme:
+[2025-02-02 16:15:41:559] [INFO][LibraryManager] Loading libraries
+[2025-02-02 16:15:41:561] [INFO][LibraryManager] Reporting local library metrics
+[2025-02-02 16:15:41:561] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I Library:LocalContentTypeCountTopaz:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:15:41:561] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I Library:LocalContentTypeCountMobi7:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:15:41:561] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I Library:LocalContentTypeCountMobi8:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:15:41:561] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I Library:LocalContentTypeCountYJ:FixedLayout,Owned,Sideloaded:
+[2025-02-02 16:15:41:561] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I Library:LocalContentTypeCountMOP:Owned,Sideloaded:
+[2025-02-02 16:15:41:561] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I Library:LocalContentTypeCountPDF:Owned,Sideloaded:
+[2025-02-02 16:15:41:561] [INFO][LibraryManager] Local library metrics reported.
+[2025-02-02 16:15:41:579] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I AppStateManager:MZMA_ShowLib:
+[2025-02-02 16:15:41:678] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I Library:MZMA_LoadLibraryTime:Timer=99:
+[2025-02-02 16:15:41:679] [INFO][ReaderPluginRegistry] Loading plugins...
+[2025-02-02 16:15:41:679] [INFO][ReaderPluginRegistry] Found plugin:flashcardsplugin.dll
+[2025-02-02 16:15:41:711] [INFO][ReaderPluginRegistry] Plugin flashcardsplugin was successfully loaded with ID:flashcardsplugin
+[2025-02-02 16:15:41:711] [INFO][flashcardsplugin/Flashcards:FlashcardsPlugin] Initializing Flashcards plugin version x.y.z
+[2025-02-02 16:15:41:711] [WARN][CMetricsManager] Metric timer InitializeTime canceled that doesn't exist...
+[2025-02-02 16:15:41:711] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I KRX:PluginInitTimeSuccess_flashcardsplugin:Timer=0:
+[2025-02-02 16:15:41:711] [INFO][ReaderPluginRegistry] Found plugin:KeduFTUEPlugin.dll
+[2025-02-02 16:15:41:763] [INFO][ReaderPluginRegistry] Plugin KeduFTUEPlugin was successfully loaded with ID:keduftueplugin
+[2025-02-02 16:15:41:768] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I KRX:PluginInitTimeSuccess_KeduFTUEPlugin:Timer=4:
+[2025-02-02 16:15:41:768] [INFO][ReaderPluginRegistry] Found plugin:kloplugin.dll
+[2025-02-02 16:15:41:793] [INFO][ReaderPluginRegistry] Plugin kloplugin was successfully loaded with ID:KloPlugin
+[2025-02-02 16:15:41:793] [INFO][kloplugin/Klo:Plugin] Initializing X-Ray plugin version: x.y.z
+[2025-02-02 16:15:41:793] [INFO][CMetricsManager] Reporting the following metric 250202:161541 Mazama: I KRX:PluginInitTimeSuccess_kloplugin:Timer=0:
+[2025-02-02 16:15:41:793] [INFO][ReaderPluginRegistry] Found plugin:notebookexportplugin.dll
+[2025-02-02 16:15:41:818] [INFO][ReaderPluginRegistry] Plugin notebookexportplugin was successfully loaded with ID:notebookexportplugin
+[2025-02-02 16:15:42:748] [INFO][CMetricsManager] Reporting the following metric 250202:161542 Mazama: I KRX:PluginInitTimeSuccess_notebookexportplugin:Timer=930:
+[2025-02-02 16:15:42:748] [INFO][CMetricsManager] Reporting the following metric 250202:161542 Mazama: I KRX:PluginsLoadedSuccess:
+[2025-02-02 16:15:42:748] [INFO][CMetricsManager] Reporting the following metric 250202:161542 Mazama: I KRX:PluginsLoadTime:Timer=1069:
+[2025-02-02 16:15:43:69] [INFO][AppStateManager] Sync time updated
+[2025-02-02 16:15:43:69] [INFO][CMetricsManager] Reporting the following metric 250202:161543 Mazama: I AppStateManager:AppOpenWithPhlDisabled:
+[2025-02-02 16:15:43:69] [INFO][CMetricsManager] Reporting the following metric 250202:161543 Mazama: I Application:AppLoadTime:Timer=6458:
+[2025-02-02 16:15:43:70] [INFO][CMetricsManager] Reporting the following metric 250202:161543 Mazama: I RendererTest:Finished:Timer=2198:
+[2025-02-02 16:15:43:70] [INFO][CMetricsManager] Reporting the following metric 250202:161543 Mazama: I RendererTest:Success:UserOSWindows_10_0:
+[2025-02-02 16:15:43:70] [INFO][DeviceInformationLogger] This device is eligible for YJ
+[2025-02-02 16:15:43:85] [INFO][flashcardsplugin/Flashcards:FlashcardsPlugin] Obtained directed ID, completing initialization
+[2025-02-02 16:15:43:207] [INFO][CMetricsManager] Reporting the following metric 250202:161543 Mazama: I KindleFlashcards:InitializeTime:Timer=1496:
+[2025-02-02 16:15:43:216] [INFO][CMetricsManager] Reporting the following metric 250202:161543 Mazama: I DeviceMessenger:MessagingMessageBatchSent:
+[2025-02-02 16:15:43:487] [INFO][CMetricsManager] Reporting the following metric 250202:161543 Mazama: I Library:GetAllDevicesWithCollectionsSuccess:
+[2025-02-02 16:15:43:487] [INFO][NetworkManager] 	Network Finished: https://cde-ta-g7g.amazon.com/FionaCDEServiceEngine/getAllDevicesWithCollections status=200
+[2025-02-02 16:15:43:679] [INFO][NetworkManager] 	Network Finished: https://todo-ta-g7g.amazon.com/FionaTodoListProxy/getItems status=200
+[2025-02-02 16:15:43:681] [INFO][LocalTodoManager] Success: Queue on SyncRequest finished 
+[2025-02-02 16:15:43:681] [INFO][CMetricsManager] Reporting the following metric 250202:161543 Mazama: I CProcessTodoAnnotationsCommand:ProcessTodoAnnotationsSuccess:
+[2025-02-02 16:15:43:684] [INFO][CMetricsManager] Reporting the following metric 250202:161543 Mazama: I CSynchronizationManager:LaunchSyncSucceeded:Timer=934:
+[2025-02-02 16:15:43:684] [INFO][AppStateManager] Callback on sync finished son!
+[2025-02-02 16:15:43:744] [INFO][CMetricsManager] Reporting the following metric 250202:161543 Mazama: I DeviceMessenger:MessagingMessageSuccess:
+[2025-02-02 16:15:43:758] [INFO][NetworkManager] 	Network Finished: https://device-messaging-na.amazon.com/PostMessages status=200
+[2025-02-02 16:15:44:770] [INFO][CMetricsManager] Reporting the following metric 250202:161544 Mazama: C Application:MZMA_AppExit:
+[2025-02-02 16:15:44:771] [INFO][CMetricsManager] Persisting metrics
+[2025-02-12 07:29:04:427] [INFO][CMetricsManager] Reporting the following metric 250212:072904 Mazama: I Application:Locale_es_MX:
+[2025-02-12 07:29:09:183] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Application:AppOpenAutoProxy:
+[2025-02-12 07:29:09:184] [INFO][FalApplication] Initializing message manager
+[2025-02-12 07:29:09:198] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I MetricsManager:MetricsStorageLoadSucceeded:
+[2025-02-12 07:29:09:239] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I CLocalLibrary:LocalContent_TypeCount:FORMAT_0=0,FORMAT_1=0,FORMAT_2=0,FORMAT_3=0,FORMAT_4=0,FORMAT_5=0,FORMAT_6=0:
+[2025-02-12 07:29:09:287] [INFO][NetworkConnectivityMonitorWin32] Initial network connectivity: 1
+[2025-02-12 07:29:09:287] [INFO][InternetConnectivityMonitor] Network connectivity changed
+[2025-02-12 07:29:09:342] [INFO][InternetConnectivityMonitor] Internet connection detected
+[2025-02-12 07:29:09:342] [INFO][NetworkManager] 	Network Finished: https://www.amazon.com/ping status=200
+[2025-02-12 07:29:09:343] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: C Application:MZMA_AppInit:applicationShutdownByOSRatio=0,crashCount=1,crashDuringShutdownByOSRatio=0,crashOnCloseCount=1,crashOnCloseRatio=0,crashRatio=0:
+[2025-02-12 07:29:09:343] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: C Application:MZMA_AppInit:Timer=4865,applicationShutdownByOSRatio=0,crashCount=1,crashDuringShutdownByOSRatio=0,crashOnCloseCount=1,crashOnCloseRatio=100,crashRatio=100:
+[2025-02-12 07:29:09:347] [INFO][CMetricsManager] Persisting metrics
+[2025-02-12 07:29:09:350] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Application:ScreenResolution_1600x900:
+[2025-02-12 07:29:09:350] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Application:UserOSWindows:
+[2025-02-12 07:29:09:350] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Application:MZMA_CPUArchitecture_x86_64:
+[2025-02-12 07:29:09:350] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Application:UserOSWindows_10_0:
+[2025-02-12 07:29:09:350] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Application:UserOSWindows_GUI_LogicalDPI_100:
+[2025-02-12 07:29:09:350] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Application:MZMA_OpenWithAutomaticUpdatesEnabled:
+[2025-02-12 07:29:09:357] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I RendererTest:Triggered:
+[2025-02-12 07:29:09:489] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I RendererTest:PlatformInformationRetrieval:Timer=132:
+[2025-02-12 07:29:09:490] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I DictionaryHandler:DictionaryEnabledAtStartup:
+[2025-02-12 07:29:09:643] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Library:GetAllDevicesWithCollectionsInitiated:
+[2025-02-12 07:29:09:656] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I BookListStateManager:AppStartInTileView:
+[2025-02-12 07:29:09:658] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I ToolBarWrapper:MZMA_SortByAuthor:
+[2025-02-12 07:29:09:702] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Application:ThemeEngineAppliedLightTheme:
+[2025-02-12 07:29:09:968] [INFO][LibraryManager] Loading libraries
+[2025-02-12 07:29:09:970] [INFO][LibraryManager] Reporting local library metrics
+[2025-02-12 07:29:09:970] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Library:LocalContentTypeCountTopaz:FixedLayout,Owned,Sideloaded:
+[2025-02-12 07:29:09:970] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Library:LocalContentTypeCountMobi7:FixedLayout,Owned,Sideloaded:
+[2025-02-12 07:29:09:970] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Library:LocalContentTypeCountMobi8:FixedLayout,Owned,Sideloaded:
+[2025-02-12 07:29:09:970] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Library:LocalContentTypeCountYJ:FixedLayout,Owned,Sideloaded:
+[2025-02-12 07:29:09:970] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Library:LocalContentTypeCountMOP:Owned,Sideloaded:
+[2025-02-12 07:29:09:970] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I Library:LocalContentTypeCountPDF:Owned,Sideloaded:
+[2025-02-12 07:29:09:970] [INFO][LibraryManager] Local library metrics reported.
+[2025-02-12 07:29:09:990] [INFO][CMetricsManager] Reporting the following metric 250212:072909 Mazama: I AppStateManager:MZMA_ShowLib:
+[2025-02-12 07:29:10:100] [INFO][CMetricsManager] Reporting the following metric 250212:072910 Mazama: I Library:MZMA_LoadLibraryTime:Timer=110:
+[2025-02-12 07:29:10:100] [INFO][ReaderPluginRegistry] Loading plugins...
+[2025-02-12 07:29:10:101] [INFO][ReaderPluginRegistry] Found plugin:flashcardsplugin.dll
+[2025-02-12 07:29:10:127] [INFO][ReaderPluginRegistry] Plugin flashcardsplugin was successfully loaded with ID:flashcardsplugin
+[2025-02-12 07:29:10:127] [INFO][flashcardsplugin/Flashcards:FlashcardsPlugin] Initializing Flashcards plugin version x.y.z
+[2025-02-12 07:29:10:127] [WARN][CMetricsManager] Metric timer InitializeTime canceled that doesn't exist...
+[2025-02-12 07:29:10:128] [INFO][CMetricsManager] Reporting the following metric 250212:072910 Mazama: I KRX:PluginInitTimeSuccess_flashcardsplugin:Timer=0:
+[2025-02-12 07:29:10:128] [INFO][ReaderPluginRegistry] Found plugin:KeduFTUEPlugin.dll
+[2025-02-12 07:29:10:180] [INFO][ReaderPluginRegistry] Plugin KeduFTUEPlugin was successfully loaded with ID:keduftueplugin
+[2025-02-12 07:29:10:187] [INFO][CMetricsManager] Reporting the following metric 250212:072910 Mazama: I KRX:PluginInitTimeSuccess_KeduFTUEPlugin:Timer=6:
+[2025-02-12 07:29:10:188] [INFO][ReaderPluginRegistry] Found plugin:kloplugin.dll
+[2025-02-12 07:29:10:207] [INFO][ReaderPluginRegistry] Plugin kloplugin was successfully loaded with ID:KloPlugin
+[2025-02-12 07:29:10:207] [INFO][kloplugin/Klo:Plugin] Initializing X-Ray plugin version: x.y.z
+[2025-02-12 07:29:10:207] [INFO][CMetricsManager] Reporting the following metric 250212:072910 Mazama: I KRX:PluginInitTimeSuccess_kloplugin:Timer=0:
+[2025-02-12 07:29:10:208] [INFO][ReaderPluginRegistry] Found plugin:notebookexportplugin.dll
+[2025-02-12 07:29:10:225] [INFO][ReaderPluginRegistry] Plugin notebookexportplugin was successfully loaded with ID:notebookexportplugin
+[2025-02-12 07:29:11:166] [INFO][CMetricsManager] Reporting the following metric 250212:072911 Mazama: I KRX:PluginInitTimeSuccess_notebookexportplugin:Timer=941:
+[2025-02-12 07:29:11:166] [INFO][CMetricsManager] Reporting the following metric 250212:072911 Mazama: I KRX:PluginsLoadedSuccess:
+[2025-02-12 07:29:11:166] [INFO][CMetricsManager] Reporting the following metric 250212:072911 Mazama: I KRX:PluginsLoadTime:Timer=1066:
+[2025-02-12 07:29:11:664] [INFO][AppStateManager] Sync time updated
+[2025-02-12 07:29:11:665] [INFO][CMetricsManager] Reporting the following metric 250212:072911 Mazama: I AppStateManager:AppOpenWithPhlDisabled:
+[2025-02-12 07:29:11:665] [INFO][CMetricsManager] Reporting the following metric 250212:072911 Mazama: I Application:AppLoadTime:Timer=13712:
+[2025-02-12 07:29:11:666] [INFO][CMetricsManager] Reporting the following metric 250212:072911 Mazama: I RendererTest:Finished:Timer=2309:
+[2025-02-12 07:29:11:666] [INFO][CMetricsManager] Reporting the following metric 250212:072911 Mazama: I RendererTest:Success:UserOSWindows_10_0:
+[2025-02-12 07:29:11:666] [INFO][DeviceInformationLogger] This device is eligible for YJ
+[2025-02-12 07:29:11:683] [INFO][flashcardsplugin/Flashcards:FlashcardsPlugin] Obtained directed ID, completing initialization
+[2025-02-12 07:29:11:818] [INFO][CMetricsManager] Reporting the following metric 250212:072911 Mazama: I KindleFlashcards:InitializeTime:Timer=1690:
+[2025-02-12 07:29:11:828] [INFO][CMetricsManager] Reporting the following metric 250212:072911 Mazama: I DeviceMessenger:MessagingMessageBatchSent:
+[2025-02-12 07:29:12:298] [INFO][CMetricsManager] Reporting the following metric 250212:072912 Mazama: I Library:GetAllDevicesWithCollectionsSuccess:
+[2025-02-12 07:29:12:298] [INFO][NetworkManager] 	Network Finished: https://cde-ta-g7g.amazon.com/FionaCDEServiceEngine/getAllDevicesWithCollections status=200
+[2025-02-12 07:29:12:448] [INFO][NetworkManager] 	Network Finished: https://todo-ta-g7g.amazon.com/FionaTodoListProxy/syncMetaData?last_sync_time=2025-02-02T16%3A15%3A27%2B0000%3BsoftwareVersion%3A64251%3BSE%3AF%3BSC%3AF%3BCS%3AS%3BCT%3AF%3BST%3AKS-15000000000009%2CPeriodical-1738512927636%2CKB-15000000000049%2C status=200
+[2025-02-12 07:29:12:548] [INFO][CMetricsManager] Reporting the following metric 250212:072912 Mazama: I DeviceMessenger:MessagingMessageSuccess:
+[2025-02-12 07:29:12:558] [INFO][NetworkManager] 	Network Finished: https://device-messaging-na.amazon.com/PostMessages status=200
+[2025-02-12 07:29:12:671] [INFO][NetworkManager] 	Network Finished: https://todo-ta-g7g.amazon.com/FionaTodoListProxy/getItems status=200
+[2025-02-12 07:29:12:672] [INFO][LocalTodoManager] Success: Queue on SyncRequest finished 
+[2025-02-12 07:29:12:672] [INFO][CMetricsManager] Reporting the following metric 250212:072912 Mazama: I CProcessTodoAnnotationsCommand:TodoItemAnnotationsAdded:
+[2025-02-12 07:29:12:672] [INFO][LocalTodoManager] Starting to Process the to be done actions
+[2025-02-12 07:29:12:673] [INFO][CSendMetricsCommand] 250212:072912 Mazama: I CMetricsManager:MetricsReportedSinceLastPush:Count=185:
+[2025-02-12 07:29:12:673] [INFO][CSendMetricsCommand] 250212:072912 Mazama: I CMetricsManager:MetricsReportedBelowPushLimit:Count=185:
+[2025-02-12 07:29:12:684] [INFO][CMetricsManager] Reporting the following metric 250212:072912 Mazama: I CProcessTodoAnnotationsCommand:ProcessTodoAnnotationsSuccess:
+[2025-02-12 07:29:13:178] [INFO][NetworkManager] 	Network Finished: https://det-ta-g7g.amazon.com/DeviceEventProxy/MessageLogServlet?key=1738512988676%3ASYSLOG%3AUPLOAD status=200
+[2025-02-12 07:29:13:179] [INFO][CMetricsManager] Reporting the following metric 250212:072913 Mazama: I CSendMetricsCommand:SendMetricsCommand:BatchCount,Success:
+[2025-02-12 07:29:13:179] [INFO][LocalTodoManager] Success: on Queue actions.
+[2025-02-12 07:29:13:313] [INFO][NetworkManager] 	Network Finished: https://todo-ta-g7g.amazon.com/FionaTodoListProxy/removeItems?type=CMND&action=SND&key=1738512988676:SYSLOG:UPLOAD&complete_status=COMPLETED status=200
+[2025-02-12 07:29:13:314] [INFO][CMetricsManager] Reporting the following metric 250212:072913 Mazama: I CSynchronizationManager:LaunchSyncSucceeded:Timer=2146:
+[2025-02-12 07:29:13:314] [INFO][AppStateManager] Callback on sync finished son!
+[2025-02-12 07:30:20:248] [INFO][CMetricsManager] Reporting the following metric 250212:073020 Mazama: C Application:MZMA_AppExit:
+[2025-02-12 07:30:20:251] [INFO][CMetricsManager] Persisting metrics

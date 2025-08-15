@@ -1,0 +1,78 @@
+[info]::[2025-Feb-04 01:31:41] (1968) Logger initialized.
+[info]::[2025-Feb-04 01:31:41] (1968) Version : 2.12.0.3
+[info]::[2025-Feb-04 01:31:41] (1968) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Checking if access core is running 
+[info]::[2025-Feb-04 01:31:41] (1968) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Connecting to access core via IPC 
+[info]::[2025-Feb-04 01:31:41] (1968) Desktop agent is not running, continue selfupdate
+[info]::[2025-Feb-04 01:31:41] (1968) Max retry number is = 5
+[warning]::[2025-Feb-04 01:31:42] (1968) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\a1d3-1c02-97fe-4162\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Feb-04 01:31:42] (1968) ODIS is already in extracted locationC:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\a1d3-1c02-97fe-4162\Setup\AdskInstallerUpdateCheck.exe. Ignoring copy to temp location
+[warning]::[2025-Feb-04 01:31:42] (1968) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\a1d3-1c02-97fe-4162\Setup\AdskInstallerUpdateCheck.exe ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Feb-04 01:31:42] (1968) Logger ends.
+[info]::[2025-Feb-04 01:31:42] (13428) Logger initialized.
+[info]::[2025-Feb-04 01:31:42] (13428) Version : 2.12.0.3
+[info]::[2025-Feb-04 01:31:42] (13428) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Checking if access core is running 
+[info]::[2025-Feb-04 01:31:42] (13428) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Connecting to access core via IPC 
+[info]::[2025-Feb-04 01:31:42] (13428) Desktop agent is not running, continue selfupdate
+[info]::[2025-Feb-04 01:31:42] (13428) Max retry number is = 5
+[warning]::[2025-Feb-04 01:31:42] (13428) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\a1d3-1c02-97fe-4162\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[warning]::[2025-Feb-04 01:31:42] (13428) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\a1d3-1c02-97fe-4162\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Feb-04 01:33:27] (13428) Initializing AnalyticsHandler
+[warning]::[2025-Feb-04 01:33:27] (13428) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\a1d3-1c02-97fe-4162\Setup\adp_wrapper.dll ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Feb-04 01:33:27] (13428) initialization status:DDA_STATUS_SUCCESS
+[info]::[2025-Feb-04 01:33:27] (13428) Uninitializing ADP
+[info]::[2025-Feb-04 01:33:27] (13428) Logger ends.
+[info]::[2025-Mar-21 20:22:45] (16092) Logger initialized.
+[info]::[2025-Mar-21 20:22:45] (16092) Version : 2.13.0.10
+[info]::[2025-Mar-21 20:22:45] (16092) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Checking if access core is running 
+[info]::[2025-Mar-21 20:22:45] (16092) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Connecting to access core via IPC 
+[info]::[2025-Mar-21 20:22:45] (16092) Sending request to shutdown desktop agent.
+[info]::[2025-Mar-21 20:22:46] (16092) Checking the running status of desktop agent, pid: 11764
+[info]::[2025-Mar-21 20:22:46] (16092) [ Autodesk::DDAUtils::ProcessInstanceUtilsImpl::IsProcessRunning ]  Checking process running status:  11764 
+[info]::[2025-Mar-21 20:22:46] (16092) [ Autodesk::DDAUtils::ProcessInstanceUtilsImpl::IsProcessRunning ]  Process handle exist:  11764 
+[info]::[2025-Mar-21 20:22:47] (16092) [ Autodesk::DDAUtils::ProcessInstanceUtilsImpl::IsProcessRunning ]  WaitForSingleObject called, ret:  0 
+[info]::[2025-Mar-21 20:22:47] (16092) Desktop agent is shutdown, proceed with selfupdate
+[info]::[2025-Mar-21 20:22:47] (16092) Max retry number is = 5
+[warning]::[2025-Mar-21 20:22:49] (16092) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\9517-42e7-2e71-3f9d\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Mar-21 20:22:49] (16092) ODIS is already in extracted locationC:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\9517-42e7-2e71-3f9d\Setup\AdskInstallerUpdateCheck.exe. Ignoring copy to temp location
+[warning]::[2025-Mar-21 20:22:50] (16092) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\9517-42e7-2e71-3f9d\Setup\AdskInstallerUpdateCheck.exe ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Mar-21 20:22:50] (16092) Logger ends.
+[info]::[2025-Mar-21 20:22:50] (7408) Logger initialized.
+[info]::[2025-Mar-21 20:22:50] (7408) Version : 2.13.0.10
+[info]::[2025-Mar-21 20:22:50] (7408) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Checking if access core is running 
+[info]::[2025-Mar-21 20:22:50] (7408) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Connecting to access core via IPC 
+[info]::[2025-Mar-21 20:22:50] (7408) Desktop agent is not running, continue selfupdate
+[info]::[2025-Mar-21 20:22:50] (7408) Max retry number is = 5
+[warning]::[2025-Mar-21 20:22:50] (7408) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\9517-42e7-2e71-3f9d\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[warning]::[2025-Mar-21 20:22:50] (7408) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\9517-42e7-2e71-3f9d\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Mar-21 20:24:51] (7408) Initializing AnalyticsHandler
+[warning]::[2025-Mar-21 20:24:51] (7408) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\9517-42e7-2e71-3f9d\Setup\adp_wrapper.dll ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Mar-21 20:24:51] (7408) initialization status:DDA_STATUS_SUCCESS
+[info]::[2025-Mar-21 20:24:51] (7408) Uninitializing ADP
+[info]::[2025-Mar-21 20:24:51] (7408) Logger ends.
+[info]::[2025-Jul-21 11:16:47] (18320) Logger initialized.
+[info]::[2025-Jul-21 11:16:47] (18320) Version : 2.15.0.9
+[info]::[2025-Jul-21 11:16:47] (18320) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Checking if access core is running 
+[info]::[2025-Jul-21 11:16:47] (18320) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Connecting to access core via IPC 
+[info]::[2025-Jul-21 11:16:47] (18320) Sending request to shutdown desktop agent.
+[info]::[2025-Jul-21 11:16:47] (18320) Checking the running status of desktop agent, pid: 744
+[info]::[2025-Jul-21 11:16:47] (18320) [ Autodesk::DDAUtils::ProcessInstanceUtilsImpl::IsProcessRunning ]  Checking process running status:  744 
+[info]::[2025-Jul-21 11:16:47] (18320) [ Autodesk::DDAUtils::ProcessInstanceUtilsImpl::IsProcessRunning ]  Process handle exist:  744 
+[info]::[2025-Jul-21 11:16:47] (18320) [ Autodesk::DDAUtils::ProcessInstanceUtilsImpl::IsProcessRunning ]  WaitForSingleObject called, ret:  0 
+[info]::[2025-Jul-21 11:16:47] (18320) Desktop agent is shutdown, proceed with selfupdate
+[info]::[2025-Jul-21 11:16:47] (18320) Max retry number is = 5
+[warning]::[2025-Jul-21 11:16:48] (18320) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\d0e3-4cb2-66d6-2918\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[warning]::[2025-Jul-21 11:16:48] (18320) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\d0e3-4cb2-66d6-2918\Setup\AdskInstallerUpdateCheck.exe ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Jul-21 11:16:48] (18320) Logger ends.
+[info]::[2025-Jul-21 11:16:48] (18368) Logger initialized.
+[info]::[2025-Jul-21 11:16:48] (18368) Version : 2.15.0.9
+[info]::[2025-Jul-21 11:16:48] (18368) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Checking if access core is running 
+[info]::[2025-Jul-21 11:16:48] (18368) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Connecting to access core via IPC 
+[info]::[2025-Jul-21 11:16:48] (18368) Desktop agent is not running, continue selfupdate
+[info]::[2025-Jul-21 11:16:48] (18368) Max retry number is = 5
+[warning]::[2025-Jul-21 11:16:48] (18368) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\d0e3-4cb2-66d6-2918\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[warning]::[2025-Jul-21 11:16:48] (18368) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\d0e3-4cb2-66d6-2918\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Jul-21 11:18:41] (18368) Initializing AnalyticsHandler
+[warning]::[2025-Jul-21 11:18:41] (18368) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\l_a_m\AppData\Local\Temp\odis_download_dest\d0e3-4cb2-66d6-2918\Setup\adp_wrapper.dll ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Jul-21 11:18:41] (18368) initialization status:DDA_STATUS_SUCCESS
+[info]::[2025-Jul-21 11:18:41] (18368) Uninitializing ADP
+[info]::[2025-Jul-21 11:18:41] (18368) Logger ends.

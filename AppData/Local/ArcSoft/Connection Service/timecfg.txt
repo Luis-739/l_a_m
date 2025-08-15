@@ -1,0 +1,1 @@
+pc=1d;it=0h;rg=0d;ad=15d;id=30d;lg=30d;tc=30d;cu=30d;

@@ -1,0 +1,10 @@
+[user]
+	name = Luis-739
+	email = luisalbertoml6546@gmail.com
+[filter "lfs"]
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+[gui]
+	recentrepo = F:/Respaldo/29 marzo 2024/Descargas/Cursos/DEVF/Practicas/Veterinaria

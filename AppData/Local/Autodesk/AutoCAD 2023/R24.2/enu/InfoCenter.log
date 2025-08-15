@@ -1,0 +1,450 @@
+04/02/2025 01:07:29 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+04/02/2025 01:07:49 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+04/02/2025 01:07:49 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+04/02/2025 01:07:49 a. m.: Error executing network check
+04/02/2025 01:07:49 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+04/02/2025 01:07:49 a. m.: Error executing network check
+04/02/2025 01:07:49 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+04/02/2025 01:10:30 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+04/02/2025 01:10:35 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+04/02/2025 01:10:35 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+04/02/2025 01:10:35 a. m.: Error executing network check
+04/02/2025 01:10:35 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+04/02/2025 01:10:35 a. m.: Error executing network check
+04/02/2025 01:10:35 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+04/02/2025 06:42:15 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+04/02/2025 06:42:29 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+04/02/2025 06:42:29 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+04/02/2025 06:42:29 p. m.: Error executing network check
+04/02/2025 06:42:29 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+04/02/2025 06:42:29 p. m.: Error executing network check
+04/02/2025 06:42:29 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+08/02/2025 05:37:17 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+08/02/2025 05:37:20 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+08/02/2025 05:37:20 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+08/02/2025 05:37:21 p. m.: Error executing network check
+08/02/2025 05:37:21 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+08/02/2025 05:37:21 p. m.: Error executing network check
+08/02/2025 05:37:21 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+08/02/2025 09:03:52 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+08/02/2025 09:03:55 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+08/02/2025 09:03:56 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+08/02/2025 09:03:56 p. m.: Error executing network check
+08/02/2025 09:03:56 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+08/02/2025 09:03:56 p. m.: Error executing network check
+08/02/2025 09:03:56 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/03/2025 12:43:03 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/03/2025 12:43:07 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/03/2025 12:43:07 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/03/2025 12:43:07 a. m.: Error executing network check
+05/03/2025 12:43:07 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/03/2025 12:43:07 a. m.: Error executing network check
+05/03/2025 12:43:07 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+15/03/2025 06:23:58 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+15/03/2025 06:24:01 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+15/03/2025 06:24:01 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+15/03/2025 06:24:01 p. m.: Error executing network check
+15/03/2025 06:24:01 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+15/03/2025 06:24:01 p. m.: Error executing network check
+15/03/2025 06:24:01 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+15/03/2025 06:31:03 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+15/03/2025 06:31:06 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+15/03/2025 06:31:06 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+15/03/2025 06:31:06 p. m.: Error executing network check
+15/03/2025 06:31:06 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+15/03/2025 06:31:06 p. m.: Error executing network check
+15/03/2025 06:31:06 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+17/03/2025 01:25:32 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+17/03/2025 01:25:36 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+17/03/2025 01:25:36 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+17/03/2025 01:25:36 a. m.: Error executing network check
+17/03/2025 01:25:36 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+17/03/2025 01:25:36 a. m.: Error executing network check
+17/03/2025 01:25:36 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+18/03/2025 11:54:56 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+18/03/2025 11:54:59 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+18/03/2025 11:54:59 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+18/03/2025 11:54:59 p. m.: Error executing network check
+18/03/2025 11:54:59 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+18/03/2025 11:54:59 p. m.: Error executing network check
+18/03/2025 11:54:59 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:18:37 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+19/03/2025 10:18:40 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+19/03/2025 10:18:40 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+19/03/2025 10:18:40 p. m.: Error executing network check
+19/03/2025 10:18:40 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:18:40 p. m.: Error executing network check
+19/03/2025 10:18:40 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:20:35 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+19/03/2025 10:20:37 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+19/03/2025 10:20:37 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+19/03/2025 10:20:37 p. m.: Error executing network check
+19/03/2025 10:20:37 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:20:37 p. m.: Error executing network check
+19/03/2025 10:20:37 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:22:07 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+19/03/2025 10:22:10 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+19/03/2025 10:22:10 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+19/03/2025 10:22:10 p. m.: Error executing network check
+19/03/2025 10:22:10 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:22:10 p. m.: Error executing network check
+19/03/2025 10:22:10 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:23:27 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+19/03/2025 10:23:29 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+19/03/2025 10:23:29 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+19/03/2025 10:23:29 p. m.: Error executing network check
+19/03/2025 10:23:29 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:23:29 p. m.: Error executing network check
+19/03/2025 10:23:29 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:33:26 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+19/03/2025 10:33:29 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+19/03/2025 10:33:29 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+19/03/2025 10:33:29 p. m.: Error executing network check
+19/03/2025 10:33:29 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:33:29 p. m.: Error executing network check
+19/03/2025 10:33:29 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:38:19 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+19/03/2025 10:38:22 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+19/03/2025 10:38:22 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+19/03/2025 10:38:22 p. m.: Error executing network check
+19/03/2025 10:38:22 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:38:22 p. m.: Error executing network check
+19/03/2025 10:38:22 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:39:47 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+19/03/2025 10:39:49 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+19/03/2025 10:39:49 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+19/03/2025 10:39:49 p. m.: Error executing network check
+19/03/2025 10:39:49 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:39:49 p. m.: Error executing network check
+19/03/2025 10:39:49 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:40:03 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+19/03/2025 10:40:05 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+19/03/2025 10:40:05 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+19/03/2025 10:40:05 p. m.: Error executing network check
+19/03/2025 10:40:05 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+19/03/2025 10:40:05 p. m.: Error executing network check
+19/03/2025 10:40:05 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+31/03/2025 11:44:41 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+31/03/2025 11:44:49 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+31/03/2025 11:44:49 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+31/03/2025 11:44:49 p. m.: Error executing network check
+31/03/2025 11:44:49 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+31/03/2025 11:44:49 p. m.: Error executing network check
+31/03/2025 11:44:49 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/05/2025 11:36:48 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/05/2025 11:36:52 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/05/2025 11:36:52 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/05/2025 11:36:52 p. m.: Error executing network check
+05/05/2025 11:36:52 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/05/2025 11:36:52 p. m.: Error executing network check
+05/05/2025 11:36:52 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/05/2025 11:59:04 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/05/2025 11:59:06 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/05/2025 11:59:06 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/05/2025 11:59:06 p. m.: Error executing network check
+05/05/2025 11:59:06 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/05/2025 11:59:06 p. m.: Error executing network check
+05/05/2025 11:59:06 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/05/2025 11:59:47 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/05/2025 11:59:49 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/05/2025 11:59:49 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/05/2025 11:59:49 p. m.: Error executing network check
+05/05/2025 11:59:49 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/05/2025 11:59:49 p. m.: Error executing network check
+05/05/2025 11:59:49 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+06/05/2025 01:29:00 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+06/05/2025 01:29:05 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+06/05/2025 01:29:05 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+06/05/2025 01:29:05 p. m.: Error executing network check
+06/05/2025 01:29:05 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+06/05/2025 01:29:05 p. m.: Error executing network check
+06/05/2025 01:29:05 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+06/05/2025 01:30:52 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+06/05/2025 01:30:55 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+06/05/2025 01:30:55 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+06/05/2025 01:30:55 p. m.: Error executing network check
+06/05/2025 01:30:55 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+06/05/2025 01:30:55 p. m.: Error executing network check
+06/05/2025 01:30:55 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+25/05/2025 02:01:45 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+25/05/2025 02:01:49 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+25/05/2025 02:01:49 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+25/05/2025 02:01:49 a. m.: Error executing network check
+25/05/2025 02:01:49 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+25/05/2025 02:01:49 a. m.: Error executing network check
+25/05/2025 02:01:49 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+27/06/2025 06:01:46 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+27/06/2025 06:01:50 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+27/06/2025 06:01:50 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+27/06/2025 06:01:50 p. m.: Error executing network check
+27/06/2025 06:01:50 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+27/06/2025 06:01:50 p. m.: Error executing network check
+27/06/2025 06:01:50 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+29/06/2025 11:08:27 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+29/06/2025 11:08:30 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+29/06/2025 11:08:30 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+29/06/2025 11:08:30 a. m.: Error executing network check
+29/06/2025 11:08:30 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+29/06/2025 11:08:30 a. m.: Error executing network check
+29/06/2025 11:08:30 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+29/06/2025 11:18:19 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+29/06/2025 11:18:22 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+29/06/2025 11:18:22 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+29/06/2025 11:18:22 a. m.: Error executing network check
+29/06/2025 11:18:22 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+29/06/2025 11:18:22 a. m.: Error executing network check
+29/06/2025 11:18:22 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+29/06/2025 11:22:05 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+29/06/2025 11:22:07 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+29/06/2025 11:22:07 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+29/06/2025 11:22:07 a. m.: Error executing network check
+29/06/2025 11:22:07 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+29/06/2025 11:22:07 a. m.: Error executing network check
+29/06/2025 11:22:07 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+29/06/2025 11:42:41 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+29/06/2025 11:42:43 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+29/06/2025 11:42:43 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+29/06/2025 11:42:43 a. m.: Error executing network check
+29/06/2025 11:42:43 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+29/06/2025 11:42:43 a. m.: Error executing network check
+29/06/2025 11:42:43 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+29/06/2025 08:52:49 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+29/06/2025 08:52:53 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+29/06/2025 08:52:53 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+29/06/2025 08:52:53 p. m.: Error executing network check
+29/06/2025 08:52:53 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+29/06/2025 08:52:53 p. m.: Error executing network check
+29/06/2025 08:52:53 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+30/06/2025 12:36:53 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+30/06/2025 12:36:56 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+30/06/2025 12:36:56 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+30/06/2025 12:36:56 a. m.: Error executing network check
+30/06/2025 12:36:56 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+30/06/2025 12:36:56 a. m.: Error executing network check
+30/06/2025 12:36:56 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:28:48 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:28:51 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:28:51 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:28:51 p. m.: Error executing network check
+05/07/2025 11:28:51 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:28:51 p. m.: Error executing network check
+05/07/2025 11:28:51 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:29:20 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:29:23 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:29:23 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:29:23 p. m.: Error executing network check
+05/07/2025 11:29:23 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:29:23 p. m.: Error executing network check
+05/07/2025 11:29:23 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:29:51 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:29:58 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:29:58 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:29:58 p. m.: Error executing network check
+05/07/2025 11:29:58 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:29:58 p. m.: Error executing network check
+05/07/2025 11:29:58 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:30:16 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:30:19 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:30:19 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:30:19 p. m.: Error executing network check
+05/07/2025 11:30:19 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:30:19 p. m.: Error executing network check
+05/07/2025 11:30:19 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:30:59 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:31:01 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:31:01 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:31:01 p. m.: Error executing network check
+05/07/2025 11:31:01 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:31:01 p. m.: Error executing network check
+05/07/2025 11:31:01 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:32:17 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:32:20 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:32:20 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:32:20 p. m.: Error executing network check
+05/07/2025 11:32:20 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:32:20 p. m.: Error executing network check
+05/07/2025 11:32:20 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:32:45 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:32:47 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:32:47 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:32:47 p. m.: Error executing network check
+05/07/2025 11:32:47 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:32:47 p. m.: Error executing network check
+05/07/2025 11:32:47 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:42:19 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:42:21 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:42:21 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:42:21 p. m.: Error executing network check
+05/07/2025 11:42:21 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:42:21 p. m.: Error executing network check
+05/07/2025 11:42:21 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:44:57 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:44:59 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:44:59 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:44:59 p. m.: Error executing network check
+05/07/2025 11:44:59 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:44:59 p. m.: Error executing network check
+05/07/2025 11:44:59 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:45:24 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:45:26 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:45:26 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:45:26 p. m.: Error executing network check
+05/07/2025 11:45:26 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:45:26 p. m.: Error executing network check
+05/07/2025 11:45:26 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:45:40 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:45:43 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:45:43 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:45:43 p. m.: Error executing network check
+05/07/2025 11:45:43 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:45:43 p. m.: Error executing network check
+05/07/2025 11:45:43 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:49:09 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:49:11 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:49:11 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:49:11 p. m.: Error executing network check
+05/07/2025 11:49:11 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:49:11 p. m.: Error executing network check
+05/07/2025 11:49:11 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:49:38 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:49:41 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:49:41 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:49:41 p. m.: Error executing network check
+05/07/2025 11:49:41 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:49:41 p. m.: Error executing network check
+05/07/2025 11:49:41 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:50:07 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:50:09 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:50:09 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:50:09 p. m.: Error executing network check
+05/07/2025 11:50:09 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:50:09 p. m.: Error executing network check
+05/07/2025 11:50:09 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:51:17 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:51:20 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:51:20 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:51:20 p. m.: Error executing network check
+05/07/2025 11:51:20 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:51:20 p. m.: Error executing network check
+05/07/2025 11:51:20 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:51:52 p. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+05/07/2025 11:51:58 p. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+05/07/2025 11:51:58 p. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+05/07/2025 11:51:58 p. m.: Error executing network check
+05/07/2025 11:51:58 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+05/07/2025 11:51:58 p. m.: Error executing network check
+05/07/2025 11:51:58 p. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+16/07/2025 12:36:51 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+16/07/2025 12:37:01 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+16/07/2025 12:37:01 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+16/07/2025 12:37:01 a. m.: Error executing network check
+16/07/2025 12:37:01 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+16/07/2025 12:37:01 a. m.: Error executing network check
+16/07/2025 12:37:01 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+10/08/2025 04:41:24 a. m.: Configuration Read from: C:\Users\l_a_m\AppData\Local\Autodesk\AutoCAD 2023\R24.2\enu\Support\infocenter.xml
+10/08/2025 04:41:28 a. m.: ICommunicationCenterConnector.SubAwareServiceUrl does not contain valid URL.
+ Attempting to load from registry
+10/08/2025 04:41:28 a. m.: System.Runtime.InteropServices.COMException (0x80040154): Retrieving the COM class factory for component with CLSID {CEE92F99-D9C7-4E46-9AB7-E3F705B9A543} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+   at Autodesk.Private.InfoCenter.CommunicationCenter.InitCommCenter()
+10/08/2025 04:41:28 a. m.: Error executing network check
+10/08/2025 04:41:28 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).
+10/08/2025 04:41:28 a. m.: Error executing network check
+10/08/2025 04:41:28 a. m.: Retrieving the COM class factory for component with CLSID {9E928A7C-095E-4F44-81C5-D4F14F4F0265} failed due to the following error: 80040154 Clase no registrada (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).

@@ -1,0 +1,1036 @@
+{
+   "addAudioButtonDescription": {
+      "description": "Ses ekleme etiketi",
+      "message": "Kendi sesinizi yükleyerek videoya ses ekleyin"
+   },
+   "addAudioButtonTitle": {
+      "description": "Ses ekleme düğmesi",
+      "message": "Ses Ekle"
+   },
+   "addImageToastTitle": {
+      "description": "Yeni bir resim eklenirken gösterilen bilgilendirme penceresi",
+      "message": "Resim eklemek için tıklayın"
+   },
+   "alarmLabel": {
+      "description": "Alarm etiketi",
+      "message": "Zaman sınırlaması ayarla"
+   },
+   "allowCameraAccessButton": {
+      "description": "Kamera erişimine izin verme düğmesi",
+      "message": "Kamera erişimine izin ver"
+   },
+   "allowMicrophoneAccessButton": {
+      "description": "Mikrofon erişimine izin verme düğmesi",
+      "message": "Mikrofon erişimine izin ver"
+   },
+   "arrowToolTooltip": {
+      "description": "Ok Aracı araç ipucu",
+      "message": "Ok Aracı"
+   },
+   "audioWarningDescription": {
+      "description": "Ses Uyarı Açıklaması",
+      "message": "Bu sayfanın sesini kaydetmek için '$tab$' seçeneğini kullanmalısınız.",
+      "placeholders": {
+         "tab": {
+            "content": "$1",
+            "example": "Sekme Alanı"
+         }
+      }
+   },
+   "audioWarningTitle": {
+      "description": "Ses Uyarı Başlığı",
+      "message": "Sayfa Sesini Kaydet"
+   },
+   "backgroundEffectsLabel": {
+      "description": "Arka plan efektleri anahtarı etiketi",
+      "message": "Arka plan efektleri"
+   },
+   "backupPermissionFailDescription": {
+      "description": "Yedekleme İzin Reddi Açıklaması",
+      "message": "Kayıtlarınızın yerel bir kopyası oluşturmak için bir klasör seçmediniz. Tarayıcınızın veya işletim sisteminizin sürümüne bağlı olarak, her kayıt yapmaya başladığınızda klasörü seçmeniz istenebilir. Tekrar deneyebilir veya izinleri tekrar vermek istemiyorsanız yedeklemeleri tamamen devre dışı bırakabilirsiniz."
+   },
+   "backupPermissionFailTitle": {
+      "description": "Yedekleme İzin Reddi Başlığı",
+      "message": "Kaydın Yedeklemesi İçin İzin Verilmedi"
+   },
+   "backupsClose": {
+      "description": "Yine de Sekmeyi Kapat Düğmesi",
+      "message": "Yine de Sekmeyi Kapat"
+   },
+   "backupsConfirmAllow": {
+      "description": "Yedeklemeler Onayında İzin Ver Düğmesi",
+      "message": "Screenity'e Kayıtların Yedeklemesine Devam Etme İzni Ver"
+   },
+   "backupsConfirmDescription": {
+      "description": "Yedeklemeler Onay Açıklaması",
+      "message": "Üzgünüz, ancak kayıtlarınızın yerel kopyalarını oluşturmaya devam etmek için tekrar izniniz gerekiyor. Maalesef, bu sekme kapandığında her seferinde sormamız gerekecek, bu da tarayıcıyı kapatmanız veya bilgisayarınızı yeniden başlatmanız durumunda olabilir."
+   },
+   "backupsConfirmTitle": {
+      "description": "Yedeklemeler Onay Başlığı",
+      "message": "Lütfen Screenity'in Yerel Yedekleme Klasörüne Erişimini Tekrar Onaylayın"
+   },
+   "backupsDescription1": {
+      "description": "Yedeklemeler Açıklaması",
+      "message": "Yaptığınız tüm kayıtların bir yedeğini alın. Yedeklemeleri yapılandırmazsanız, kayıtlarınızı indirmeye karar verdiğinizde yalnızca kaydedilecektir."
+   },
+   "backupsDescription2": {
+      "description": "Yedeklemeler Açıklaması",
+      "message": "İndirmeler veya diğer sistem klasörlerine kaydetmeye çalışıyorsanız, önce yeni bir klasör oluşturmanız gerekebilir."
+   },
+   "backupsNotNow": {
+      "description": "Şimdi Değil Düğmesi",
+      "message": "Şimdi Değil"
+   },
+   "backupsOnDescription": {
+      "description": "Etkin Yedeklemeler Açıklaması",
+      "message": "Her kayıt yaparken izin istemekten kaçınmak için bu sekme açık bırakmanızı öneririz."
+   },
+   "backupsOnTitle": {
+      "description": "Etkin Yedeklemeler Başlığı",
+      "message": "Kayıtlarınız Yerel Olarak Senkronize Ediliyor"
+   },
+   "backupsSelectFolder": {
+      "description": "Klasör Seçme Düğmesi",
+      "message": "Klasör Seç"
+   },
+   "backupsStop": {
+      "description": "Yedeklemeleri Durdur Düğmesi",
+      "message": "Tüm Kayıtların Yedeklemesini Durdur"
+   },
+   "backupsTitle": {
+      "description": "Yedeklemeler Başlığı",
+      "message": "Screenity Kayıtlarınız için Yerel Yedekleme Ayarları"
+   },
+   "backupsToggle": {
+      "description": "Yedeklemeleri Değiştir Etiketi",
+      "message": "Kayıtların Yedeklerini Al"
+   },
+   "blurModeToast": {
+      "description": "Bulanıklaştırma Modu bilgilendirme penceresi",
+      "message": "Bulanıklaştırma Modu"
+   },
+   "blurTypeLabel": {
+      "description": "Arka planı bulanıklaştır etiketi",
+      "message": "Bulanık"
+   },
+   "cameraType": {
+      "description": "Açılır pencere üzerinde kamera kaydı türü etiketi",
+      "message": "Kamera"
+   },
+   "cancelRecordingTooltip": {
+      "description": "Kaydı İptal Et araç ipucu",
+      "message": "Kaydı İptal Et"
+   },
+   "chromePermissionsModalAction": {
+      "description": "İzin modal düğmesi",
+      "message": "Ekran kaydını etkinleştir"
+   },
+   "chromePermissionsModalCancel": {
+      "description": "İzin modal iptal",
+      "message": "İptal"
+   },
+   "chromePermissionsModalDescription": {
+      "description": "İzin modal açıklaması",
+      "message": "Ekran kaydını etkinleştirmek için, Screenity'nin ekranınızı yakalamasına izin vermelisiniz."
+   },
+   "chromePermissionsModalTitle": {
+      "description": "İzin modal başlığı",
+      "message": "Screenity ekranınızı kaydetme iznine sahip değil"
+   },
+   "clearBlurredElementsTooltip": {
+      "description": "Tüm bulanık öğeleri açıklama",
+      "message": "Tüm bulanık öğeleri temizle"
+   },
+   "clearCanvasTooltip": {
+      "description": "Tuvali Temizle araç ipucu",
+      "message": "Tuvali Temizle"
+   },
+   "clearSpaceButton": {
+      "description": "Önceki Kayıtları Temizle Düğmesi",
+      "message": "Önceki Kayıtları Temizle"
+   },
+   "clickHereDrawOnboarding": {
+      "description": "Buraya tıklama rehberi",
+      "message": "Çizim yapmak için buraya tıklayın"
+   },
+   "countdownLabel": {
+      "description": "Geri sayım etiketi",
+      "message": "Geri sayım"
+   },
+   "countdownMessage": {
+      "description": "Gerisayım mesajı",
+      "message": "Rahatlayın. Saymayı durdurmak için herhangi bir yere tıklayın."
+   },
+   "cropButtonDescription": {
+      "description": "Kırpma etiketi",
+      "message": "Videoyu kırp ve yeniden boyutlandır"
+   },
+   "cropButtonTitle": {
+      "description": "Kırpma düğmesi",
+      "message": "Kırp"
+   },
+   "croppingInfoDescription": {
+      "description": "Kırpma bilgi açıklaması",
+      "message": "Daha hızlı işlem için yükseltme yapın"
+   },
+   "croppingInfoTitle": {
+      "description": "Kırpma bilgi başlığı",
+      "message": "Kırpma biraz zaman alabilir"
+   },
+   "customAreaLabel": {
+      "description": "Özel alan anahtarı etiketi",
+      "message": "Kaydedilecek bir alan belirleyin"
+   },
+   "customAreaRecordingDisabledAction": {
+      "description": "Chrome sürümü 104'ten eski olanlar için özel alan kaydı devre dışı uyarısı eylemi",
+      "message": "Güncelle"
+   },
+   "customAreaRecordingDisabledDescription": {
+      "description": "Chrome sürümü 104'ten eski olanlar için özel alan kaydı devre dışı uyarısı açıklaması",
+      "message": "Daha fazla özellik için Chrome sürümünü 110+ olarak güncelleyin"
+   },
+   "customAreaRecordingDisabledTitle": {
+      "description": "Chrome sürümü 104'ten eski olanlar için özel alan kaydı devre dışı uyarısı başlığı",
+      "message": "Özel alan kaydı devre dışı"
+   },
+   "disableCameraTooltip": {
+      "description": "Kamerayı Kapat araç ipucu",
+      "message": "Kamerayı Kapat"
+   },
+   "disableMicrophoneTooltip": {
+      "description": "Mikrofonu Kapat araç ipucu",
+      "message": "Mikrofonu Kapat"
+   },
+   "discardModalDescription": {
+      "description": "Silme modalı açıklama",
+      "message": "Mevcut video ilerlemeniz kaybedilecektir."
+   },
+   "discardModalDiscard": {
+      "description": "Silme modalı sil düğmesi",
+      "message": "Kaydı sil"
+   },
+   "discardModalResume": {
+      "description": "Silme modalı devam et düğmesi",
+      "message": "Kayda devam et"
+   },
+   "discardModalTitle": {
+      "description": "Silme modalı başlık",
+      "message": "Kaydı silmek istediğinizden emin misiniz?"
+   },
+   "downloadForTroubleshootingOption": {
+      "description": "Sorunları Giderme Seçeneği",
+      "message": "Sorunları Gidermek için Verileri İndir"
+   },
+   "downloadGIFButtonDescription": {
+      "description": "GIF olarak İndir etiketi",
+      "message": "GIF olarak dışa aktar (maksimum 30 saniye)"
+   },
+   "downloadGIFButtonTitle": {
+      "description": "GIF olarak İndir düğmesi",
+      "message": ".gif olarak İndir"
+   },
+   "downloadMP4ButtonDescription": {
+      "description": "MP4 olarak İndir etiketi",
+      "message": ".mp4 video olarak dışa aktar (önerilen)"
+   },
+   "downloadMP4ButtonTitle": {
+      "description": "MP4 olarak İndir düğmesi",
+      "message": ".mp4 olarak İndir"
+   },
+   "downloadWEBMButtonDescription": {
+      "description": "WEBM olarak İndir etiketi",
+      "message": ".webm video olarak dışa aktar"
+   },
+   "downloadWEBMButtonTitle": {
+      "description": "WEBM olarak İndir düğmesi",
+      "message": ".webm olarak İndir"
+   },
+   "downloadingLabel": {
+      "description": "İndiriliyor etiketi",
+      "message": "İndiriliyor..."
+   },
+   "drawingModeToast": {
+      "description": "Çizim Modu bilgilendirme penceresi",
+      "message": "Çizim Modu"
+   },
+   "editButtonDescription": {
+      "description": "Kırpma etiketi",
+      "message": "Videoyu kırp, kes veya sustur"
+   },
+   "editButtonTitle": {
+      "description": "Kırpma etiket düğmesi",
+      "message": "Videoyu Düzenle"
+   },
+   "enableCameraTooltip": {
+      "description": "Kamerayı Aç araç ipucu",
+      "message": "Kamerayı Aç"
+   },
+   "enableMicrophoneTooltip": {
+      "description": "Mikrofonu Aç araç ipucu",
+      "message": "Mikrofonu Aç"
+   },
+   "eraserToolTooltip": {
+      "description": "Silgi Aracı araç ipucu",
+      "message": "Silgi Aracı"
+   },
+   "extDesc": {
+      "description": "Uzantı açıklaması",
+      "message": "Sınırsız en iyi ücretsiz ekran kaydedici. Kayıt, açıklama, yakınlaştırma, bulanıklık, video düzenleme ve daha fazlasını yapın - giriş yapmanıza gerek yok, gizlilik dostu."
+   },
+   "extName": {
+      "description": "Uzantı adı",
+      "message": "Screenity - Ekran Kayıt & Not Aracı"
+   },
+   "extensionNotSupportedDescription": {
+      "description": "Sekme Üzerinde Desteklenmeyen Uzantı Açıklaması",
+      "message": "Screenity önceki sekmenizde desteklenmiyordu. Yine de burada kaydı başlatabilir ve ardından sekmeye geçebilirsiniz, ancak kamera ve araç çubuğunuz görünür olmayacaktır."
+   },
+   "extensionNotSupportedTitle": {
+      "description": "Sekme Üzerinde Desteklenmeyen Uzantı Başlığı",
+      "message": "Sayfada Desteklenmeyen Uzantı"
+   },
+   "finishRecordingTooltip": {
+      "description": "Kaydı Bitir araç ipucu",
+      "message": "Kaydı Bitir"
+   },
+   "flipCameraLabel": {
+      "description": "Kamera çevirme anahtarı etiketi",
+      "message": "Kamerayı çevir"
+   },
+   "followForUpdates": {
+      "description": "Güncellemeleri takip etme düğmesi",
+      "message": "Güncellemeleri Takip Edin"
+   },
+   "getHelpNav": {
+      "description": "Yardım Navigasyon Öğesi",
+      "message": "Yardım Merkezi"
+   },
+   "havingIssuesButton": {
+      "description": "Editörde sorunlar düğmesi",
+      "message": "Sorun mu yaşıyorsunuz?"
+   },
+   "havingIssuesModalButton": {
+      "description": "Editörde sorunlar modal düğmesi",
+      "message": "Ham video verilerini indir"
+   },
+   "havingIssuesModalButton2": {
+      "description": "Editörde sorunlar modal düğme 2",
+      "message": "Hata Bildir"
+   },
+   "havingIssuesModalDescription": {
+      "description": "Editörde sorunlar modal açıklaması",
+      "message": "Kaydınızı tamamladınız ve videonuzu görmeyen bir sayfadaysanız, mevcutsa ham video verilerini indirmeyi deneyebilirsiniz. Ayrıca bize ulaşabilir ve bir hata raporu gönderebilirsiniz."
+   },
+   "havingIssuesModalTitle": {
+      "description": "Editörde sorunlar modal başlığı",
+      "message": "Kaydınızı göremiyor musunuz?"
+   },
+   "heightLabel": {
+      "description": "Özellikler için Yükseklik etiketi",
+      "message": "Yükseklik"
+   },
+   "helpPopup": {
+      "description": "Yardım açılır pencere düğmesi",
+      "message": "Yardım"
+   },
+   "hideToolbarLabel": {
+      "description": "Araç çubuğunu gizle etiketi",
+      "message": "Araç çubuğunu gizle"
+   },
+   "hideUIAlerts": {
+      "description": "UI uyarılarını gizle düğmesi",
+      "message": "UI bildirimlerini gizle"
+   },
+   "highestQuality": {
+      "description": "Açılır penceredeki en yüksek kalite etiketi",
+      "message": "En Yüksek Kalite"
+   },
+   "highlightClicksTooltip": {
+      "description": "Tıklamaları vurgula açıklama",
+      "message": "Tıklamaları vurgula"
+   },
+   "highlightCursorTooltip": {
+      "description": "İmleci vurgula açıklama",
+      "message": "İmleci vurgula"
+   },
+   "highlighterToolTooltip": {
+      "description": "Marker Aracı araç ipucu",
+      "message": "Marker Aracı"
+   },
+   "imageToolTooltip": {
+      "description": "Resim Aracı araç ipucu",
+      "message": "Resim Aracı"
+   },
+   "learnMoreDot": {
+      "description": "Nokta ile daha fazla bilgi",
+      "message": "Daha Fazla Bilgi"
+   },
+   "learnMoreLabel": {
+      "description": "Daha fazla bilgi düğmesi",
+      "message": "Daha Fazla Bilgi"
+   },
+   "leaveReview": {
+      "description": "İnceleme bırakma düğmesi",
+      "message": "İnceleme yazın"
+   },
+   "leftLabel": {
+      "description": "Özellikler için Sol etiketi",
+      "message": "Sol"
+   },
+   "maxFPSLabel": {
+      "description": "Ayarlar menüsündeki maksimum FPS etiketi",
+      "message": "Maksimum FPS"
+   },
+   "maxResolutionLabel": {
+      "description": "Ayarlar menüsündeki maksimum çözünürlük etiketi",
+      "message": "Maksimum çözünürlük"
+   },
+   "maxResolutionTooltip": {
+      "description": "Ayarlar menüsündeki maksimum çözünürlük bilgi baloncuğu",
+      "message": "Bu çözünürlükte kayıt yapmak cihazınızda mümkün değil"
+   },
+   "mediumStrokeTooltip": {
+      "description": "Orta Kalınlıkta Hat araç ipucu",
+      "message": "Orta Kalınlıkta Hat"
+   },
+   "memoryLimitDescription": {
+      "description": "Hafıza Sınırına Ulaşıldı Açıklama",
+      "message": "Cihazınız, kayıt için kullanılabilir belleği tüketti ve kayıt otomatik olarak durdu. Daha uzun süre kayıt yapmak istiyorsanız video kalitesini düşürmeyi veya cihazınızdaki alanı temizlemeyi deneyebilirsiniz."
+   },
+   "memoryLimitTitle": {
+      "description": "Hafıza Sınırına Ulaşıldı Başlık",
+      "message": "Hafıza Sınırına Ulaşıldı"
+   },
+   "micMutedModalAction": {
+      "description": "Mikrofon kapalı modal devam et",
+      "message": "Evet, devam et"
+   },
+   "micMutedModalCancel": {
+      "description": "Mikrofon kapalı modal iptal",
+      "message": "İptal"
+   },
+   "micMutedModalDescription": {
+      "description": "Mikrofon kapalı modal açıklaması",
+      "message": "Kaydınıza ses eklemek için mikrofonunuzu açmanız gerekecek. Sesi olmadan devam etmek istiyor musunuz?"
+   },
+   "micMutedModalTitle": {
+      "description": "Mikrofon kapalı modal başlığı",
+      "message": "Mikrofonunuz kapalı"
+   },
+   "micOffToast": {
+      "description": "Mikrofon devre dışı bırakıldı bildirimi başlığı",
+      "message": "Mikrofon devre dışı"
+   },
+   "micOnToast": {
+      "description": "Mikrofon etkinleştirildi bildirimi başlığı",
+      "message": "Mikrofon etkin"
+   },
+   "micReminderPopup": {
+      "description": "Mikrofon hatırlatma açılır penceresi",
+      "message": "Mikrofon kapalı uyarısı"
+   },
+   "mockupType": {
+      "description": "Açılır pencere üzerinde mockup kaydı türü etiketi",
+      "message": "Mockup"
+   },
+   "moreColorsTooltip": {
+      "description": "Daha Fazla Renk araç ipucu",
+      "message": "Daha Fazla Renk"
+   },
+   "noCameraDropdownLabel": {
+      "description": "Hiçbir kamera seçilmedi etiketi",
+      "message": "Kamera yok"
+   },
+   "noCameraPermissionsTooltip": {
+      "description": "Kamera İzni Yok araç ipucu",
+      "message": "Kamera İzni Yok"
+   },
+   "noConnectionLabel": {
+      "description": "Bağlantı yok etiketi",
+      "message": "Bağlantı Yok"
+   },
+   "noMicrophoneDropdownLabel": {
+      "description": "Hiçbir mikrofon seçilmedi etiketi",
+      "message": "Mikrofon yok"
+   },
+   "noMicrophonePermissionsTooltip": {
+      "description": "Mikrofon İzni Yok araç ipucu",
+      "message": "Mikrofon İzni Yok"
+   },
+   "noRecordingFound": {
+      "description": "Editörde kayıt bulunamadı uyarısı",
+      "message": "Kayıt bulunamadı, üzgünüz :("
+   },
+   "noShowAgain": {
+      "description": "Tekrar gösterme düğmesi",
+      "message": "Tekrar gösterme"
+   },
+   "noneDropdownLabel": {
+      "description": "Hiçbir cihaz seçilmedi etiketi",
+      "message": "Hiçbiri"
+   },
+   "notAvailableLabel": {
+      "description": "Kullanılamıyor etiketi",
+      "message": "Kullanılamıyor"
+   },
+   "notEnoughRAM": {
+      "description": "Ayarlar menüsünde yetersiz RAM etiketi",
+      "message": "Yetersiz RAM"
+   },
+   "notEnoughSpaceDescription": {
+      "description": "Yetersiz Alan Açıklama",
+      "message": "Screenity, kayıt için en az 1 GB boş alan gerektirir. Lütfen cihazınızda alan açın ve yeniden deneyin."
+   },
+   "notEnoughSpaceTitle": {
+      "description": "Yetersiz Alan Başlık",
+      "message": "Yetersiz Alan"
+   },
+   "offLabel": {
+      "description": "Açılır listede Kapalı etiketi",
+      "message": "Kapalı"
+   },
+   "offlineLabelDescription": {
+      "description": "Çevrimdışı etiketi açıklaması",
+      "message": "Bağlantınız yeniden sağlanana kadar bazı özellikler kullanılamaz"
+   },
+   "offlineLabelTitle": {
+      "description": "Çevrimdışı etiketi",
+      "message": "Şu anda çevrimdışısınız"
+   },
+   "offlineLabelTryAgain": {
+      "description": "Çevrimdışı etiketi tekrar deneme düğmesi",
+      "message": "Yeniden Deneyin"
+   },
+   "overLimitLabelDescription": {
+      "description": "Editörde 5 dakikadan fazla sınır açıklaması",
+      "message": "Düzenleme ve MP4 biçiminde dışa aktarma mevcut değil"
+   },
+   "overLimitLabelTitle": {
+      "description": "Editörde 5 dakikadan fazla sınır etiketi",
+      "message": "Video yerel olarak işlemek için çok uzun"
+   },
+   "overLimitModalButton": {
+      "description": "5 dakika sınırlı modal düğmesi",
+      "message": "Riski anladım, yine de dene"
+   },
+   "overLimitModalDescription": {
+      "description": "5 dakika sınırlı modal açıklaması",
+      "message": "Screenity tamamen özel ve yerel olarak çalıştığı için cihazınızın donanımıyla sınırlıdır. Bu uzunluktaki bir videoyu işlemek çok uzun sürer ve çok fazla kaynak kullanır. Ancak, hala WEBM dosyasını veya ham kaydı indirebilirsiniz, ancak düzenleme ve MP4 dışa aktarma seçenekleri mevcut değildir. Yine de riskleri anlıyorsanız, videoyu işlemeyi deneyebilirsiniz."
+   },
+   "overLimitModalLearnMore": {
+      "description": "5 dakika sınırlı modal daha fazla bilgi öğrenme bağlantısı",
+      "message": "Uzun videoları işleme hakkında daha fazla bilgi edinin."
+   },
+   "overLimitModalTitle": {
+      "description": "5 dakika sınırlı modal başlığı",
+      "message": "Videonuz cihazınızda işlemek için çok uzun"
+   },
+   "pauseRecordingTooltip": {
+      "description": "Kaydı Durdur araç ipucu",
+      "message": "Kaydı Durdur"
+   },
+   "pausedRecordingToast": {
+      "description": "Durdurulan kayıt modal başlığı",
+      "message": "Kayıt durdu. Devam etmek için oynatma düğmesine basın."
+   },
+   "penToolTooltip": {
+      "description": "Kalem Aracı araç ipucu",
+      "message": "Kalem Aracı"
+   },
+   "permissionsModalDescription": {
+      "description": "Kamera / mikrofon izinleri uyarı modalı açıklaması",
+      "message": "Screenity'nin kamera veya mikrofonunuza erişemiyor gibi görünüyor. Kameranın simgesine tıklayarak erişime izin verdiğinizden emin olun."
+   },
+   "permissionsModalDismiss": {
+      "description": "Kamera / mikrofon izinleri uyarı modalı kapatma düğmesi",
+      "message": "Kapat"
+   },
+   "permissionsModalNoShowAgain": {
+      "description": "İzinler penceresini kapat düğmesi",
+      "message": "Tekrar gösterme"
+   },
+   "permissionsModalReview": {
+      "description": "İzinleri İncele düğmesi",
+      "message": "İzinleri İncele"
+   },
+   "permissionsModalTitle": {
+      "description": "Kamera / mikrofon izinleri uyarı modalı başlığı",
+      "message": "İzinlerinizi kontrol edin"
+   },
+   "preparingLabel": {
+      "description": "Hazırlanıyor etiketi",
+      "message": "Video hazırlanıyor, lütfen bekleyin..."
+   },
+   "processingBannerEditor": {
+      "description": "Editörde işleme bannerı",
+      "message": "Video işleniyor, oynatma yanıltıcı veya kesilebilir."
+   },
+   "pushToTalkLabel": {
+      "description": "Konuşmaya başla anahtarı etiketi",
+      "message": "Konuşmaya başlamak için basın"
+   },
+   "rawRecordingButtonDescription": {
+      "description": "Ham kayıt etiketi",
+      "message": "Orijinal kayıt verilerini dışa aktar"
+   },
+   "rawRecordingButtonTitle": {
+      "description": "Ham kayıt düğmesi",
+      "message": "Ham video dosyasını indir"
+   },
+   "rawRecordingModalButton": {
+      "description": "Ham kayıt modal düğmesi",
+      "message": "İndir"
+   },
+   "rawRecordingModalDescription": {
+      "description": "Ham kayıt modal açıklaması",
+      "message": "Ham video dosyası, Screenity tarafından kaydedilen orijinal video dosyasıdır. Bu video işlenmemiş veya düzenlenmemiş olduğundan çok büyük olabilir ve tüm cihazlarda oynatılamayabilir. İşlenmiş video ile sorun yaşıyorsanız, bu dosyayı videoyu kurtarmak için kullanabilirsiniz."
+   },
+   "rawRecordingModalTitle": {
+      "description": "Ham kayıt modal başlığı",
+      "message": "Ham video dosyasını indir"
+   },
+   "recordAudioWarningMacDescription": {
+      "description": "macOS İçin Ses Uyarı Açıklaması",
+      "message": "macOS'ta yalnızca sekmelerden ses kaydedebilirsiniz. 'Chrome Sekmesi' seçeneğini seçin ve 'Ses Sekmesiyle de paylaş' seçeneğinin etkin olduğundan emin olun."
+   },
+   "recordAudioWarningMacTitle": {
+      "description": "macOS İçin Ses Uyarı Başlığı",
+      "message": "Bilgisayar Sesini Kaydet"
+   },
+   "recordAudioWarningOtherDescription": {
+      "description": "Diğer Sistemler İçin Ses Uyarı Açıklaması",
+      "message": "Bilgisayar sesini kaydetmek istiyorsanız, 'Sistem Sesini Paylaş' seçeneğinin etkin olduğundan emin olun. Bu seçeneği görmüyorsanız, Chrome'u güncellemeyi deneyin veya sekme kaydı seçeneğine geçin."
+   },
+   "recordAudioWarningOtherTitle": {
+      "description": "Diğer Sistemler İçin Ses Uyarı Başlığı",
+      "message": "Bilgisayar Sesini Kaydet"
+   },
+   "recordButtonInProgressLabel": {
+      "description": "Kayıt düğmesi işlem süreci etiketi",
+      "message": "Kayıt başlatılıyor..."
+   },
+   "recordButtonLabel": {
+      "description": "Kayıt düğme etiketi",
+      "message": "Kayda başla"
+   },
+   "recordButtonNoCameraLabel": {
+      "description": "Kamera modundayken ve hiçbir kamera seçilmediğinde kayıt düğme etiketi",
+      "message": "Kayıt yapmak için bir kamera seçin"
+   },
+   "recordTab": {
+      "description": "Açılır pencere üzerinde kayıt sekmesi etiketi",
+      "message": "Kaydet"
+   },
+   "recorderSelectDescription": {
+      "description": "Kayıt sayfasındaki açıklama",
+      "message": "Bu sekme açık kalmalıdır. Kaydınız kaydedildikten sonra kapanacaktır."
+   },
+   "recorderSelectProgressTitle": {
+      "description": "Kayıt sayfasındaki kaydediliyor başlığı",
+      "message": "Kaydediliyor..."
+   },
+   "recorderSelectTitle": {
+      "description": "Kayıt sayfasındaki başlık",
+      "message": "Ne kaydetmek istediğinizi seçin"
+   },
+   "recoveryModeTitle": {
+      "description": "Kurtarma Modu Başlığı",
+      "message": "Kurtarma Modu"
+   },
+   "redoLabel": {
+      "description": "Yinele etiketi",
+      "message": "Yinele"
+   },
+   "redoTooltip": {
+      "description": "Yinele araç ipucu",
+      "message": "Yinele"
+   },
+   "regionHeightLabel": {
+      "description": "Bölge yüksekliği etiketi",
+      "message": "Yükseklik"
+   },
+   "regionWidthLabel": {
+      "description": "Bölge genişliği etiketi",
+      "message": "Genişlik"
+   },
+   "replaceAudioEditor": {
+      "description": "Editörde sesi değiştirme düğmesi",
+      "message": "Mevcut sesi değiştir"
+   },
+   "resizeWindowLabel": {
+      "description": "Ayarlar menüsündeki pencere boyutlandırma etiketi",
+      "message": "Pencereyi Yeniden Boyutlandır"
+   },
+   "restartModalDescription": {
+      "description": "Yeniden başlatma modalı açıklama",
+      "message": "Mevcut video ilerlemeniz kaybedilecektir."
+   },
+   "restartModalRestart": {
+      "description": "Yeniden başlatma modalı yeniden başlat düğmesi",
+      "message": "Kaydı yeniden başlat"
+   },
+   "restartModalResume": {
+      "description": "Yeniden başlatma modalı devam et düğmesi",
+      "message": "Kayda devam et"
+   },
+   "restartModalTitle": {
+      "description": "Yeniden başlatma modalı başlık",
+      "message": "Kaydı yeniden başlatmak istediğinizden emin misiniz?"
+   },
+   "restartRecordingTooltip": {
+      "description": "Kaydı Yeniden Başlat araç ipucu",
+      "message": "Kaydı Yeniden Başlat"
+   },
+   "restoreRecording": {
+      "description": "Açılır penceredeki son kaydı geri yükle düğmesi",
+      "message": "Son kaydı geri yükle"
+   },
+   "resumeRecordingTooltip": {
+      "description": "Kaydı Devam Ettir araç ipucu",
+      "message": "Kaydı Devam Ettir"
+   },
+   "sandboxAdvancedTitle": {
+      "description": "Güvenli düzenleyici sayfasındaki Gelişmiş bölüm",
+      "message": "Gelişmiş"
+   },
+   "sandboxAudioDragAndDrop": {
+      "description": "Kum havuzu editör sayfasındaki ses dosyasını sürükleyip bırakın",
+      "message": "Ses dosyanızı sürükleyip bırakın"
+   },
+   "sandboxAudioOrBrowse": {
+      "description": "Kum havuzu editör sayfasındaki ses dosyasını taramak için tıklayın",
+      "message": "Veya taramak için tıklayın"
+   },
+   "sandboxAudioSettingsTitle": {
+      "description": "Kum havuzu editör sayfasındaki ses ayarları başlığı",
+      "message": "Ayarlar"
+   },
+   "sandboxAudioUpdateButton": {
+      "description": "Kum havuzu editör sayfasındaki sesi güncelle düğmesi",
+      "message": "Güncelle"
+   },
+   "sandboxAudioVolumeLabel": {
+      "description": "Kum havuzu editör sayfasındaki ses seviyesi etiketi",
+      "message": "Ses Seviyesi"
+   },
+   "sandboxCropTitle": {
+      "description": "Kum havuzu editör sayfasındaki kırpma başlığı",
+      "message": "Kırp"
+   },
+   "sandboxEditTitle": {
+      "description": "Kum havuzlu editör sayfasındaki düzenleme başlığı",
+      "message": "Düzenle"
+   },
+   "sandboxEditorCancelButton": {
+      "description": "Kum havuzu editör sayfasındaki İptal düğmesi",
+      "message": "İptal"
+   },
+   "sandboxEditorCutButton": {
+      "description": "Kum havuzlu editörde kesme düğmesi",
+      "message": "Bölümü Kes"
+   },
+   "sandboxEditorCutProgressButton": {
+      "description": "Kum havuzlu editörde kesme sırasında kesme düğmesi",
+      "message": "Kesiliyor..."
+   },
+   "sandboxEditorMainTitle": {
+      "description": "Kum havuzu editör sayfasındaki başlık",
+      "message": "Editör"
+   },
+   "sandboxEditorMuteButton": {
+      "description": "Kum havuzlu editörde sesi kapatma düğmesi",
+      "message": "Sesi Kapat"
+   },
+   "sandboxEditorMuteProgressButton": {
+      "description": "Kum havuzlu editörde sesi sustururken sesi kapatma düğmesi",
+      "message": "Susturuluyor..."
+   },
+   "sandboxEditorResetButton": {
+      "description": "Kum havuzu editör sayfasındaki Sıfırla düğmesi",
+      "message": "Sıfırla"
+   },
+   "sandboxEditorRevertButton": {
+      "description": "Kum havuzu editör sayfasındaki Geri Dön düğmesi",
+      "message": "Orijinaline geri dön"
+   },
+   "sandboxEditorSaveButton": {
+      "description": "Kum havuzu editör sayfasındaki Kaydet düğmesi",
+      "message": "Değişiklikleri kaydet"
+   },
+   "sandboxEditorSaveProgressButton": {
+      "description": "Kum havuzu editör sayfasındaki Kaydet düğmesi (kaydediliyor)",
+      "message": "Kaydediliyor..."
+   },
+   "sandboxEditorTooSmallInfo": {
+      "description": "Editörün çok küçük olduğu hakkında bilgi",
+      "message": "Çerçeve aralıkları nedeniyle kısa zaman aralıkları için düzenlemeler doğru olmayabilir."
+   },
+   "sandboxEditorTrimButton": {
+      "description": "Kum havuzlu editörde kırpma düğmesi",
+      "message": "Videoyu Kırp"
+   },
+   "sandboxEditorTrimInfo": {
+      "description": "Kum havuzlu editörde kesme hakkında bilgi",
+      "message": "Kolları sürükleyin ve seçilen bölümü düzenlemek için soldaki düğmeleri kullanın."
+   },
+   "sandboxEditorTrimProgressButton": {
+      "description": "Kum havuzlu editörde kesme sırasında kırpma düğmesi",
+      "message": "Kırpılıyor..."
+   },
+   "sandboxExportTitle": {
+      "description": "Kum havuzlu editör sayfasındaki dışa aktarma başlığı",
+      "message": "Dışa Aktar"
+   },
+   "sandboxProgressDescription": {
+      "description": "Kum havuzu sayfasındaki açıklama (kayıt / kaydediliyor)",
+      "message": "Bu sekme açık kalmalıdır. Kaydınız hazır olduğunda güncellenecektir."
+   },
+   "sandboxProgressTitle": {
+      "description": "Kum havuzu sayfasındaki başlık (kayıt / kaydediliyor)",
+      "message": "Kayıt hazırlanıyor..."
+   },
+   "sandboxSaveTitle": {
+      "description": "Kum havuzlu editör sayfasındaki kaydetme başlığı",
+      "message": "Kaydet"
+   },
+   "saveDriveButtonDescription": {
+      "description": "Google Drive'a kaydetme etiketi",
+      "message": "Mevcut sürümü Google Drive'a kaydedin"
+   },
+   "saveDriveButtonTitle": {
+      "description": "Google Drive'a kaydetme düğmesi",
+      "message": "Drive'a Kaydet"
+   },
+   "savingDriveLabel": {
+      "description": "Google Drive'a kaydetme etiketi",
+      "message": "Kaydediliyor..."
+   },
+   "screenTooSmallTooltip": {
+      "description": "Ayarlar menüsündeki ekran çok küçük bilgi baloncuğu",
+      "message": "Bu çözünürlüğe pencereyi yeniden boyutlandırmak için ekran çok küçük"
+   },
+   "screenType": {
+      "description": "Açılır pencere üzerinde ekran kaydı türü etiketi",
+      "message": "Ekran"
+   },
+   "selectSourceDropdownPlaceholder": {
+      "description": "Kaynak seçme alanı etiketi",
+      "message": "Bir kaynak seçin"
+   },
+   "selectToolTooltip": {
+      "description": "Araç Seç araç ipucu",
+      "message": "Araç Seç"
+   },
+   "setupCompleteDescription": {
+      "description": "Kurulum tamamlandı açıklaması",
+      "message": "Şimdi burada veya başka bir sekmede kayıt yapmaya başlayabilirsiniz."
+   },
+   "setupCompleteTitle": {
+      "description": "Kurulum tamamlandı başlığı",
+      "message": "Harika! Şimdi hazırsınız"
+   },
+   "setupStep1After": {
+      "description": "Kurulum adımı 1, ikonun sonunda. Başında bir boşluk olmalı.",
+      "message": " uzantı ikonuna tıklayın"
+   },
+   "setupStep1Before": {
+      "description": "Kurulum adımı 1, ikonun önünde. Sonunda bir boşluk olmalı.",
+      "message": "1- "
+   },
+   "setupStep2After": {
+      "description": "Kurulum adımı 2, ikonun sonunda. Başında bir boşluk olmalı.",
+      "message": " pin ikonuna basın"
+   },
+   "setupStep2Before": {
+      "description": "Kurulum adımı 2, ikonun önünde. Sonunda bir boşluk olmalı.",
+      "message": "2- "
+   },
+   "setupStep3After": {
+      "description": "Kurulum adımı 3, ikonun sonunda. Başında bir boşluk olmalı.",
+      "message": " Screenity ikonuna tıklayarak başlayın"
+   },
+   "setupStep3Before": {
+      "description": "Kurulum adımı 3, ikonun önünde. Sonunda bir boşluk olmalı.",
+      "message": "3- "
+   },
+   "setupTitle": {
+      "description": "Kurulum adımları başlığı",
+      "message": "Screenity ile üç basit adımda başlayın:"
+   },
+   "shapeToolTooltip": {
+      "description": "Şekil Aracı araç ipucu",
+      "message": "Şekil Aracı"
+   },
+   "shareModalSandboxButton": {
+      "description": "Kum havuzlu editör sayfasındaki paylaşım modalı e-posta yer tutucusu",
+      "message": "Bekleme listesine katılın"
+   },
+   "shareModalSandboxDescription": {
+      "description": "Kum havuzlu editör sayfasındaki paylaşım modalı açıklaması",
+      "message": "Yakında geliyor! Paylaşım kullanılabilecek olduğunda güncel kalın ve bildirildiğinizde haberdar olmak için e-posta bırakın."
+   },
+   "shareModalSandboxTitle": {
+      "description": "Kum havuzlu editör sayfasındaki paylaşım modalı başlığı",
+      "message": "Videolarınızı başkalarıyla paylaşın"
+   },
+   "shareSandboxButton": {
+      "description": "Kum havuzlu editör sayfasındaki paylaşma düğmesi",
+      "message": "Videoyu Paylaş"
+   },
+   "showMoreOptionsLabel": {
+      "description": "Daha fazla seçenekler etiketi",
+      "message": "Daha fazla seçeneği göster"
+   },
+   "signInDriveLabel": {
+      "description": "Google Drive'a oturum açma etiketi",
+      "message": "Oturum açın ve Drive'a kaydedin"
+   },
+   "signOutDriveLabel": {
+      "description": "Google Drive'dan çıkış yapma etiketi",
+      "message": "Drive'dan Çıkış Yap"
+   },
+   "spotlightCursorTooltip": {
+      "description": "İmleci aydınlat açıklama",
+      "message": "İmleci aydınlat"
+   },
+   "stayInPagePopup": {
+      "description": "Sayfa içinde kalma açılır penceresi",
+      "message": "Kayıt yaparken sayfada kal"
+   },
+   "stopRecording": {
+      "description": "Kaydı Durdur düğmesi",
+      "message": "Kaydı Durdur"
+   },
+   "streamErrorModalDescription": {
+      "description": "Akış hatası modal açıklaması",
+      "message": "Kaydın başlatılmasında bir hata oluştu gibi görünüyor. Tarayıcınızı yeniden başlatın ve tekrar deneyin. Sorun devam ederse, lütfen support@screenity.io adresinden bize ulaşın."
+   },
+   "streamErrorModalTitle": {
+      "description": "Akış hatası modal başlığı",
+      "message": "Kaydın başlatılmasında hata oluştu"
+   },
+   "systemAudioLabel": {
+      "description": "Sistem sesi etiketi/sekmeleri",
+      "message": "Sistem sesini dahil et"
+   },
+   "tabType": {
+      "description": "Açılır pencere üzerinde sekme alanı kaydı türü etiketi",
+      "message": "Sekme alanı"
+   },
+   "textToolTooltip": {
+      "description": "Metin Aracı araç ipucu",
+      "message": "Metin Aracı"
+   },
+   "thickStrokeTooltip": {
+      "description": "Kalın Hat araç ipucu",
+      "message": "Kalın Hat"
+   },
+   "thinStrokeTooltip": {
+      "description": "İnce Hat araç ipucu",
+      "message": "İnce Hat"
+   },
+   "toggleBlurToolTooltip": {
+      "description": "Bulanıklaştırma Aracını Aç/Kapat araç ipucu",
+      "message": "Bulanıklaştırma Aracını Aç/Kapat"
+   },
+   "toggleCursorOptionsTooltip": {
+      "description": "İşaretçi Seçeneklerini Aç/Kapat araç ipucu",
+      "message": "İşaretçi Seçeneklerini Aç/Kapat"
+   },
+   "toggleDrawingToolsTooltip": {
+      "description": "Çizim Araçlarını Aç/Kapat araç ipucu",
+      "message": "Çizim Araçlarını Aç/Kapat"
+   },
+   "toggleFillTooltip": {
+      "description": "Dolgu Seçeneğini Aç/Kapat araç ipucu",
+      "message": "Dolgu Seçeneğini Aç/Kapat"
+   },
+   "togglePictureinPictureModeTooltip": {
+      "description": "Resim İçinde Resim Modunu Aç/Kapat araç ipucu",
+      "message": "Resim İçinde Resim Modunu Aç/Kapat"
+   },
+   "toolbarHoverOnly": {
+      "description": "Yalnızca üzerine gelindiğinde araç çubuğunu göster düğmesi",
+      "message": "Kullanılmadığında araç çubuğunu gizle"
+   },
+   "topLabel": {
+      "description": "Özellikler için Üst etiketi",
+      "message": "Üst"
+   },
+   "troubleShootButtonDescription": {
+      "description": "Sorun giderme etiketi",
+      "message": "Videoyu kurtarın ve diğer sorunları çözün"
+   },
+   "troubleshootButtonTitle": {
+      "description": "Sorun giderme düğmesi",
+      "message": "Kaydınızla ilgili yardım alın"
+   },
+   "troubleshootModalButton": {
+      "description": "Sorun giderme modal düğmesi",
+      "message": "İndir"
+   },
+   "troubleshootModalDescription": {
+      "description": "Sorun giderme modal açıklaması",
+      "message": "İndirdikten sonra dosyayı support@screenity.io adresine gönderin ve ilgili bilgileri ekleyin. Bu verileri, uzantı ile ilgili yaşadığınız sorunları çözmek ve mümkünse videonuzu kurtarmak için kullanacağız."
+   },
+   "troubleshootModalTitle": {
+      "description": "Sorun giderme modal başlığı",
+      "message": "Sistem bilgisi ve video verilerini indirip sorun giderme için gönderin"
+   },
+   "understoodButton": {
+      "description": "Anladım Düğmesi",
+      "message": "Anladım"
+   },
+   "undoLabel": {
+      "description": "Geri Al etiketi",
+      "message": "Geri Al"
+   },
+   "undoTooltip": {
+      "description": "Geri Al araç ipucu",
+      "message": "Geri Al"
+   },
+   "updateAnnouncementButton": {
+      "description": "Mevcut kullanıcılar için güncelleme duyurusu düğmesi",
+      "message": "Başlamak İçin"
+   },
+   "updateAnnouncementDescription": {
+      "description": "Mevcut kullanıcılar için güncelleme duyurusu açıklaması",
+      "message": "Yeni bir görünüm ve birçok heyecan verici özellik tanıtıyoruz, ama endişelenmeyin, hala bildiğiniz ve sevdiğiniz ücretsiz, özel ve açık kaynaklı uzantı aynı."
+   },
+   "updateAnnouncementLearnMore": {
+      "description": "Mevcut kullanıcılar için güncelleme duyurusu daha fazla bilgi bağlantısı",
+      "message": "Güncelleme hakkında daha fazla bilgi edinin."
+   },
+   "updateAnnouncementTitle": {
+      "description": "Mevcut kullanıcılar için güncelleme duyurusu başlığı",
+      "message": "Yeni Screenity'ye Hoş Geldiniz!"
+   },
+   "updateChromeLabelDescription": {
+      "description": "Chrome güncelleme açıklaması",
+      "message": "Daha fazla özelliğe erişmek için güncelleyin"
+   },
+   "updateChromeLabelTitle": {
+      "description": "Chrome güncelleme etiketi",
+      "message": "Chrome güncellenmesi gerekiyor"
+   },
+   "videoProcessingLabelDescription": {
+      "description": "Editörde video işleme açıklaması",
+      "message": "Daha hızlı düzenleme için yükseltme yapın"
+   },
+   "videoProcessingLabelTitle": {
+      "description": "Editörde video işleme etiketi",
+      "message": "Video işleniyor..."
+   },
+   "videosTab": {
+      "description": "Açılır pencere üzerinde videolar sekmesi etiketi",
+      "message": "Videolarınız"
+   },
+   "widthLabel": {
+      "description": "Özellikler için Genişlik etiketi",
+      "message": "Genişlik"
+   },
+   "zoomToPointPopup": {
+      "description": "Noktaya yakınlaşma açılır penceresi",
+      "message": "İşarete Yakınlaştır"
+   }
+}

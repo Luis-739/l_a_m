@@ -1,0 +1,8 @@
+2025-08-14T18:10:06.452 [spatialreference INFO] ======================== Start  spatialreference  ======================== 
+2025-08-14T18:10:06.452 [spatialreference INFO] session-id: 5fe03490-90ab-491f-af15-d076f1b38a1d 
+2025-08-14T18:10:06.452 [spatialreference INFO] upi2: {D3760687-233A-3F71-B822-1689E819AEDB} 
+2025-08-14T18:10:06.452 [spatialreference INFO] ================================================================== 
+2025-08-14T18:10:06.462 [spatialreference INFO] [ AdIXHandler::IsInstalled ]  Checking if package is Installed 
+2025-08-14T18:10:06.463 [spatialreference INFO] [ InstallOperationLibrary::IsInstalled ]  Checking if package is INSTALLED 
+2025-08-14T18:10:06.512 [spatialreference INFO] [ IOLFileHandler::IsInstalledUninstallMode ]  Checking Package is Installed during Uninstall Mode 
+2025-08-14T18:10:06.521 [spatialreference INFO] [ InstallOperationLibrary::IsInstalled ]  Package is INSTALLED (name: FileHandler upi2: {D3760687-233A-3F71-B822-1689E819AEDB} ) 

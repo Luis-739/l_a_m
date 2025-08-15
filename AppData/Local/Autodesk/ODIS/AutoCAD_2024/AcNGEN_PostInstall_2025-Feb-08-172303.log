@@ -1,0 +1,21 @@
+[Info] Starting AcNGEN process...
+[Info] Log: "C:\\Users\\l_a_m\\AppData\\Local\\Temp\\AcNGEN.log"
+[Info] Command: C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\x64\acad\AcNGEN.exe install 24.3.61.0 C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\x64\acad\acad.acngen C:\Program Files\Autodesk\AutoCAD 2024" 
+[Info] Action: install
+[Info] Assembly Version: 24.3.61.0
+[Info] AcNGEN File: C:\Autodesk\AutoCAD_2024_Spanish_Win_64bit_dlm\x64\acad\acad.acngen
+[Info] Install Location: C:\Program Files\Autodesk\AutoCAD 2024
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\AdWindows.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\AdApplicationFrame.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\AdUIMgd.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\AdUiPalettes.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\AcWindows.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\accoremgd.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\acdbmgd.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\acmgd.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\AcCui.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\AcLayer.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\AcCloudRender.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\Autodesk.AutoCAD.Interop.Common.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\Autodesk.AutoCAD.Interop.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2024\mfcmifc80.dll" /queue:1 /NoDependencies

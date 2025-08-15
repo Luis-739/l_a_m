@@ -1,0 +1,1036 @@
+{
+   "addAudioButtonDescription": {
+      "description": "Beschriftung 'Audio hinzufügen'",
+      "message": "Laden Sie Ihr eigenes Audio hoch, um es zum Video hinzuzufügen"
+   },
+   "addAudioButtonTitle": {
+      "description": "Beschriftung 'Audio hinzufügen'-Schaltfläche",
+      "message": "Audio hinzufügen"
+   },
+   "addImageToastTitle": {
+      "description": "Toast-Nachricht, die angezeigt wird, wenn ein neues Bild hinzugefügt wird",
+      "message": "Klicken Sie, um ein Bild einzufügen"
+   },
+   "alarmLabel": {
+      "description": "Beschreibung für das Alarm-Label",
+      "message": "Zeitlimit setzen"
+   },
+   "allowCameraAccessButton": {
+      "description": "Schaltfläche 'Kamerazugriff zulassen'",
+      "message": "Kamerazugriff zulassen"
+   },
+   "allowMicrophoneAccessButton": {
+      "description": "Schaltfläche 'Mikrofonzugriff zulassen'",
+      "message": "Mikrofonzugriff zulassen"
+   },
+   "arrowToolTooltip": {
+      "description": "Tooltip für das Pfeil-Werkzeug",
+      "message": "Pfeil-Werkzeug"
+   },
+   "audioWarningDescription": {
+      "description": "Beschreibung der Audio-Warnung",
+      "message": "Um Audio von dieser Seite aufzuzeichnen, müssen Sie zu „$tab$“ wechseln.",
+      "placeholders": {
+         "tab": {
+            "content": "$1",
+            "example": "Tab-Bereich"
+         }
+      }
+   },
+   "audioWarningTitle": {
+      "description": "Titel der Audio-Warnung",
+      "message": "Computer-Audio aufzeichnen"
+   },
+   "backgroundEffectsLabel": {
+      "description": "Label für den Schalter 'Hintergrundeffekte'",
+      "message": "Hintergrundeffekte"
+   },
+   "backupPermissionFailDescription": {
+      "description": "Beschreibung des Backup-Berechtigungsfehlers",
+      "message": "Sie haben keinen Ordner für die lokale Sicherung Ihrer Aufnahmen ausgewählt. Je nach Browser-Version oder Betriebssystem kann es erforderlich sein, den Ordner jedes Mal auszuwählen, wenn Sie mit der Aufzeichnung beginnen. Sie können es erneut versuchen oder Backups ganz deaktivieren, wenn Sie wiederholte Berechtigungsanfragen vermeiden möchten."
+   },
+   "backupPermissionFailTitle": {
+      "description": "Titel des Backup-Berechtigungsfehlers",
+      "message": "Berechtigung zur Sicherung der Aufnahme nicht erteilt"
+   },
+   "backupsClose": {
+      "description": "Schaltfläche „Tab dennoch schließen“",
+      "message": "Tab dennoch schließen"
+   },
+   "backupsConfirmAllow": {
+      "description": "Schaltfläche „Erlauben“ in der Backup-Bestätigung",
+      "message": "Erlauben Sie Screenity, Aufnahmen weiterhin zu sichern"
+   },
+   "backupsConfirmDescription": {
+      "description": "Beschreibung der Backup-Bestätigung",
+      "message": "Es tut uns leid, aber wir benötigen noch einmal Ihre Zustimmung, um Ihre Aufnahmen weiterhin lokal zu sichern. Leider müssen wir jedes Mal fragen, wenn Sie diesen Tab schließen, was passieren kann, wenn Sie den Browser schließen oder Ihren Computer neu starten."
+   },
+   "backupsConfirmTitle": {
+      "description": "Titel der Backup-Bestätigung",
+      "message": "Bitte bestätigen Sie erneut den Zugriff auf Ihren lokalen Screenity-Backup-Ordner"
+   },
+   "backupsDescription1": {
+      "description": "Beschreibung des Backups",
+      "message": "Bewahren Sie eine Kopie aller Ihrer Aufnahmen auf. Wenn Sie keine Backups einrichten, werden Ihre Aufnahmen nur gespeichert, wenn Sie sich entscheiden, sie herunterzuladen."
+   },
+   "backupsDescription2": {
+      "description": "Beschreibung des Backups",
+      "message": "Es könnte erforderlich sein, zuerst einen neuen Ordner zu erstellen, wenn Sie versuchen, in Downloads oder andere Systemordner zu speichern."
+   },
+   "backupsNotNow": {
+      "description": "Schaltfläche „Jetzt nicht“",
+      "message": "Jetzt nicht"
+   },
+   "backupsOnDescription": {
+      "description": "Beschreibung der aktiven Backups",
+      "message": "Um zu verhindern, dass Sie jedes Mal um Berechtigungen gebeten werden, wenn Sie aufzeichnen, empfehlen wir Ihnen, diesen Tab geöffnet zu lassen."
+   },
+   "backupsOnTitle": {
+      "description": "Titel der aktiven Backups",
+      "message": "Ihre Aufnahmen werden lokal gesichert"
+   },
+   "backupsSelectFolder": {
+      "description": "Schaltfläche „Ordner auswählen“",
+      "message": "Ordner auswählen"
+   },
+   "backupsStop": {
+      "description": "Schaltfläche „Backups beenden“",
+      "message": "Sicherung aller Aufnahmen beenden"
+   },
+   "backupsTitle": {
+      "description": "Titel des Backups",
+      "message": "Lokales Backup für Ihre Screenity-Aufnahmen einrichten"
+   },
+   "backupsToggle": {
+      "description": "Beschriftung für die Backup-Option",
+      "message": "Aufnahmen sichern"
+   },
+   "blurModeToast": {
+      "description": "Toast für Unschärfe-Modus",
+      "message": "Unschärfe-Modus"
+   },
+   "blurTypeLabel": {
+      "description": "Beschreibung für das Unschärfe-Hintergrund-Label",
+      "message": "Unschärfe"
+   },
+   "cameraType": {
+      "description": "Label für die Aufnahmeart 'Kamera' in der Popup-Ansicht",
+      "message": "Kamera"
+   },
+   "cancelRecordingTooltip": {
+      "description": "Tooltip für das Abbrechen der Aufnahme",
+      "message": "Aufnahme abbrechen"
+   },
+   "chromePermissionsModalAction": {
+      "description": "Aktion des Berechtigungspop-ups",
+      "message": "Bildschirmaufnahme aktivieren"
+   },
+   "chromePermissionsModalCancel": {
+      "description": "Abbrechen des Berechtigungspop-ups",
+      "message": "Abbrechen"
+   },
+   "chromePermissionsModalDescription": {
+      "description": "Beschreibung des Berechtigungspop-ups",
+      "message": "Um die Bildschirmaufnahme zu aktivieren, müssen Sie Screenity die Berechtigung zum Erfassen Ihres Bildschirms erteilen, wenn Sie dazu aufgefordert werden."
+   },
+   "chromePermissionsModalTitle": {
+      "description": "Titel des Berechtigungspop-ups",
+      "message": "Screenity hat keine Berechtigung zur Bildschirmaufnahme"
+   },
+   "clearBlurredElementsTooltip": {
+      "description": "Tooltip zum Löschen aller unscharfen Elemente",
+      "message": "Alle unscharfen Elemente löschen"
+   },
+   "clearCanvasTooltip": {
+      "description": "Tooltip für das Löschen der Leinwand",
+      "message": "Leinwand löschen"
+   },
+   "clearSpaceButton": {
+      "description": "Button zum Löschen vorheriger Aufnahmen",
+      "message": "Vorherige Aufnahmen löschen"
+   },
+   "clickHereDrawOnboarding": {
+      "description": "Onboarding 'Hier klicken'",
+      "message": "Hier klicken, um zu zeichnen"
+   },
+   "countdownLabel": {
+      "description": "Beschreibung für das Countdown-Label",
+      "message": "Countdown"
+   },
+   "countdownMessage": {
+      "description": "Meldung 'Countdown'",
+      "message": "Entspannen Sie sich. Klicken Sie überall hin, um den Countdown zu stoppen."
+   },
+   "cropButtonDescription": {
+      "description": "Beschriftung 'Zuschneiden'",
+      "message": "Video zuschneiden und neu dimensionieren"
+   },
+   "cropButtonTitle": {
+      "description": "Beschriftung 'Zuschneiden'-Schaltfläche",
+      "message": "Zuschneiden"
+   },
+   "croppingInfoDescription": {
+      "description": "Beschreibung der Informationen zum Zuschneiden",
+      "message": "Upgrade für eine schnellere Verarbeitung"
+   },
+   "croppingInfoTitle": {
+      "description": "Titel der Informationen zum Zuschneiden",
+      "message": "Das Zuschneiden kann eine Weile dauern"
+   },
+   "customAreaLabel": {
+      "description": "Label für den Schalter 'Benutzerdefinierte Bereichsaufnahme'",
+      "message": "Bereich zum Aufnehmen festlegen"
+   },
+   "customAreaRecordingDisabledAction": {
+      "description": "Aktion der Warnung 'Benutzerdefinierte Bereichsaufnahme deaktiviert' in der Popup-Ansicht für Chrome-Versionen älter als 104",
+      "message": "Aktualisieren"
+   },
+   "customAreaRecordingDisabledDescription": {
+      "description": "Beschreibung der Warnung 'Benutzerdefinierte Bereichsaufnahme deaktiviert' in der Popup-Ansicht für Chrome-Versionen älter als 104",
+      "message": "Aktualisieren Sie die Chrome-Version auf 110+"
+   },
+   "customAreaRecordingDisabledTitle": {
+      "description": "Warnung 'Benutzerdefinierte Bereichsaufnahme deaktiviert' in der Popup-Ansicht für Chrome-Versionen älter als 104",
+      "message": "Benutzerdefinierte Bereichsaufnahme deaktiviert"
+   },
+   "disableCameraTooltip": {
+      "description": "Tooltip für das Deaktivieren der Kamera",
+      "message": "Kamera deaktivieren"
+   },
+   "disableMicrophoneTooltip": {
+      "description": "Tooltip für das Deaktivieren des Mikrofons",
+      "message": "Mikrofon deaktivieren"
+   },
+   "discardModalDescription": {
+      "description": "Beschreibung des Modals zum Verwerfen der Aufnahme",
+      "message": "Ihr aktueller Fortschritt im Video geht verloren."
+   },
+   "discardModalDiscard": {
+      "description": "Schaltfläche zum Verwerfen der Aufnahme im Modal",
+      "message": "Aufnahme verwerfen"
+   },
+   "discardModalResume": {
+      "description": "Schaltfläche zum Fortsetzen der Aufnahme im Modal",
+      "message": "Aufnahme fortsetzen"
+   },
+   "discardModalTitle": {
+      "description": "Titel des Modals zum Verwerfen der Aufnahme",
+      "message": "Möchten Sie die Aufnahme wirklich verwerfen?"
+   },
+   "downloadForTroubleshootingOption": {
+      "description": "Option zum Herunterladen zur Fehlerbehebung",
+      "message": "Daten zum Beheben von Problemen herunterladen"
+   },
+   "downloadGIFButtonDescription": {
+      "description": "Beschriftung 'GIF herunterladen'",
+      "message": "GIF exportieren (max. 30 Sekunden)"
+   },
+   "downloadGIFButtonTitle": {
+      "description": "Beschriftung 'GIF herunterladen'-Schaltfläche",
+      "message": "Als .gif herunterladen"
+   },
+   "downloadMP4ButtonDescription": {
+      "description": "Beschriftung 'MP4 herunterladen'",
+      "message": ".mp4-Video exportieren (empfohlen)"
+   },
+   "downloadMP4ButtonTitle": {
+      "description": "Beschriftung 'MP4 herunterladen'-Schaltfläche",
+      "message": "Als .mp4 herunterladen"
+   },
+   "downloadWEBMButtonDescription": {
+      "description": "Beschriftung 'WEBM herunterladen'",
+      "message": ".webm-Video exportieren"
+   },
+   "downloadWEBMButtonTitle": {
+      "description": "Beschriftung 'WEBM herunterladen'-Schaltfläche",
+      "message": "Als .webm herunterladen"
+   },
+   "downloadingLabel": {
+      "description": "Beschriftung 'Herunterladen'",
+      "message": "Wird heruntergeladen..."
+   },
+   "drawingModeToast": {
+      "description": "Toast für Zeichenmodus",
+      "message": "Zeichenmodus"
+   },
+   "editButtonDescription": {
+      "description": "Beschriftung 'Zuschneiden'",
+      "message": "Video zuschneiden, schneiden oder stummschalten"
+   },
+   "editButtonTitle": {
+      "description": "Schriftzug 'Zuschneiden'-Schaltfläche",
+      "message": "Video bearbeiten"
+   },
+   "enableCameraTooltip": {
+      "description": "Tooltip für das Aktivieren der Kamera",
+      "message": "Kamera aktivieren"
+   },
+   "enableMicrophoneTooltip": {
+      "description": "Tooltip für das Aktivieren des Mikrofons",
+      "message": "Mikrofon aktivieren"
+   },
+   "eraserToolTooltip": {
+      "description": "Tooltip für das Radiergummi-Werkzeug",
+      "message": "Radiergummi-Werkzeug"
+   },
+   "extDesc": {
+      "description": "Beschreibung der Erweiterung",
+      "message": "Der beste kostenlose Bildschirmrekorder ohne Einschränkungen. Erfassen, kommentieren, zoomen, verwischen, Videos bearbeiten und mehr - ohne Anmeldung erforderlich und datenschutzfreundlich."
+   },
+   "extName": {
+      "description": "Erweiterungsname",
+      "message": "Screenity - Bildschirmaufnahme & Beschriftung"
+   },
+   "extensionNotSupportedDescription": {
+      "description": "Beschreibung der Erweiterung nicht auf Tab unterstützt",
+      "message": "Screenity wurde in Ihrem vorherigen Tab nicht unterstützt. Sie können Ihre Aufnahme hier dennoch starten und dann zum Tab wechseln, aber Ihre Kamera und Symbolleiste werden nicht sichtbar sein."
+   },
+   "extensionNotSupportedTitle": {
+      "description": "Titel der Erweiterung nicht auf Tab unterstützt",
+      "message": "Erweiterung auf Tab nicht unterstützt"
+   },
+   "finishRecordingTooltip": {
+      "description": "Tooltip für das Beenden der Aufnahme",
+      "message": "Aufnahme beenden"
+   },
+   "flipCameraLabel": {
+      "description": "Label für den Schalter 'Kamera umdrehen'",
+      "message": "Kamera umdrehen"
+   },
+   "followForUpdates": {
+      "description": "Schaltfläche 'Folgen für Aktualisierungen'",
+      "message": "Folgen Sie für Aktualisierungen"
+   },
+   "getHelpNav": {
+      "description": "Hilfe-Navigationspunkt",
+      "message": "Hilfe-Center"
+   },
+   "havingIssuesButton": {
+      "description": "Schaltfläche 'Probleme' im Editor",
+      "message": "Haben Sie Probleme?"
+   },
+   "havingIssuesModalButton": {
+      "description": "Schaltfläche im Modalfenster 'Probleme' im Editor",
+      "message": "Rohvideodaten herunterladen"
+   },
+   "havingIssuesModalButton2": {
+      "description": "Zweite Schaltfläche im Modalfenster 'Probleme' im Editor",
+      "message": "Fehler melden"
+   },
+   "havingIssuesModalDescription": {
+      "description": "Beschreibung des Modalfensters 'Probleme' im Editor",
+      "message": "Wenn Sie Ihre Aufnahme abgeschlossen haben und sich auf dieser Seite befinden, ohne Ihr Video zu sehen, können Sie versuchen, die Rohvideodaten herunterzuladen, sofern verfügbar. Sie können auch Kontakt aufnehmen und einen Fehlerbericht senden."
+   },
+   "havingIssuesModalTitle": {
+      "description": "Titel des Modalfensters 'Probleme' im Editor",
+      "message": "Können Sie Ihre Aufnahme nicht sehen?"
+   },
+   "heightLabel": {
+      "description": "Beschriftung für die Höhen-Einstellung",
+      "message": "Höhe"
+   },
+   "helpPopup": {
+      "description": "Schaltfläche 'Hilfe' im Pop-up",
+      "message": "Hilfe"
+   },
+   "hideToolbarLabel": {
+      "description": "Beschreibung für das Ausblenden der Symbolleiste",
+      "message": "Symbolleiste ausblenden"
+   },
+   "hideUIAlerts": {
+      "description": "Schaltfläche 'UI-Benachrichtigungen ausblenden'",
+      "message": "UI-Benachrichtigungen ausblenden"
+   },
+   "highestQuality": {
+      "description": "Beschriftung für den Wechsel zur höchsten Qualität im Popup-Fenster",
+      "message": "Höchste Qualität"
+   },
+   "highlightClicksTooltip": {
+      "description": "Tooltip zum Hervorheben von Klicks",
+      "message": "Klicks hervorheben"
+   },
+   "highlightCursorTooltip": {
+      "description": "Tooltip zum Hervorheben des Cursors",
+      "message": "Cursor hervorheben"
+   },
+   "highlighterToolTooltip": {
+      "description": "Tooltip für das Textmarker-Werkzeug",
+      "message": "Textmarker-Werkzeug"
+   },
+   "imageToolTooltip": {
+      "description": "Tooltip für das Bild-Werkzeug",
+      "message": "Bild-Werkzeug"
+   },
+   "learnMoreDot": {
+      "description": "Weitere Informationen mit einem Punkt",
+      "message": "Erfahren Sie mehr."
+   },
+   "learnMoreLabel": {
+      "description": "Schaltfläche 'Erfahren Sie mehr'",
+      "message": "Erfahren Sie mehr"
+   },
+   "leaveReview": {
+      "description": "Schaltfläche 'Bewertung abgeben'",
+      "message": "Bewertung hinterlassen"
+   },
+   "leftLabel": {
+      "description": "Beschriftung für die Links-Einstellung",
+      "message": "Links"
+   },
+   "maxFPSLabel": {
+      "description": "Beschriftung für maximale FPS im Einstellungsmenü",
+      "message": "Maximale FPS"
+   },
+   "maxResolutionLabel": {
+      "description": "Beschriftung für maximale Auflösung im Einstellungsmenü",
+      "message": "Maximale Auflösung"
+   },
+   "maxResolutionTooltip": {
+      "description": "Tooltip, der anzeigt, dass diese Auflösung auf dem Gerät nicht verfügbar ist, im Einstellungsmenü",
+      "message": "Auf diesem Gerät ist diese Auflösung nicht verfügbar"
+   },
+   "mediumStrokeTooltip": {
+      "description": "Tooltip für mittlere Linien",
+      "message": "Mittlere Linie"
+   },
+   "memoryLimitDescription": {
+      "description": "Beschreibung für erreichte Speichergrenze",
+      "message": "Ihr Gerät hat seinen verfügbaren Speicherplatz für die Aufnahme erschöpft, wodurch die Aufnahme automatisch gestoppt wurde. Wenn Sie länger aufnehmen möchten, können Sie versuchen, die Qualität des Videos zu reduzieren oder Speicherplatz auf Ihrem Gerät freizugeben."
+   },
+   "memoryLimitTitle": {
+      "description": "Titel für erreichte Speichergrenze",
+      "message": "Speichergrenze erreicht"
+   },
+   "micMutedModalAction": {
+      "description": "Fortsetzen der Mikrofon-Stummschaltungsmodalität",
+      "message": "Ja, fortfahren"
+   },
+   "micMutedModalCancel": {
+      "description": "Abbrechen der Mikrofon-Stummschaltungsmodalität",
+      "message": "Abbrechen"
+   },
+   "micMutedModalDescription": {
+      "description": "Beschreibung des Pop-ups 'Mikrofon stummgeschaltet'",
+      "message": "Um Audio in Ihrer Aufnahme einzuschließen, müssen Sie Ihr Mikrofon wieder aktivieren. Möchten Sie ohne Audio fortfahren?"
+   },
+   "micMutedModalTitle": {
+      "description": "Titel des Pop-ups 'Mikrofon stummgeschaltet'",
+      "message": "Ihr Mikrofon ist stummgeschaltet"
+   },
+   "micOffToast": {
+      "description": "Toast-Titel 'Mikrofon deaktiviert'",
+      "message": "Mikrofon deaktiviert"
+   },
+   "micOnToast": {
+      "description": "Toast-Titel 'Mikrofon aktiviert'",
+      "message": "Mikrofon aktiviert"
+   },
+   "micReminderPopup": {
+      "description": "Pop-up 'Mikrofon-Erinnerung'",
+      "message": "Warnung: Mikrofon ist ausgeschaltet"
+   },
+   "mockupType": {
+      "description": "Label für die Aufnahmeart 'Mockup' in der Popup-Ansicht",
+      "message": "Mockup"
+   },
+   "moreColorsTooltip": {
+      "description": "Tooltip für mehr Farben",
+      "message": "Weitere Farben"
+   },
+   "noCameraDropdownLabel": {
+      "description": "Beschreibung für die Auswahl 'Keine Kamera ausgewählt'",
+      "message": "Keine Kamera"
+   },
+   "noCameraPermissionsTooltip": {
+      "description": "Tooltip für fehlende Kameraberechtigungen",
+      "message": "Keine Kameraberechtigungen"
+   },
+   "noConnectionLabel": {
+      "description": "Schriftzug 'Keine Verbindung'",
+      "message": "Keine Verbindung"
+   },
+   "noMicrophoneDropdownLabel": {
+      "description": "Beschreibung für die Auswahl 'Kein Mikrofon ausgewählt'",
+      "message": "Kein Mikrofon"
+   },
+   "noMicrophonePermissionsTooltip": {
+      "description": "Tooltip für fehlende Mikrofonberechtigungen",
+      "message": "Keine Mikrofonberechtigungen"
+   },
+   "noRecordingFound": {
+      "description": "Meldung 'Keine Aufzeichnung gefunden' im Editor",
+      "message": "Keine Aufzeichnung gefunden, tut uns leid :("
+   },
+   "noShowAgain": {
+      "description": "Schaltfläche 'Nicht erneut anzeigen'",
+      "message": "Nicht erneut anzeigen"
+   },
+   "noneDropdownLabel": {
+      "description": "Beschreibung für die Auswahl 'Kein Gerät ausgewählt'",
+      "message": "Kein"
+   },
+   "notAvailableLabel": {
+      "description": "Schriftzug 'Nicht verfügbar'",
+      "message": "Nicht verfügbar"
+   },
+   "notEnoughRAM": {
+      "description": "Beschriftung 'Nicht genügend RAM' im Einstellungsmenü",
+      "message": "Nicht genügend RAM"
+   },
+   "notEnoughSpaceDescription": {
+      "description": "Beschreibung für nicht genügend Speicherplatz",
+      "message": "Screenity benötigt mindestens 1 GB freien Speicherplatz für die Aufnahme. Bitte schaffen Sie Speicherplatz frei und versuchen Sie es erneut."
+   },
+   "notEnoughSpaceTitle": {
+      "description": "Titel für nicht genügend Speicherplatz",
+      "message": "Nicht genügend Speicherplatz"
+   },
+   "offLabel": {
+      "description": "Beschreibung für 'Aus' in der Dropdown-Liste",
+      "message": "Aus"
+   },
+   "offlineLabelDescription": {
+      "description": "Beschreibung des Offline-Schriftzugs",
+      "message": "Einige Funktionen sind nicht verfügbar, bis eine Verbindung wiederhergestellt ist"
+   },
+   "offlineLabelTitle": {
+      "description": "Offline-Schriftzug",
+      "message": "Sie sind derzeit offline"
+   },
+   "offlineLabelTryAgain": {
+      "description": "Schaltfläche 'Erneut versuchen' des Offline-Schriftzugs",
+      "message": "Erneut versuchen"
+   },
+   "overLimitLabelDescription": {
+      "description": "Beschreibung für über 5 Minuten in der Bearbeitung",
+      "message": "Bearbeitung und MP4-Export nicht verfügbar"
+   },
+   "overLimitLabelTitle": {
+      "description": "Kennzeichnung für über 5 Minuten in der Bearbeitung",
+      "message": "Video zu lang für lokale Verarbeitung"
+   },
+   "overLimitModalButton": {
+      "description": "Schaltfläche des Modals für die 5-Minuten-Limitierung",
+      "message": "Ich verstehe das Risiko, trotzdem versuchen"
+   },
+   "overLimitModalDescription": {
+      "description": "Beschreibung des Modals für die 5-Minuten-Limitierung",
+      "message": "Da Screenity komplett privat ist und lokal ausgeführt wird, ist es von der Hardware Ihres Geräts begrenzt. Die Verarbeitung eines Videos dieser Länge würde zu lange dauern und sehr ressourcenintensiv sein. Keine Sorge, Sie können immer noch die WEBM-Datei oder die Rohaufnahme herunterladen, aber Bearbeitung und MP4-Export sind nicht verfügbar. Sie können das Video dennoch versuchen zu verarbeiten, wenn Sie die Risiken verstehen."
+   },
+   "overLimitModalLearnMore": {
+      "description": "Link 'Erfahren Sie mehr' im Modal für die 5-Minuten-Limitierung mit einem Punkt",
+      "message": "Mehr über die Verarbeitung langer Videos erfahren."
+   },
+   "overLimitModalTitle": {
+      "description": "Titel des Modals für die 5-Minuten-Limitierung",
+      "message": "Das Video ist zu lang, um auf Ihrem Gerät verarbeitet zu werden"
+   },
+   "pauseRecordingTooltip": {
+      "description": "Tooltip für das Pausieren der Aufnahme",
+      "message": "Aufnahme pausieren"
+   },
+   "pausedRecordingToast": {
+      "description": "Titel des Pop-ups 'Aufnahme pausiert'",
+      "message": "Aufnahme pausiert. Drücken Sie die Wiedergabetaste, um fortzusetzen."
+   },
+   "penToolTooltip": {
+      "description": "Tooltip für das Stift-Werkzeug",
+      "message": "Stift-Werkzeug"
+   },
+   "permissionsModalDescription": {
+      "description": "Beschreibung des Modals für Kamera- / Mikrofonberechtigungen",
+      "message": "Es scheint, dass Screenity keinen Zugriff auf Ihre Kamera oder Ihr Mikrofon hat. Stellen Sie sicher, dass Sie den Zugriff zulassen, indem Sie auf das Kamera-Symbol in der Adressleiste klicken."
+   },
+   "permissionsModalDismiss": {
+      "description": "Schaltfläche 'Verwerfen' im Modal für Kamera- / Mikrofonberechtigungen",
+      "message": "Verwerfen"
+   },
+   "permissionsModalNoShowAgain": {
+      "description": "Schaltfläche zum Ausblenden des Berechtigungsmodals",
+      "message": "Nicht mehr anzeigen"
+   },
+   "permissionsModalReview": {
+      "description": "Schaltfläche zur Überprüfung von Berechtigungen",
+      "message": "Berechtigungen überprüfen"
+   },
+   "permissionsModalTitle": {
+      "description": "Titel des Modals für Kamera- / Mikrofonberechtigungen",
+      "message": "Überprüfen Sie Ihre Berechtigungen"
+   },
+   "preparingLabel": {
+      "description": "Beschriftung 'Vorbereitung'",
+      "message": "Video wird vorbereitet, bitte warten..."
+   },
+   "processingBannerEditor": {
+      "description": "Verarbeitungsbanner im Editor",
+      "message": "Das Video wird verarbeitet, die Wiedergabe kann ungenau oder unterbrochen sein."
+   },
+   "pushToTalkLabel": {
+      "description": "Label für den Schalter 'Push-to-Talk'",
+      "message": "Push-to-Talk"
+   },
+   "rawRecordingButtonDescription": {
+      "description": "Beschriftung der Schaltfläche zum Herunterladen des Rohvideos",
+      "message": "Exportieren Sie die originalen Aufnahmedaten"
+   },
+   "rawRecordingButtonTitle": {
+      "description": "Schaltfläche zum Herunterladen des Rohvideos",
+      "message": "Rohvideo herunterladen"
+   },
+   "rawRecordingModalButton": {
+      "description": "Schaltfläche des Modals für das Rohvideo",
+      "message": "Herunterladen"
+   },
+   "rawRecordingModalDescription": {
+      "description": "Beschreibung des Modals für das Rohvideo",
+      "message": "Das Rohvideo ist das Originalvideo, das von Screenity aufgenommen wurde. Dieses Video wurde nicht bearbeitet oder verändert und kann daher sehr groß sein und auf allen Geräten möglicherweise nicht abspielbar sein. Wenn Sie Probleme mit dem bearbeiteten Video haben, können Sie diese Datei verwenden, um Ihr Video wiederherzustellen."
+   },
+   "rawRecordingModalTitle": {
+      "description": "Titel des Modals für das Rohvideo",
+      "message": "Rohvideo herunterladen"
+   },
+   "recordAudioWarningMacDescription": {
+      "description": "Beschreibung der Audio-Warnung für macOS",
+      "message": "Auf macOS können Sie nur den Tab-Audio aufzeichnen. Wählen Sie die Option 'Chrome-Tab' und stellen Sie sicher, dass 'Tab-Audio ebenfalls teilen' aktiviert ist."
+   },
+   "recordAudioWarningMacTitle": {
+      "description": "Titel der Audio-Warnung für macOS",
+      "message": "Computer-Audio aufzeichnen"
+   },
+   "recordAudioWarningOtherDescription": {
+      "description": "Beschreibung der Audio-Warnung für andere Systeme",
+      "message": "Stellen Sie sicher, dass Sie die Option 'System-Audio teilen' aktivieren, wenn Sie Computer-Audio aufzeichnen möchten. Wenn Sie diese Option nicht sehen, versuchen Sie, Chrome zu aktualisieren oder zur Tab-Aufzeichnung zu wechseln."
+   },
+   "recordAudioWarningOtherTitle": {
+      "description": "Titel der Audio-Warnung für andere Systeme",
+      "message": "Computer-Audio aufzeichnen"
+   },
+   "recordButtonInProgressLabel": {
+      "description": "Label für die Schaltfläche 'Aufnahme starten' im Fortschritt",
+      "message": "Starte Aufnahme..."
+   },
+   "recordButtonLabel": {
+      "description": "Label für die Schaltfläche 'Aufnahme starten'",
+      "message": "Aufnahme starten"
+   },
+   "recordButtonNoCameraLabel": {
+      "description": "Label für die Schaltfläche 'Aufnahme starten' im Kameramodus, wenn keine Kamera ausgewählt ist",
+      "message": "Kamera auswählen, um aufzunehmen"
+   },
+   "recordTab": {
+      "description": "Registerkarte 'Aufnehmen' in der Popup-Ansicht",
+      "message": "Aufnehmen"
+   },
+   "recorderSelectDescription": {
+      "description": "Beschreibung auf der Aufnahmeseite",
+      "message": "Halten Sie diesen Tab geöffnet. Er wird sich schließen, sobald Ihre Aufnahme gespeichert wurde."
+   },
+   "recorderSelectProgressTitle": {
+      "description": "Titel auf der Aufnahmeseite während der Aufnahme",
+      "message": "Aufnahme..."
+   },
+   "recorderSelectTitle": {
+      "description": "Titel auf der Aufnahmeseite",
+      "message": "Wählen Sie, was Sie aufnehmen möchten"
+   },
+   "recoveryModeTitle": {
+      "description": "Titel des Wiederherstellungsmodus",
+      "message": "Wiederherstellungsmodus"
+   },
+   "redoLabel": {
+      "description": "Wiederholen-Schriftzug",
+      "message": "Wiederholen"
+   },
+   "redoTooltip": {
+      "description": "Tooltip für das Wiederherstellen",
+      "message": "Wiederherstellen"
+   },
+   "regionHeightLabel": {
+      "description": "Beschreibung für das Höhen-Label",
+      "message": "Höhe"
+   },
+   "regionWidthLabel": {
+      "description": "Beschreibung für das Breiten-Label",
+      "message": "Breite"
+   },
+   "replaceAudioEditor": {
+      "description": "Beschriftung 'Audio ersetzen'-Schaltfläche im Editor",
+      "message": "Bestehendes Audio ersetzen"
+   },
+   "resizeWindowLabel": {
+      "description": "Beschriftung für die Änderung der Fenstergröße im Einstellungsmenü",
+      "message": "Fenstergröße ändern"
+   },
+   "restartModalDescription": {
+      "description": "Beschreibung des Modals zum Neustart der Aufnahme",
+      "message": "Ihr aktueller Fortschritt im Video geht verloren."
+   },
+   "restartModalRestart": {
+      "description": "Schaltfläche zum Neustart der Aufnahme im Modal",
+      "message": "Aufnahme neu starten"
+   },
+   "restartModalResume": {
+      "description": "Schaltfläche zum Fortsetzen der Aufnahme im Modal",
+      "message": "Aufnahme fortsetzen"
+   },
+   "restartModalTitle": {
+      "description": "Titel des Modals zum Neustart der Aufnahme",
+      "message": "Möchten Sie die Aufnahme wirklich neu starten?"
+   },
+   "restartRecordingTooltip": {
+      "description": "Tooltip für das Neustarten der Aufnahme",
+      "message": "Aufnahme neu starten"
+   },
+   "restoreRecording": {
+      "description": "Schaltfläche zum Wiederherstellen der letzten Aufnahme im Popup-Fenster",
+      "message": "Letzte Aufnahme wiederherstellen"
+   },
+   "resumeRecordingTooltip": {
+      "description": "Tooltip für das Fortsetzen der Aufnahme",
+      "message": "Aufnahme fortsetzen"
+   },
+   "sandboxAdvancedTitle": {
+      "description": "Erweiterte Sektion auf der Sandbox-Editor-Seite",
+      "message": "Erweitert"
+   },
+   "sandboxAudioDragAndDrop": {
+      "description": "Audio-Datei per Drag & Drop auf der Sandbox-Editor-Seite",
+      "message": "Ziehen Sie Ihre Audio-Datei hierhin"
+   },
+   "sandboxAudioOrBrowse": {
+      "description": "Oder klicken Sie hier, um die Audio-Datei auf der Sandbox-Editor-Seite zu durchsuchen",
+      "message": "Oder klicken Sie hier, um zu durchsuchen"
+   },
+   "sandboxAudioSettingsTitle": {
+      "description": "Titel der Audio-Einstellungen auf der Sandbox-Editor-Seite",
+      "message": "Einstellungen"
+   },
+   "sandboxAudioUpdateButton": {
+      "description": "Schaltfläche zum Aktualisieren der Audio-Einstellungen auf der Sandbox-Editor-Seite",
+      "message": "Aktualisieren"
+   },
+   "sandboxAudioVolumeLabel": {
+      "description": "Beschriftung für die Lautstärke-Einstellungen auf der Sandbox-Editor-Seite",
+      "message": "Lautstärke"
+   },
+   "sandboxCropTitle": {
+      "description": "Titel auf der Sandbox-Editor-Seite zum Zuschneiden",
+      "message": "Zuschneiden"
+   },
+   "sandboxEditTitle": {
+      "description": "Bearbeitungstitel auf der Sandbox-Editor-Seite",
+      "message": "Bearbeiten"
+   },
+   "sandboxEditorCancelButton": {
+      "description": "Abbrechen-Schaltfläche auf der Sandbox-Editor-Seite",
+      "message": "Abbrechen"
+   },
+   "sandboxEditorCutButton": {
+      "description": "Schneide-Schaltfläche im Sandbox-Editor",
+      "message": "Abschnitt schneiden"
+   },
+   "sandboxEditorCutProgressButton": {
+      "description": "Schneide-Schaltfläche im Sandbox-Editor während des Schneidens",
+      "message": "Schneiden..."
+   },
+   "sandboxEditorMainTitle": {
+      "description": "Titel in der Navigation der Sandbox-Editor-Seite",
+      "message": "Editor"
+   },
+   "sandboxEditorMuteButton": {
+      "description": "Stummschaltungs-Schaltfläche im Sandbox-Editor",
+      "message": "Audio stummschalten"
+   },
+   "sandboxEditorMuteProgressButton": {
+      "description": "Stummschaltungs-Schaltfläche im Sandbox-Editor während des Stummschaltens",
+      "message": "Stummschalten..."
+   },
+   "sandboxEditorResetButton": {
+      "description": "Schaltfläche zum Zurücksetzen auf der Sandbox-Editor-Seite",
+      "message": "Zurücksetzen"
+   },
+   "sandboxEditorRevertButton": {
+      "description": "Schaltfläche zum Zurücksetzen auf das Original auf der Sandbox-Editor-Seite",
+      "message": "Auf Original zurücksetzen"
+   },
+   "sandboxEditorSaveButton": {
+      "description": "Schaltfläche zum Speichern auf der Sandbox-Editor-Seite",
+      "message": "Änderungen speichern"
+   },
+   "sandboxEditorSaveProgressButton": {
+      "description": "Schaltfläche zum Speichern auf der Sandbox-Editor-Seite während des Speicherns",
+      "message": "Speichern..."
+   },
+   "sandboxEditorTooSmallInfo": {
+      "description": "Informationen darüber, dass der Editor zu klein ist",
+      "message": "Bearbeitungen können aufgrund der Intervalle zwischen den Frames für kurze Zeiträume ungenau sein."
+   },
+   "sandboxEditorTrimButton": {
+      "description": "Zuschneide-Schaltfläche im Sandbox-Editor",
+      "message": "Video zuschneiden"
+   },
+   "sandboxEditorTrimInfo": {
+      "description": "Informationen zum Zuschneiden im Sandbox-Editor",
+      "message": "Ziehen Sie die Griffe und verwenden Sie die Schaltflächen auf der linken Seite, um den ausgewählten Abschnitt zu bearbeiten."
+   },
+   "sandboxEditorTrimProgressButton": {
+      "description": "Zuschneide-Schaltfläche im Sandbox-Editor während des Zuschneidens",
+      "message": "Zuschneiden..."
+   },
+   "sandboxExportTitle": {
+      "description": "Titel 'Exportieren' auf der Sandbox-Editor-Seite",
+      "message": "Exportieren"
+   },
+   "sandboxProgressDescription": {
+      "description": "Beschreibung auf der Sandbox-Seite während der Aufnahme / Speicherung",
+      "message": "Halten Sie diesen Tab geöffnet. Er wird sich aktualisieren, wenn Ihre Aufnahme fertig ist."
+   },
+   "sandboxProgressTitle": {
+      "description": "Titel auf der Sandbox-Seite während der Aufnahme / Speicherung",
+      "message": "Vorbereitung der Aufnahme..."
+   },
+   "sandboxSaveTitle": {
+      "description": "Titel 'Speichern' auf der Sandbox-Editor-Seite",
+      "message": "Speichern"
+   },
+   "saveDriveButtonDescription": {
+      "description": "Beschriftung 'In Google Drive speichern'",
+      "message": "Speichern Sie die aktuelle Version in Google Drive"
+   },
+   "saveDriveButtonTitle": {
+      "description": "Beschriftung 'In Google Drive speichern'-Schaltfläche",
+      "message": "In Drive speichern"
+   },
+   "savingDriveLabel": {
+      "description": "Beschriftung 'Speichern in Google Drive'",
+      "message": "Wird gespeichert..."
+   },
+   "screenTooSmallTooltip": {
+      "description": "Tooltip, der anzeigt, dass der Bildschirm zu klein ist, im Einstellungsmenü",
+      "message": "Der Bildschirm ist zu klein für diese Auflösung"
+   },
+   "screenType": {
+      "description": "Label für die Aufnahmeart 'Bildschirm' in der Popup-Ansicht",
+      "message": "Bildschirm"
+   },
+   "selectSourceDropdownPlaceholder": {
+      "description": "Platzhalter für die Auswahl der Quelle",
+      "message": "Quelle auswählen"
+   },
+   "selectToolTooltip": {
+      "description": "Tooltip für das Auswählen des Werkzeugs",
+      "message": "Werkzeug auswählen"
+   },
+   "setupCompleteDescription": {
+      "description": "Beschreibung der Einrichtung abgeschlossen",
+      "message": "Sie können jetzt hier oder in einem anderen Tab mit der Aufnahme beginnen."
+   },
+   "setupCompleteTitle": {
+      "description": "Titel der Einrichtung abgeschlossen",
+      "message": "Fantastisch! Sie sind bereit"
+   },
+   "setupStep1After": {
+      "description": "Einrichtungsschritt 1, nach dem Symbol. Es benötigt ein Leerzeichen am Anfang.",
+      "message": " Symbol der Erweiterungen"
+   },
+   "setupStep1Before": {
+      "description": "Einrichtungsschritt 1, vor dem Symbol. Es benötigt ein Leerzeichen am Ende.",
+      "message": "1- Klicken Sie auf das "
+   },
+   "setupStep2After": {
+      "description": "Einrichtungsschritt 2, nach dem Symbol. Es benötigt ein Leerzeichen am Anfang.",
+      "message": " Symbol für das Anheften"
+   },
+   "setupStep2Before": {
+      "description": "Einrichtungsschritt 2, vor dem Symbol. Es benötigt ein Leerzeichen am Ende.",
+      "message": "2- Drücken Sie das "
+   },
+   "setupStep3After": {
+      "description": "Einrichtungsschritt 3, nach dem Symbol. Es benötigt ein Leerzeichen am Anfang.",
+      "message": " Screenity-Symbol, um zu starten"
+   },
+   "setupStep3Before": {
+      "description": "Einrichtungsschritt 3, vor dem Symbol. Es benötigt ein Leerzeichen am Ende.",
+      "message": "3- Klicken Sie auf das "
+   },
+   "setupTitle": {
+      "description": "Titel der Einrichtungsschritte",
+      "message": "So starten Sie mit Screenity in drei einfachen Schritten:"
+   },
+   "shapeToolTooltip": {
+      "description": "Tooltip für das Form-Werkzeug",
+      "message": "Form-Werkzeug"
+   },
+   "shareModalSandboxButton": {
+      "description": "Platzhalter für E-Mail im Freigabemodal auf der Sandbox-Editor-Seite",
+      "message": "Warteliste beitreten"
+   },
+   "shareModalSandboxDescription": {
+      "description": "Beschreibung des Freigabemodals auf der Sandbox-Editor-Seite",
+      "message": "Kommt bald! Hinterlassen Sie Ihre E-Mail-Adresse, um auf dem Laufenden zu bleiben und benachrichtigt zu werden, wenn die Freigabe verfügbar ist."
+   },
+   "shareModalSandboxTitle": {
+      "description": "Titel des Freigabemodals auf der Sandbox-Editor-Seite",
+      "message": "Teilen Sie Ihre Videos mit anderen"
+   },
+   "shareSandboxButton": {
+      "description": "Schaltfläche 'Video teilen' auf der Sandbox-Editor-Seite",
+      "message": "Video teilen"
+   },
+   "showMoreOptionsLabel": {
+      "description": "Label für die Schaltfläche 'Weitere Optionen anzeigen'",
+      "message": "Weitere Optionen anzeigen"
+   },
+   "signInDriveLabel": {
+      "description": "Beschriftung 'In Google Drive anmelden'",
+      "message": "Anmelden und in Drive speichern"
+   },
+   "signOutDriveLabel": {
+      "description": "Beschriftung 'Aus Google Drive abmelden'",
+      "message": "Aus Drive abmelden"
+   },
+   "spotlightCursorTooltip": {
+      "description": "Tooltip für den Cursor im Spotlight",
+      "message": "Cursor im Spotlight"
+   },
+   "stayInPagePopup": {
+      "description": "Pop-up 'In Seite bleiben'",
+      "message": "In der Seite bleiben während der Aufnahme"
+   },
+   "stopRecording": {
+      "description": "Schaltfläche 'Aufnahme beenden' im Aufnahmescreen",
+      "message": "Aufnahme beenden"
+   },
+   "streamErrorModalDescription": {
+      "description": "Beschreibung des Stream-Fehlermodals",
+      "message": "Es sieht so aus, als ob beim Starten der Aufnahme ein Fehler aufgetreten ist. Starten Sie Ihren Browser neu und versuchen Sie es erneut. Wenn das Problem weiterhin besteht, kontaktieren Sie uns bitte unter support@screenity.io."
+   },
+   "streamErrorModalTitle": {
+      "description": "Titel des Stream-Fehlermodals",
+      "message": "Fehler beim Starten der Aufnahme"
+   },
+   "systemAudioLabel": {
+      "description": "Tab/Systemaudio-Beschriftung",
+      "message": "Systemaudio einschließen"
+   },
+   "tabType": {
+      "description": "Label für die Aufnahmeart 'Tab-Bereich' in der Popup-Ansicht",
+      "message": "Tab-Bereich"
+   },
+   "textToolTooltip": {
+      "description": "Tooltip für das Text-Werkzeug",
+      "message": "Text-Werkzeug"
+   },
+   "thickStrokeTooltip": {
+      "description": "Tooltip für dicke Linien",
+      "message": "Dicke Linie"
+   },
+   "thinStrokeTooltip": {
+      "description": "Tooltip für dünne Linien",
+      "message": "Dünne Linie"
+   },
+   "toggleBlurToolTooltip": {
+      "description": "Tooltip für das Ein- und Ausschalten des Unschärfe-Werkzeugs",
+      "message": "Unschärfe-Werkzeug ein-/ausschalten"
+   },
+   "toggleCursorOptionsTooltip": {
+      "description": "Tooltip für das Ein- und Ausschalten der Cursor-Optionen",
+      "message": "Cursor-Optionen ein-/ausschalten"
+   },
+   "toggleDrawingToolsTooltip": {
+      "description": "Tooltip für das Ein- und Ausschalten der Zeichenwerkzeuge",
+      "message": "Zeichenwerkzeuge ein-/ausschalten"
+   },
+   "toggleFillTooltip": {
+      "description": "Tooltip für das Umschalten der Füllung",
+      "message": "Füllung umschalten"
+   },
+   "togglePictureinPictureModeTooltip": {
+      "description": "Tooltip für das Umschalten des Bild-in-Bild-Modus",
+      "message": "Bild-in-Bild-Modus umschalten"
+   },
+   "toolbarHoverOnly": {
+      "description": "Schaltfläche 'Symbolleiste nur bei Bedarf anzeigen'",
+      "message": "Symbolleiste nur bei Bedarf anzeigen"
+   },
+   "topLabel": {
+      "description": "Beschriftung für die Oben-Einstellung",
+      "message": "Oben"
+   },
+   "troubleShootButtonDescription": {
+      "description": "Beschriftung zur Problembehandlung",
+      "message": "Stellen Sie Ihr Video wieder her und lösen Sie andere Probleme"
+   },
+   "troubleshootButtonTitle": {
+      "description": "Schaltfläche zur Problembehandlung",
+      "message": "Hilfe bei Ihrer Aufnahme erhalten"
+   },
+   "troubleshootModalButton": {
+      "description": "Schaltfläche des Modals zur Problembehandlung",
+      "message": "Herunterladen"
+   },
+   "troubleshootModalDescription": {
+      "description": "Beschreibung des Modals zur Problembehandlung",
+      "message": "Nach dem Herunterladen senden Sie die Datei an support@screenity.io mit allen relevanten Informationen. Wir verwenden diese Daten, um Ihnen bei der Fehlerbehebung von Problemen mit der Erweiterung zu helfen und Ihr Video gegebenenfalls wiederherzustellen."
+   },
+   "troubleshootModalTitle": {
+      "description": "Titel des Modals zur Problembehandlung",
+      "message": "Systeminformationen und Videodaten herunterladen und zur Fehlerbehebung senden"
+   },
+   "understoodButton": {
+      "description": "Verstanden-Button",
+      "message": "Verstanden"
+   },
+   "undoLabel": {
+      "description": "Rückgängig-Schriftzug",
+      "message": "Rückgängig"
+   },
+   "undoTooltip": {
+      "description": "Tooltip für das Rückgängig machen",
+      "message": "Rückgängig machen"
+   },
+   "updateAnnouncementButton": {
+      "description": "Schaltfläche 'Los geht's' für bestehende Benutzer in der Update-Ankündigung",
+      "message": "Los geht's"
+   },
+   "updateAnnouncementDescription": {
+      "description": "Beschreibung der Update-Ankündigung für bestehende Benutzer",
+      "message": "Wir stellen ein neues Erscheinungsbild und viele spannende Funktionen vor, aber keine Sorge, es handelt sich immer noch um die gleiche kostenlose, private und Open-Source-Erweiterung, die Sie kennen und lieben."
+   },
+   "updateAnnouncementLearnMore": {
+      "description": "Link zur Update-Ankündigung für bestehende Benutzer",
+      "message": "Erfahren Sie mehr über das Update."
+   },
+   "updateAnnouncementTitle": {
+      "description": "Titel der Update-Ankündigung für bestehende Benutzer",
+      "message": "Willkommen beim neuen Screenity!"
+   },
+   "updateChromeLabelDescription": {
+      "description": "Beschreibung des Aktualisieren Sie den Chrome-Schriftzugs",
+      "message": "Aktualisieren Sie, um auf mehr Funktionen zugreifen zu können"
+   },
+   "updateChromeLabelTitle": {
+      "description": "Aktualisieren Sie den Chrome-Schriftzug",
+      "message": "Chrome muss aktualisiert werden"
+   },
+   "videoProcessingLabelDescription": {
+      "description": "Beschreibung der Videoverarbeitung im Editor",
+      "message": "Aktualisieren Sie für schnellere Bearbeitung"
+   },
+   "videoProcessingLabelTitle": {
+      "description": "Schriftzug 'Videoverarbeitung' im Editor",
+      "message": "Das Video wird verarbeitet..."
+   },
+   "videosTab": {
+      "description": "Registerkarte 'Ihre Videos' in der Popup-Ansicht",
+      "message": "Ihre Videos"
+   },
+   "widthLabel": {
+      "description": "Beschriftung für die Breiten-Einstellung",
+      "message": "Breite"
+   },
+   "zoomToPointPopup": {
+      "description": "Pop-up 'Zum Punkt zoomen'",
+      "message": "Zum Cursor zoomen"
+   }
+}

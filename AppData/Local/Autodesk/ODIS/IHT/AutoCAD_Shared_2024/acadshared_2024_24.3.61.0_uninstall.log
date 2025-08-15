@@ -1,0 +1,8 @@
+2025-08-14T18:10:07.658 [acadshared INFO] ======================== Start  acadshared  ======================== 
+2025-08-14T18:10:07.658 [acadshared INFO] session-id: 514d5948-8328-4059-9f37-1d496838c0c8 
+2025-08-14T18:10:07.658 [acadshared INFO] upi2: {DBA3CDDA-69E7-3874-A725-567354E78B94} 
+2025-08-14T18:10:07.658 [acadshared INFO] ================================================================== 
+2025-08-14T18:10:07.668 [acadshared INFO] [ AdIXHandler::IsInstalled ]  Checking if package is Installed 
+2025-08-14T18:10:07.668 [acadshared INFO] [ InstallOperationLibrary::IsInstalled ]  Checking if package is INSTALLED 
+2025-08-14T18:10:07.833 [acadshared INFO] [ IOLFileHandler::IsInstalledUninstallMode ]  Checking Package is Installed during Uninstall Mode 
+2025-08-14T18:10:07.836 [acadshared INFO] [ InstallOperationLibrary::IsInstalled ]  Package is INSTALLED (name: FileHandler upi2: {DBA3CDDA-69E7-3874-A725-567354E78B94} ) 

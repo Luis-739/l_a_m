@@ -1,0 +1,8 @@
+2025-08-14T18:10:08.017 [acad INFO] ======================== Start  acad  ======================== 
+2025-08-14T18:10:08.017 [acad INFO] session-id: 975d5dfe-9cc4-4f16-9eba-e9f19ef92784 
+2025-08-14T18:10:08.017 [acad INFO] upi2: {9B9FD18B-898E-39FB-B5EF-4644740FC314} 
+2025-08-14T18:10:08.017 [acad INFO] ================================================================== 
+2025-08-14T18:10:08.026 [acad INFO] [ AdIXHandler::IsInstalled ]  Checking if package is Installed 
+2025-08-14T18:10:08.026 [acad INFO] [ InstallOperationLibrary::IsInstalled ]  Checking if package is INSTALLED 
+2025-08-14T18:10:08.424 [acad INFO] [ IOLFileHandler::IsInstalledUninstallMode ]  Checking Package is Installed during Uninstall Mode 
+2025-08-14T18:10:08.429 [acad INFO] [ InstallOperationLibrary::IsInstalled ]  Package is INSTALLED (name: FileHandler upi2: {9B9FD18B-898E-39FB-B5EF-4644740FC314} ) 

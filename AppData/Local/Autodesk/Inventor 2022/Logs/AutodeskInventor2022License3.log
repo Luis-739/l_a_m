@@ -1,0 +1,240 @@
+2025-02-08 18:16:05
+2025-02-08 18:16:05: LLKEY_LOGEXT T0: thread ID = 0x354c
+2025-02-08 18:16:05: LLKEY_LOGEXT T0: Auth0.this = 0x7ffb623314c8
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: 
+----------
+SetSilent ENTER
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: 
+SetSilent EXIT
+
+2025-02-08 18:16:06: LLKEY_SETSILENTMODE 0x0
+2025-02-08 18:16:06: LLKEY_DL_ENABLED 0x1
+2025-02-08 18:16:06: LLKEY_DL_FIRST_RUN 0x0
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: 
+----------
+Startup ENTER
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: adlsdkCreateSession uiType = ADLSDK_UI_INTEGRATED ;locale = es-ES ;productName = AutodeskÂ® InventorÂ® Professional ;productBuildNumber = 26.0.15300.0000 ;
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: s_hSession = 0x1c5c87bbaa0
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: 
+----------
+SetHostWindow ENTER
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: Hwnd0 = 0x280782
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: adlsdkSetHostWindow Hwnd0 x=800 y=430
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: 
+SetHostWindow EXIT
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: 
+Startup EXIT
+
+2025-02-08 18:16:06: LLKEY_INITIALIZING
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: 
+----------
+Authorize ENTER
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: 
+----------
+CreateAuthHandle ENTER
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: adlsdkCreateAuthHandle
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: Auth0: m_hAuth = 0x1c5c8564cd0
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: 
+CreateAuthHandle EXIT
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: 
+----------
+CustomizeLgs ENTER
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: adlsdkCustomizeWebUi
+2025-02-08 18:16:06: LLKEY_LOGEXT T0:    highlightColor = rgba{0xee,0x88,0x22,0xff}
+   featureId..... = "INVPROSA"
+   featureVer.... = "2022.0.0.F"
+   pathBackground = "C:\\Program Files\\Autodesk\\Inventor 2022\\Bin\\BrandRes.dll"
+   pathIcon...... = ""
+   backgroundType = "png"
+   iconType...... = ""
+   backResourceId = 101
+   iconResourceId = 0
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: 
+CustomizeLgs EXIT
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T0: adlsdkAuthorize Auth0, productKey = 797N1 ;productVer = 2022.0.0.F ;silent = false ;
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: thread ID = 0x2ea8
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: 
+----------
+EnterModalCallback ENTER
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: Hwnd1 = 0x1107d6
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: modalityType=0, p=Hwnd1, pData=0x0
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: 
+----------
+Push ENTER
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: 
+Push EXIT
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: 
+----------
+EnterModalCallbackInitial ENTER
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: 
+----------
+RequestMainWindow ENTER
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: use splash screen hwnd
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: 
+RequestMainWindow EXIT
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: 
+EnterModalCallbackInitial EXIT
+
+2025-02-08 18:16:06: LLKEY_LOGEXT T1: 
+EnterModalCallback EXIT
+
+2025-02-08 18:16:07: LLKEY_LOGEXT T1: 
+----------
+UiUpdateCallback ENTER
+
+2025-02-08 18:16:07: LLKEY_LOGEXT T1: pData=0x0
+2025-02-08 18:16:07: LLKEY_LOGEXT T1: update.hint........... = "0xffff"
+update.temporalControl.display = false
+update.temporalControl.enabled = false
+update.temporalControl.badge.. = ""
+update.temporalControl.text... = ""
+update.temporalControl.style...fontFamily = "Artifakt Element"
+update.temporalControl.style...fontSize.. = 12
+update.temporalControl.style...fontBold.. = false
+update.temporalControl.style...fontItalic = false
+update.temporalControl.style...normal.....fontColor       = rgba{0xff,0xff,0xff,0x1}
+update.temporalControl.style...normal.....borderColor     = rgba{0x1,0x60,0xbf,0x1}
+update.temporalControl.style...normal.....backgroundColor = rgba{0x6,0x96,0xd7,0x1}
+update.temporalControl.style...hover......fontColor       = rgba{0xff,0xff,0xff,0x1}
+update.temporalControl.style...hover......borderColor     = rgba{0x1,0x60,0xbf,0x1}
+update.temporalControl.style...hover......backgroundColor = rgba{0x6,0x96,0xd7,0x1}
+update.temporalControl.action. = ""
+update.fixedControl....display.. = true
+update.fixedControl....enabled.. = true
+update.fixedControl....avatar... = "C:\Program Files (x86)\Common Files\Autodesk Shared\AdskLicensing\15.1.0.12339\AdskLicensingService\res\avatar.png"
+update.fixedControl....text..... = "Iniciar sesión"
+update.fixedControl....style.....fontFamily = "Artifakt Element"
+update.fixedControl....style.....fontSize.. = 12
+update.fixedControl....style.....fontBold.. = false
+update.fixedControl....style.....fontItalic = false
+update.fixedControl....style.....normal.....fontColor       = rgba{0x0,0x0,0x0,0x1}
+update.fixedControl....style.....normal.....borderColor     = rgba{0xd1,0xd1,0xd1,0x1}
+update.fixedControl....style.....normal.....backgroundColor = rgba{0xd1,0xd1,0xd1,0x1}
+update.fixedControl....style.....hover......fontColor       = rgba{0x0,0x0,0x0,0x1}
+update.fixedControl....style.....hover......borderColor     = rgba{0x1,0x60,0xbf,0x1}
+update.fixedControl....style.....hover......backgroundColor = rgba{0xba,0xd7,0xf3,0x1}
+update.fixedControl....menuStyle.fontFamily = "Artifakt Element"
+update.fixedControl....menuStyle.fontSize.. = 12
+update.fixedControl....menuStyle.fontBold.. = false
+update.fixedControl....menuStyle.fontItalic = false
+update.fixedControl....menuStyle.normal.....fontColor       = rgba{0x0,0x0,0x0,0x1}
+update.fixedControl....menuStyle.normal.....borderColor     = rgba{0x66,0x66,0x66,0x1}
+update.fixedControl....menuStyle.normal.....backgroundColor = rgba{0xf7,0xf7,0xf7,0x1}
+update.fixedControl....menuStyle.hover......fontColor       = rgba{0x0,0x0,0x0,0x1}
+update.fixedControl....menuStyle.hover......borderColor     = rgba{0x1,0x60,0xc0,0x1}
+update.fixedControl....menuStyle.hover......backgroundColor = rgba{0xb5,0xd4,0xf2,0x1}
+update.fixedControl....itemCount = 1
+update.fixedControl....menuItems[0].text... = "Iniciar sesión"
+update.fixedControl....menuItems[0].enabled = true
+update.fixedControl....menuItems[0].action. = "ACTION_SIGN_IN"
+
+2025-02-08 18:16:07: LLKEY_LOGEXT T1: 
+UiUpdateCallback EXIT
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: 
+----------
+ExitModalCallback ENTER
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: pData=0x0
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: 
+----------
+ExitModalCallbackInitial ENTER
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: 
+ExitModalCallbackInitial EXIT
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: 
+----------
+Pop ENTER
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: 
+Pop EXIT
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: 
+ExitModalCallback EXIT
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: 
+----------
+Update ENTER
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: Received LicenseUpdateCallback on Auth0 for ADLSDK_UPDATE_REASON_LICENSE_UPDATE : NOT Authorized
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: info.reason.............. = ADLSDK_UPDATE_REASON_LICENSE_UPDATE
+info.hint................ = 4294951167
+info.authorized.......... = false
+info.errorInfo............error. = true
+info.errorInfo............vendor = "SERVICE"
+info.errorInfo............code.. = "ServiceErrorUserCancel"
+info.errorInfo............text.. = "user canceled authorization"
+info.method.............. = METHOD_UNKNOWN
+info.tokenFlex........... = false
+info.trial............... = false
+info.borrowed............ = false
+info.sessionSpecfic...... = false
+info.serialNumber........ = ""
+info.networkLicServers... = ""
+info.numLicenseInUse..... = 0
+info.numLicenseTotal..... = 0
+info.numLicenseFloating.. = 0
+info.numLicenseOverdraft. = 0
+info.numLicenseBorrowed.. = 0
+info.licenseTimeout...... = 0
+info.model............... = MODEL_UNKNOWN
+info.userLicSubModel..... = ""
+info.behavior............ = "BEHAVIOR_UNKNOWN"
+info.usage............... = USAGE_UNKNOWN
+info.expState............ = EXPDATE_UNKNOWN
+info.expDate............. = ""
+info.type................ = TYPE_UNKNOWN
+info.state............... = STATE_NONE
+info.featureName......... = ""
+info.featureVersion...... = ""
+info.licenseName......... = ""
+info.licenseId........... = ""
+info.role................ = UNKNOWN
+info.targetFeatureId..... = ""
+info.targetFeatureVersion = ""
+info.ratable............. = false
+info.oxygenUserName...... = ""
+info.licensePath......... = ""
+info.targetProductKey.... = "797N1"
+info.targetProductVersion = "2022.0.0.F"
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: 
+----------
+OnLicenseUpdate ENTER
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: 
+OnLicenseUpdate EXIT
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T1: 
+Update EXIT
+
+2025-02-08 18:16:09: LLKEY_LOGEXT T0: IsAuthorized() = false
+2025-02-08 18:16:09: LLKEY_LOGEXT T0: 
+Authorize EXIT
+
+2025-02-08 18:16:10: LLKEY_SHUTDOWN
+2025-02-08 18:16:10: LLKEY_LOGEXT T0: 
+----------
+Shutdown ENTER
+
+2025-02-08 18:16:10: LLKEY_LOGEXT T0: adlsdkShutDown
+2025-02-08 18:16:10: LLKEY_LOGEXT T0: 
+Shutdown EXIT
+

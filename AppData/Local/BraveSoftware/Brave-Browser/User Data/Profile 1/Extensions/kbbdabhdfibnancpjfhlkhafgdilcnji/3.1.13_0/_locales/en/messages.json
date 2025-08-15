@@ -1,0 +1,1036 @@
+{
+   "addAudioButtonDescription": {
+      "description": "Add audio label",
+      "message": "Upload your own audio to add to the video"
+   },
+   "addAudioButtonTitle": {
+      "description": "Add audio label button",
+      "message": "Add audio"
+   },
+   "addImageToastTitle": {
+      "description": "Toast that shows when adding a new image",
+      "message": "Click to place image"
+   },
+   "alarmLabel": {
+      "description": "Alarm label",
+      "message": "Set a time limit"
+   },
+   "allowCameraAccessButton": {
+      "description": "Allow camera access button",
+      "message": "Allow camera access"
+   },
+   "allowMicrophoneAccessButton": {
+      "description": "Allow microphone access button",
+      "message": "Allow microphone access"
+   },
+   "arrowToolTooltip": {
+      "description": "Arrow tool tooltip",
+      "message": "Arrow tool"
+   },
+   "audioWarningDescription": {
+      "description": "Audio warning description",
+      "message": "To record audio from this page, you need to switch to ‘$tab$’.",
+      "placeholders": {
+         "tab": {
+            "content": "$1",
+            "example": "Tab area"
+         }
+      }
+   },
+   "audioWarningTitle": {
+      "description": "Audio warning title",
+      "message": "Record computer audio"
+   },
+   "backgroundEffectsLabel": {
+      "description": "Background effects switch label",
+      "message": "Background effects"
+   },
+   "backupPermissionFailDescription": {
+      "description": "Backup permission fail description",
+      "message": "You didn't select a folder to backup your recordings. Depending on your browser version or operating system you might be asked to select the folder every time you start recording. You can try again, or disable backups entirely if you'd rather not give permissions repeatedly."
+   },
+   "backupPermissionFailTitle": {
+      "description": "Backup permission fail title",
+      "message": "Permission not granted to back up the recording"
+   },
+   "backupsClose": {
+      "description": "Close tab anyway button",
+      "message": "Close tab anyway"
+   },
+   "backupsConfirmAllow": {
+      "description": "Backups confirm allow button",
+      "message": "Allow Screenity to keep backing up recordings"
+   },
+   "backupsConfirmDescription": {
+      "description": "Backups confirm description",
+      "message": "We’re sorry, but we need your permission once more to keep backing up your recordings. Unfortunately we will need to ask every time this tab is closed, which can happen if you close the browser or restart your computer."
+   },
+   "backupsConfirmTitle": {
+      "description": "Backups confirm title",
+      "message": "Please reconfirm access to your local Screenity backup folder"
+   },
+   "backupsDescription1": {
+      "description": "Backups description",
+      "message": "Keep a copy of all the recordings you make. If you don’t set up backups, your recordings will only be saved when you choose to download them."
+   },
+   "backupsDescription2": {
+      "description": "Backups description",
+      "message": "You might need to create a new folder first if you're trying to save to Downloads or other system folders."
+   },
+   "backupsNotNow": {
+      "description": "Not now button",
+      "message": "Not now"
+   },
+   "backupsOnDescription": {
+      "description": "Backups on description",
+      "message": "To prevent being asked for permissions every time you record, we recommend leaving this tab open."
+   },
+   "backupsOnTitle": {
+      "description": "Backups on title",
+      "message": " Your recordings are being backed up locally"
+   },
+   "backupsSelectFolder": {
+      "description": "Select a folder button",
+      "message": "Select a folder"
+   },
+   "backupsStop": {
+      "description": "Stop backups button",
+      "message": "Stop backing up all recordings"
+   },
+   "backupsTitle": {
+      "description": "Backups title",
+      "message": "Set up a local backup for your Screenity recordings"
+   },
+   "backupsToggle": {
+      "description": "Backups toggle label",
+      "message": "Back up recordings"
+   },
+   "blurModeToast": {
+      "description": "Blur mode toast",
+      "message": "Blur mode"
+   },
+   "blurTypeLabel": {
+      "description": "Blur background label",
+      "message": "Blur"
+   },
+   "cameraType": {
+      "description": "Camera recording type label on popup",
+      "message": "Camera"
+   },
+   "cancelRecordingTooltip": {
+      "description": "Cancel recording tooltip",
+      "message": "Cancel recording"
+   },
+   "chromePermissionsModalAction": {
+      "description": "Permission modal action",
+      "message": "Enable screen recording"
+   },
+   "chromePermissionsModalCancel": {
+      "description": "Permission modal cancel",
+      "message": "Cancel"
+   },
+   "chromePermissionsModalDescription": {
+      "description": "Permission modal description",
+      "message": "To enable screen recording, you must grant Screenity permission to capture your screen when prompted."
+   },
+   "chromePermissionsModalTitle": {
+      "description": "Permission modal title",
+      "message": "Screenity doesn't have permission to record your screen"
+   },
+   "clearBlurredElementsTooltip": {
+      "description": "Clear all blurred elements tooltip",
+      "message": "Clear all blurred elements"
+   },
+   "clearCanvasTooltip": {
+      "description": "Clear canvas tooltip",
+      "message": "Clear canvas"
+   },
+   "clearSpaceButton": {
+      "description": "Clear previous recordings button",
+      "message": "Clear previous recordings"
+   },
+   "clickHereDrawOnboarding": {
+      "description": "Click here onboarding",
+      "message": "Click here to draw"
+   },
+   "countdownLabel": {
+      "description": "Countdown label",
+      "message": "Countdown"
+   },
+   "countdownMessage": {
+      "description": "Countdown message",
+      "message": "Relax. Click anywhere to stop the countdown."
+   },
+   "cropButtonDescription": {
+      "description": "Crop label",
+      "message": "Crop and resize the video"
+   },
+   "cropButtonTitle": {
+      "description": "Crop label button",
+      "message": "Crop"
+   },
+   "croppingInfoDescription": {
+      "description": "Cropping info description",
+      "message": "Upgrade for faster processing"
+   },
+   "croppingInfoTitle": {
+      "description": "Cropping info title",
+      "message": "Cropping might take a while"
+   },
+   "customAreaLabel": {
+      "description": "Custom area switch label",
+      "message": "Set an area to record in"
+   },
+   "customAreaRecordingDisabledAction": {
+      "description": "Custom area recording disabled warning action on popup for Chrome version older than 104",
+      "message": "Update"
+   },
+   "customAreaRecordingDisabledDescription": {
+      "description": "Custom area recording disabled warning description on popup for Chrome version older than 104",
+      "message": "Update Chrome version to 110+"
+   },
+   "customAreaRecordingDisabledTitle": {
+      "description": "Custom area recording disabled warning on popup for Chrome version older than 104",
+      "message": "Custom area recording disabled"
+   },
+   "disableCameraTooltip": {
+      "description": "Disable camera tooltip",
+      "message": "Disable camera"
+   },
+   "disableMicrophoneTooltip": {
+      "description": "Disable microphone tooltip",
+      "message": "Disable microphone"
+   },
+   "discardModalDescription": {
+      "description": "Discard recording modal description",
+      "message": "Your current video progress will be lost."
+   },
+   "discardModalDiscard": {
+      "description": "Discard recording modal discard button",
+      "message": "Discard recording"
+   },
+   "discardModalResume": {
+      "description": "Discard recording modal resume button",
+      "message": "Resume recording"
+   },
+   "discardModalTitle": {
+      "description": "Discard recording modal title",
+      "message": "Are you sure you want to discard the recording?"
+   },
+   "downloadForTroubleshootingOption": {
+      "description": "Download for troubleshooting option",
+      "message": "Download data for troubleshooting"
+   },
+   "downloadGIFButtonDescription": {
+      "description": "Download GIF label",
+      "message": "Export a GIF (max 30 seconds)"
+   },
+   "downloadGIFButtonTitle": {
+      "description": "Download GIF button",
+      "message": "Download as .gif"
+   },
+   "downloadMP4ButtonDescription": {
+      "description": "Download MP4 label",
+      "message": "Export an .mp4 video (recommended)"
+   },
+   "downloadMP4ButtonTitle": {
+      "description": "Download MP4 button",
+      "message": "Download as .mp4"
+   },
+   "downloadWEBMButtonDescription": {
+      "description": "Download WEBM label",
+      "message": "Export a .webm video"
+   },
+   "downloadWEBMButtonTitle": {
+      "description": "Download WEBM button",
+      "message": "Download as .webm"
+   },
+   "downloadingLabel": {
+      "description": "Downloading label",
+      "message": "Downloading..."
+   },
+   "drawingModeToast": {
+      "description": "Drawing mode toast",
+      "message": "Drawing mode"
+   },
+   "editButtonDescription": {
+      "description": "Trim label",
+      "message": "Trim, cut, or mute the video"
+   },
+   "editButtonTitle": {
+      "description": "Trim label button",
+      "message": "Edit video"
+   },
+   "enableCameraTooltip": {
+      "description": "Enable camera tooltip",
+      "message": "Enable camera"
+   },
+   "enableMicrophoneTooltip": {
+      "description": "Enable microphone tooltip",
+      "message": "Enable microphone"
+   },
+   "eraserToolTooltip": {
+      "description": "Eraser tool tooltip",
+      "message": "Eraser tool"
+   },
+   "extDesc": {
+      "description": "Extension description",
+      "message": "The free and privacy-friendly screen recorder with no limits. Capture, annotate, edit videos and more - all with no sign in needed."
+   },
+   "extName": {
+      "description": "Extension name",
+      "message": "Screenity - Screen Recorder & Annotation Tool"
+   },
+   "extensionNotSupportedDescription": {
+      "description": "Extension not supported on tab description",
+      "message": "Screenity wasn't supported in your previous tab. You can still start your recording here and switch back to the tab, but your camera and toolbar won't be visible."
+   },
+   "extensionNotSupportedTitle": {
+      "description": "Extension not supported on tab",
+      "message": "Extension not supported on tab"
+   },
+   "finishRecordingTooltip": {
+      "description": "Finish recording tooltip",
+      "message": "Finish recording"
+   },
+   "flipCameraLabel": {
+      "description": "Flip camera switch label",
+      "message": "Flip camera"
+   },
+   "followForUpdates": {
+      "description": "Follow for updates button",
+      "message": "Follow for updates"
+   },
+   "getHelpNav": {
+      "description": "Get help nav item",
+      "message": "Help center"
+   },
+   "havingIssuesButton": {
+      "description": "Having issues button in editor",
+      "message": "Having issues?"
+   },
+   "havingIssuesModalButton": {
+      "description": "Having issues modal button in editor",
+      "message": "Download raw video data"
+   },
+   "havingIssuesModalButton2": {
+      "description": "Having issues modal button 2 in editor",
+      "message": "Report bug"
+   },
+   "havingIssuesModalDescription": {
+      "description": "Having issues modal description in editor",
+      "message": "If you've completed your recording and find yourself on this page without seeing your video, you can attempt to download the raw video data if it's available. You can also reach out and submit a bug report."
+   },
+   "havingIssuesModalTitle": {
+      "description": "Having issues modal title in editor",
+      "message": "Can't see your recording?"
+   },
+   "heightLabel": {
+      "description": "Height label for properties",
+      "message": "Height"
+   },
+   "helpPopup": {
+      "description": "Help popup button",
+      "message": "Help"
+   },
+   "hideToolbarLabel": {
+      "description": "Hide toolbar label",
+      "message": "Hide toolbar"
+   },
+   "hideUIAlerts": {
+      "description": "Hide UI alerts button",
+      "message": "Hide UI notifications"
+   },
+   "highestQuality": {
+      "description": "Highest quality toggle label in popup",
+      "message": "Highest quality"
+   },
+   "highlightClicksTooltip": {
+      "description": "Highlight clicks tooltip",
+      "message": "Highlight clicks"
+   },
+   "highlightCursorTooltip": {
+      "description": "Highlight cursor tooltip",
+      "message": "Highlight cursor"
+   },
+   "highlighterToolTooltip": {
+      "description": "Highlighter tool tooltip",
+      "message": "Highlighter tool"
+   },
+   "imageToolTooltip": {
+      "description": "Image tool tooltip",
+      "message": "Image tool"
+   },
+   "learnMoreDot": {
+      "description": "Learn more with a dot",
+      "message": "Learn more."
+   },
+   "learnMoreLabel": {
+      "description": "Learn more button",
+      "message": "Learn more"
+   },
+   "leaveReview": {
+      "description": "Leave a review button",
+      "message": "Leave a review, it helps!"
+   },
+   "leftLabel": {
+      "description": "Left label for properties",
+      "message": "Left"
+   },
+   "maxFPSLabel": {
+      "description": "Max FPS label in settings menu",
+      "message": "Max FPS"
+   },
+   "maxResolutionLabel": {
+      "description": "Max resolution label in settings menu",
+      "message": "Max resolution"
+   },
+   "maxResolutionTooltip": {
+      "description": "Maxed out resolution tooltip in settings menu",
+      "message": "Cannot record at this resolution in your device"
+   },
+   "mediumStrokeTooltip": {
+      "description": "Medium stroke tooltip",
+      "message": "Medium stroke"
+   },
+   "memoryLimitDescription": {
+      "description": "Memory limit reached description",
+      "message": "Your device has run out of memory to record, so the recording has stopped automatically. If you'd like to record for longer, you can try lowering the quality of the video, or clearing up some space on your device."
+   },
+   "memoryLimitTitle": {
+      "description": "Memory limit reached title",
+      "message": "Memory limit reached"
+   },
+   "micMutedModalAction": {
+      "description": "Microphone muted modal continue",
+      "message": "Yes, continue"
+   },
+   "micMutedModalCancel": {
+      "description": "Microphone muted modal cancel",
+      "message": "Cancel"
+   },
+   "micMutedModalDescription": {
+      "description": "Microphone muted modal description",
+      "message": "To include audio in your recording, you'll need to unmute your microphone. Do you want to continue without audio?"
+   },
+   "micMutedModalTitle": {
+      "description": "Microphone muted modal title",
+      "message": "Your microphone is muted"
+   },
+   "micOffToast": {
+      "description": "Microphone disabled toast title",
+      "message": "Microphone disabled"
+   },
+   "micOnToast": {
+      "description": "Microphone enabled toast title",
+      "message": "Microphone enabled"
+   },
+   "micReminderPopup": {
+      "description": "Mic reminder popup",
+      "message": "Microphone off warning"
+   },
+   "mockupType": {
+      "description": "Mockup recording type label on popup",
+      "message": "Mockup"
+   },
+   "moreColorsTooltip": {
+      "description": "More colors tooltip",
+      "message": "More colors"
+   },
+   "noCameraDropdownLabel": {
+      "description": "No camera selected",
+      "message": "No camera"
+   },
+   "noCameraPermissionsTooltip": {
+      "description": "No camera permissions tooltip",
+      "message": "No camera permissions"
+   },
+   "noConnectionLabel": {
+      "description": "No connection label",
+      "message": "No connection"
+   },
+   "noMicrophoneDropdownLabel": {
+      "description": "No microphone selected",
+      "message": "No microphone"
+   },
+   "noMicrophonePermissionsTooltip": {
+      "description": "No microphone permissions tooltip",
+      "message": "No microphone permissions"
+   },
+   "noRecordingFound": {
+      "description": "No recording found alert in editor",
+      "message": "No recording found, sorry :("
+   },
+   "noShowAgain": {
+      "description": "Don't show again button",
+      "message": "Don't show again"
+   },
+   "noneDropdownLabel": {
+      "description": "No device selected",
+      "message": "None"
+   },
+   "notAvailableLabel": {
+      "description": "Not available label",
+      "message": "Not available"
+   },
+   "notEnoughRAM": {
+      "description": "Not enough RAM label in settings menu",
+      "message": "Not enough RAM"
+   },
+   "notEnoughSpaceDescription": {
+      "description": "Not enough space description",
+      "message": "Screenity needs at least 1GB of free space to record. Please free up some space and try again."
+   },
+   "notEnoughSpaceTitle": {
+      "description": "Not enough space title",
+      "message": "Not enough space"
+   },
+   "offLabel": {
+      "description": "Off label on dropdown",
+      "message": "Off"
+   },
+   "offlineLabelDescription": {
+      "description": "Offline label description",
+      "message": "Some features are unavailable until reconnected"
+   },
+   "offlineLabelTitle": {
+      "description": "Offline label",
+      "message": "You are currently offline"
+   },
+   "offlineLabelTryAgain": {
+      "description": "Offline label try again button",
+      "message": "Try again"
+   },
+   "overLimitLabelDescription": {
+      "description": "Over 5 minutes limit description in editor",
+      "message": "Editing and MP4 export are unavailable"
+   },
+   "overLimitLabelTitle": {
+      "description": "Over 5 minutes limit label in editor",
+      "message": "Video too long to process in device"
+   },
+   "overLimitModalButton": {
+      "description": "Over 5 minutes limit modal button",
+      "message": "I understand the risk, try anyway"
+   },
+   "overLimitModalDescription": {
+      "description": "Over 5 minutes limit modal description",
+      "message": "Since Screenity is completely private and runs locally, it's limited by your device's hardware. Processing a video of this length would take too long, and be very resource intensive. Don't worry, you can still download the WEBM file or the raw recording, but editing and MP4 export are not available. That said, you can still try to process the video anyway, if you understand the risks."
+   },
+   "overLimitModalLearnMore": {
+      "description": "Over 5 minutes limit modal learn more link with a dot",
+      "message": "Learn more about processing long videos."
+   },
+   "overLimitModalTitle": {
+      "description": "Over 5 minutes limit modal title",
+      "message": "The video is too long to process in your device"
+   },
+   "pauseRecordingTooltip": {
+      "description": "Pause recording tooltip",
+      "message": "Pause recording"
+   },
+   "pausedRecordingToast": {
+      "description": "Paused recording modal title",
+      "message": "Recording paused. Press the play button to resume."
+   },
+   "penToolTooltip": {
+      "description": "Pen tool tooltip",
+      "message": "Pen tool"
+   },
+   "permissionsModalDescription": {
+      "description": "Camera / microphone permissions warning modal description",
+      "message": "Looks like Screenity can’t access your camera or microphone. Make sure to allow access by clicking on the camera icon in the address bar."
+   },
+   "permissionsModalDismiss": {
+      "description": "Camera / microphone permissions warning modal dismiss button",
+      "message": "Dismiss"
+   },
+   "permissionsModalNoShowAgain": {
+      "description": "Permissions modal dismiss button",
+      "message": "Don't show again"
+   },
+   "permissionsModalReview": {
+      "description": "Review permissions button",
+      "message": "Review permissions"
+   },
+   "permissionsModalTitle": {
+      "description": "Camera / microphone permissions warning modal title",
+      "message": "Check your permissions"
+   },
+   "preparingLabel": {
+      "description": "Preparing label",
+      "message": "Preparing video, please wait..."
+   },
+   "processingBannerEditor": {
+      "description": "Processing banner in editor",
+      "message": "Video is processing, playback might be inaccurate or interrupted."
+   },
+   "pushToTalkLabel": {
+      "description": "Push to talk switch label",
+      "message": "Push to talk"
+   },
+   "rawRecordingButtonDescription": {
+      "description": "Download raw recording label",
+      "message": "Export the original recording data"
+   },
+   "rawRecordingButtonTitle": {
+      "description": "Download raw recording button",
+      "message": "Download raw video file"
+   },
+   "rawRecordingModalButton": {
+      "description": "Raw recording modal button",
+      "message": "Download"
+   },
+   "rawRecordingModalDescription": {
+      "description": "Raw recording modal description",
+      "message": "The raw video file is the original video file that was recorded by Screenity. This video is not processed or edited, so it may be very large and may not be playable on all devices. If you are having issues with the processed video, you can use this file to recover your video."
+   },
+   "rawRecordingModalTitle": {
+      "description": "Raw recording modal title",
+      "message": "Download raw video file"
+   },
+   "recordAudioWarningMacDescription": {
+      "description": "macOS audio warning description",
+      "message": "In macOS, you can only record Tab audio. Select the Chrome Tab option and make sure 'Also share tab audio' is enabled."
+   },
+   "recordAudioWarningMacTitle": {
+      "description": "Record audio warning title",
+      "message": "Record computer audio"
+   },
+   "recordAudioWarningOtherDescription": {
+      "description": "Other audio warning description",
+      "message": "Make sure to enable the option to 'Share system audio' if you want to record computer audio. If you don't see this option, try updating Chrome, or switch to Tab recording."
+   },
+   "recordAudioWarningOtherTitle": {
+      "description": "Record audio warning title",
+      "message": "Record computer audio"
+   },
+   "recordButtonInProgressLabel": {
+      "description": "Record button in progress label",
+      "message": "Starting recording..."
+   },
+   "recordButtonLabel": {
+      "description": "Record button label",
+      "message": "Start recording"
+   },
+   "recordButtonNoCameraLabel": {
+      "description": "Record button label when in camera mode and no camera is selected",
+      "message": "Set a camera to record"
+   },
+   "recordTab": {
+      "description": "Record tab label on popup",
+      "message": "Record"
+   },
+   "recorderSelectDescription": {
+      "description": "Description in recording page",
+      "message": "Keep this tab open. It will close once your recording has been saved."
+   },
+   "recorderSelectProgressTitle": {
+      "description": "Title in recording page while recording",
+      "message": "Recording..."
+   },
+   "recorderSelectTitle": {
+      "description": "Title in recording page",
+      "message": "Choose what you want to record"
+   },
+   "recoveryModeTitle": {
+      "description": "Recovery mode title",
+      "message": "Recovery mode"
+   },
+   "redoLabel": {
+      "description": "Redo label",
+      "message": "Redo"
+   },
+   "redoTooltip": {
+      "description": "Redo tooltip",
+      "message": "Redo"
+   },
+   "regionHeightLabel": {
+      "description": "Region height label",
+      "message": "Height"
+   },
+   "regionWidthLabel": {
+      "description": "Region width label",
+      "message": "Width"
+   },
+   "replaceAudioEditor": {
+      "description": "Replace audio button in editor",
+      "message": "Replace existing audio"
+   },
+   "resizeWindowLabel": {
+      "description": "Resize window label in settings menu",
+      "message": "Resize window"
+   },
+   "restartModalDescription": {
+      "description": "Restart recording modal description",
+      "message": "Your current video progress will be lost."
+   },
+   "restartModalRestart": {
+      "description": "Restart recording modal restart button",
+      "message": "Restart recording"
+   },
+   "restartModalResume": {
+      "description": "Restart recording modal resume button",
+      "message": "Resume recording"
+   },
+   "restartModalTitle": {
+      "description": "Restart recording modal title",
+      "message": "Are you sure you want to restart the recording?"
+   },
+   "restartRecordingTooltip": {
+      "description": "Restart recording tooltip",
+      "message": "Restart recording"
+   },
+   "restoreRecording": {
+      "description": "Restore last recording button in popup",
+      "message": "Restore last recording"
+   },
+   "resumeRecordingTooltip": {
+      "description": "Resume recording tooltip",
+      "message": "Resume recording"
+   },
+   "sandboxAdvancedTitle": {
+      "description": "Advanced section in sandbox editor page",
+      "message": "Advanced"
+   },
+   "sandboxAudioDragAndDrop": {
+      "description": "Drag and drop audio file in sandbox editor page",
+      "message": "Drag and drop your audio file"
+   },
+   "sandboxAudioOrBrowse": {
+      "description": "Or click to browse audio file in sandbox editor page",
+      "message": "Or click to browse"
+   },
+   "sandboxAudioSettingsTitle": {
+      "description": "Audio settings title in sandbox editor page",
+      "message": "Settings"
+   },
+   "sandboxAudioUpdateButton": {
+      "description": "Update audio button in sandbox editor page",
+      "message": "Update"
+   },
+   "sandboxAudioVolumeLabel": {
+      "description": "Audio volume label in sandbox editor page",
+      "message": "Volume"
+   },
+   "sandboxCropTitle": {
+      "description": "Crop title in sandbox editor page",
+      "message": "Crop"
+   },
+   "sandboxEditTitle": {
+      "description": "Edit title in sandbox editor page",
+      "message": "Edit"
+   },
+   "sandboxEditorCancelButton": {
+      "description": "Cancel button in sandbox editor page",
+      "message": "Cancel"
+   },
+   "sandboxEditorCutButton": {
+      "description": "Cut button in sandbox editor",
+      "message": "Cut section"
+   },
+   "sandboxEditorCutProgressButton": {
+      "description": "Cut button in sandbox editor while cutting",
+      "message": "Cutting..."
+   },
+   "sandboxEditorMainTitle": {
+      "description": "Title in navigation of the sandbox editor page",
+      "message": "Editor"
+   },
+   "sandboxEditorMuteButton": {
+      "description": "Mute button in sandbox editor",
+      "message": "Mute audio"
+   },
+   "sandboxEditorMuteProgressButton": {
+      "description": "Mute button in sandbox editor while muting",
+      "message": "Muting..."
+   },
+   "sandboxEditorResetButton": {
+      "description": "Reset button in sandbox editor page",
+      "message": "Reset"
+   },
+   "sandboxEditorRevertButton": {
+      "description": "Revert button in sandbox editor page",
+      "message": "Revert to original"
+   },
+   "sandboxEditorSaveButton": {
+      "description": "Save button in sandbox editor page",
+      "message": "Save changes"
+   },
+   "sandboxEditorSaveProgressButton": {
+      "description": "Save button in sandbox editor page while saving",
+      "message": "Saving..."
+   },
+   "sandboxEditorTooSmallInfo": {
+      "description": "Info about the editor being too small",
+      "message": "Edits may be inaccurate for short time ranges due to the intervals between frames."
+   },
+   "sandboxEditorTrimButton": {
+      "description": "Trim button in sandbox editor",
+      "message": "Trim video"
+   },
+   "sandboxEditorTrimInfo": {
+      "description": "Info about trimming in sandbox editor",
+      "message": "Drag the handles and use the buttons on the left to edit the selected section."
+   },
+   "sandboxEditorTrimProgressButton": {
+      "description": "Trim button in sandbox editor while trimming",
+      "message": "Trimming..."
+   },
+   "sandboxExportTitle": {
+      "description": "Export title in sandbox editor page",
+      "message": "Export"
+   },
+   "sandboxProgressDescription": {
+      "description": "Description in sandbox page while recording / saving",
+      "message": "Keep this tab open. It will update with your recording when it's ready."
+   },
+   "sandboxProgressTitle": {
+      "description": "Title in sandbox page while recording / saving",
+      "message": "Preparing recording..."
+   },
+   "sandboxSaveTitle": {
+      "description": "Save title in sandbox editor page",
+      "message": "Save"
+   },
+   "saveDriveButtonDescription": {
+      "description": "Save to Google Drive label",
+      "message": "Save the current version to Google Drive"
+   },
+   "saveDriveButtonTitle": {
+      "description": "Save to Google Drive button",
+      "message": "Save to Drive"
+   },
+   "savingDriveLabel": {
+      "description": "Saving to Google Drive label",
+      "message": "Saving..."
+   },
+   "screenTooSmallTooltip": {
+      "description": "Screen too small tooltip in settings menu",
+      "message": "The screen is too small for this resolution"
+   },
+   "screenType": {
+      "description": "Screen recording type label on popup",
+      "message": "Screen"
+   },
+   "selectSourceDropdownPlaceholder": {
+      "description": "Select source placeholder",
+      "message": "Select a source"
+   },
+   "selectToolTooltip": {
+      "description": "Select tool tooltip",
+      "message": "Select tool"
+   },
+   "setupCompleteDescription": {
+      "description": "Set up complete description",
+      "message": "You can now start recording here, or in any other tab."
+   },
+   "setupCompleteTitle": {
+      "description": "Set up complete title",
+      "message": "Awesome! You’re all set"
+   },
+   "setupStep1After": {
+      "description": "Set up step 1, after the icon. It needs a space at the beginning.",
+      "message": " extensions icon"
+   },
+   "setupStep1Before": {
+      "description": "Set up step 1, before the icon. It needs a space at the end.",
+      "message": "1- Click the "
+   },
+   "setupStep2After": {
+      "description": "Set up step 2, after the icon. It needs a space at the beginning.",
+      "message": " pin icon"
+   },
+   "setupStep2Before": {
+      "description": "Set up step 2, before the icon. It needs a space at the end.",
+      "message": "2- Press the "
+   },
+   "setupStep3After": {
+      "description": "Set up step 3, after the icon. It needs a space at the beginning.",
+      "message": " Screenity icon to start"
+   },
+   "setupStep3Before": {
+      "description": "Set up step 3, before the icon. It needs a space at the end.",
+      "message": "3- Click on the "
+   },
+   "setupTitle": {
+      "description": "Set up steps title",
+      "message": "Get started with Screenity in three simple steps:"
+   },
+   "shapeToolTooltip": {
+      "description": "Shape tool tooltip",
+      "message": "Shape tool"
+   },
+   "shareModalSandboxButton": {
+      "description": "Share modal email placeholder in sandbox editor page",
+      "message": "Join the waitlist"
+   },
+   "shareModalSandboxDescription": {
+      "description": "Share modal description in sandbox editor page",
+      "message": "Coming soon! Leave your email to stay updated and be notified when sharing is available."
+   },
+   "shareModalSandboxTitle": {
+      "description": "Share modal title in sandbox editor page",
+      "message": "Share your videos with others"
+   },
+   "shareSandboxButton": {
+      "description": "Share button in sandbox editor page",
+      "message": "Share video"
+   },
+   "showMoreOptionsLabel": {
+      "description": "Show more options label",
+      "message": "Show more options"
+   },
+   "signInDriveLabel": {
+      "description": "Sign in to Google Drive label",
+      "message": "Sign in and save to Drive"
+   },
+   "signOutDriveLabel": {
+      "description": "Sign out of Google Drive label",
+      "message": "Sign out of Drive"
+   },
+   "spotlightCursorTooltip": {
+      "description": "Spotlight cursor tooltip",
+      "message": "Spotlight cursor"
+   },
+   "stayInPagePopup": {
+      "description": "Stay in page popup",
+      "message": "Stay in the page when recording"
+   },
+   "stopRecording": {
+      "description": "Stop recording button in recording scren",
+      "message": "Stop recording"
+   },
+   "streamErrorModalDescription": {
+      "description": "Stream error modal description",
+      "message": "Looks like there was an error starting the recording. Restart your browser and try again. If the issue persists, please contact us at support@screenity.io."
+   },
+   "streamErrorModalTitle": {
+      "description": "Stream error modal title",
+      "message": "Error starting the recording"
+   },
+   "systemAudioLabel": {
+      "description": "Tab/system audio label",
+      "message": "Include system audio"
+   },
+   "tabType": {
+      "description": "Tab area recording type label on popup",
+      "message": "Tab area"
+   },
+   "textToolTooltip": {
+      "description": "Text tool tooltip",
+      "message": "Text tool"
+   },
+   "thickStrokeTooltip": {
+      "description": "Thick stroke tooltip",
+      "message": "Thick stroke"
+   },
+   "thinStrokeTooltip": {
+      "description": "Thin stroke tooltip",
+      "message": "Thin stroke"
+   },
+   "toggleBlurToolTooltip": {
+      "description": "Toggle blur tools tooltip",
+      "message": "Toggle blur tool"
+   },
+   "toggleCursorOptionsTooltip": {
+      "description": "Toggle cursor options tooltip",
+      "message": "Toggle cursor options"
+   },
+   "toggleDrawingToolsTooltip": {
+      "description": "Toggle drawing tools tooltip",
+      "message": "Toggle drawing tools"
+   },
+   "toggleFillTooltip": {
+      "description": "Toggle fill tooltip",
+      "message": "Toggle fill"
+   },
+   "togglePictureinPictureModeTooltip": {
+      "description": "Toggle picture-in-picture mode tooltip",
+      "message": "Toggle picture-in-picture mode"
+   },
+   "toolbarHoverOnly": {
+      "description": "Only show toolbar on hover button",
+      "message": "Hide toolbar when not in use"
+   },
+   "topLabel": {
+      "description": "Top label for properties",
+      "message": "Top"
+   },
+   "troubleShootButtonDescription": {
+      "description": "Troubleshoot label",
+      "message": "Recover your video and solve other issues"
+   },
+   "troubleshootButtonTitle": {
+      "description": "Troubleshoot button",
+      "message": "Get help with your recording"
+   },
+   "troubleshootModalButton": {
+      "description": "Troubleshoot modal button",
+      "message": "Download"
+   },
+   "troubleshootModalDescription": {
+      "description": "Troubleshoot modal description",
+      "message": "After downloading, send the file to support@screenity.io with any relevant information. We will use this data to help you troubleshoot any issues you are having with the extension, and recover your video if possible."
+   },
+   "troubleshootModalTitle": {
+      "description": "Troubleshoot modal title",
+      "message": "Download system information and video data and send for troubleshooting"
+   },
+   "understoodButton": {
+      "description": "Understood button",
+      "message": "Understood"
+   },
+   "undoLabel": {
+      "description": "Undo label",
+      "message": "Undo"
+   },
+   "undoTooltip": {
+      "description": "Undo tooltip",
+      "message": "Undo"
+   },
+   "updateAnnouncementButton": {
+      "description": "Update announcement button for existing users",
+      "message": "Get started"
+   },
+   "updateAnnouncementDescription": {
+      "description": "Update announcement description for existing users",
+      "message": "We’re introducing a new look and many exciting features, but don’t worry, it’s still the same free, private and open source extension you know and love."
+   },
+   "updateAnnouncementLearnMore": {
+      "description": "Update announcement learn more link for existing users",
+      "message": "Learn more about the update."
+   },
+   "updateAnnouncementTitle": {
+      "description": "Update announcement title for existing users",
+      "message": "Welcome to the new Screenity!"
+   },
+   "updateChromeLabelDescription": {
+      "description": "Update Chrome label description",
+      "message": "Update to access more features"
+   },
+   "updateChromeLabelTitle": {
+      "description": "Update Chrome label",
+      "message": "Chrome needs to be updated"
+   },
+   "videoProcessingLabelDescription": {
+      "description": "Video processing description in editor",
+      "message": "Learn about the faster cloud version"
+   },
+   "videoProcessingLabelTitle": {
+      "description": "Video processing label in editor",
+      "message": "The video is processing locally..."
+   },
+   "videosTab": {
+      "description": "Videos tab label on popup",
+      "message": "Your videos"
+   },
+   "widthLabel": {
+      "description": "Width label for properties",
+      "message": "Width"
+   },
+   "zoomToPointPopup": {
+      "description": "Zoom to point popup",
+      "message": "Zoom to cursor"
+   }
+}

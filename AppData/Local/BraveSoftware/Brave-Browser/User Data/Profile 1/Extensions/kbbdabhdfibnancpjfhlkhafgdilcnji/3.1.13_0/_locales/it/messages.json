@@ -1,0 +1,1020 @@
+{
+   "addAudioButtonDescription": {
+      "description": "Etichetta per aggiungere audio",
+      "message": "Carica il tuo audio per aggiungerlo al video"
+   },
+   "addAudioButtonTitle": {
+      "description": "Etichetta del pulsante per aggiungere audio",
+      "message": "Aggiungi audio"
+   },
+   "addImageToastTitle": {
+      "description": "Messaggio a comparsa al momento dell'inserimento di una nuova immagine",
+      "message": "Clicca per inserire l'immagine"
+   },
+   "alarmLabel": {
+      "description": "Etichetta dell'allarme",
+      "message": "Imposta il limite di tempo"
+   },
+   "allowCameraAccessButton": {
+      "description": "Pulsante per consentire l'accesso alla fotocamera",
+      "message": "Consenti accesso alla fotocamera"
+   },
+   "allowMicrophoneAccessButton": {
+      "description": "Pulsante per consentire l'accesso al microfono",
+      "message": "Consenti accesso al microfono"
+   },
+   "arrowToolTooltip": {
+      "description": "Suggerimento per lo strumento freccia",
+      "message": "Freccia"
+   },
+   "audioWarningDescription": {
+      "description": "Descrizione dell'avviso audio",
+      "message": "Per registrare l'audio da questa pagina, devi passare a '$tab$'.",
+      "placeholders": {
+         "tab": {
+            "content": "$1",
+            "example": "Area della scheda"
+         }
+      }
+   },
+   "audioWarningTitle": {
+      "description": "Titolo dell'avviso audio",
+      "message": "Registra l'audio del computer"
+   },
+   "backgroundEffectsLabel": {
+      "description": "Etichetta dell'interruttore per gli effetti di sfondo",
+      "message": "Effetti di sfondo"
+   },
+   "backupPermissionFailDescription": {
+      "description": "Descrizione del fallimento del permesso di backup",
+      "message": "Non hai selezionato una cartella per il backup locale delle registrazioni. A seconda della versione del tuo browser o del sistema operativo, potrebbe essere richiesto di selezionare la cartella ogni volta che inizi a registrare. Puoi riprovare o disabilitare completamente i backup se preferisci non concedere autorizzazioni ripetutamente."
+   },
+   "backupPermissionFailTitle": {
+      "description": "Titolo del fallimento del permesso di backup",
+      "message": "Permesso non concesso per il backup della registrazione"
+   },
+   "backupsClose": {
+      "description": "Pulsante Chiudi comunque la scheda",
+      "message": "Chiudi comunque la scheda"
+   },
+   "backupsConfirmAllow": {
+      "description": "Pulsante Consenti nella conferma dei backup",
+      "message": "Consenti a Screenity di continuare a fare backup delle registrazioni"
+   },
+   "backupsConfirmDescription": {
+      "description": "Descrizione della conferma dei backup",
+      "message": "Ci dispiace, ma abbiamo bisogno della tua autorizzazione ancora una volta per continuare a fare backup locali delle tue registrazioni. Sfortunatamente, dovremo chiedere ogni volta che chiudi questa scheda, il che può accadere se chiudi il browser o riavvii il computer."
+   },
+   "backupsConfirmTitle": {
+      "description": "Titolo della conferma dei backup",
+      "message": "Conferma nuovamente l'accesso alla cartella di backup locale di Screenity"
+   },
+   "backupsDescription1": {
+      "description": "Descrizione dei backup",
+      "message": "Tieni una copia di tutte le registrazioni che fai. Se non configuri i backup, le tue registrazioni verranno salvate solo quando decidi di scaricarle."
+   },
+   "backupsDescription2": {
+      "description": "Descrizione dei backup",
+      "message": "Potresti dover creare una nuova cartella prima se stai cercando di salvare in Download o in altre cartelle di sistema."
+   },
+   "backupsNotNow": {
+      "description": "Pulsante Non ora",
+      "message": "Non ora"
+   },
+   "backupsOnDescription": {
+      "description": "Descrizione dei backup attivi",
+      "message": "Per evitare di richiedere autorizzazioni ogni volta che registri, ti consigliamo di lasciare aperta questa scheda."
+   },
+   "backupsOnTitle": {
+      "description": "Titolo dei backup attivi",
+      "message": "Le tue registrazioni sono salvate localmente"
+   },
+   "backupsSelectFolder": {
+      "description": "Pulsante Seleziona una cartella",
+      "message": "Seleziona una cartella"
+   },
+   "backupsStop": {
+      "description": "Pulsante Arresta i backup",
+      "message": "Arresta tutti i backup delle registrazioni"
+   },
+   "backupsTitle": {
+      "description": "Titolo dei backup",
+      "message": "Configura un backup locale per le registrazioni di Screenity"
+   },
+   "backupsToggle": {
+      "description": "Etichetta Attiva i backup",
+      "message": "Attiva i backup delle registrazioni"
+   },
+   "blurModeToast": {
+      "description": "Messaggio di avviso per la modalità sfocatura",
+      "message": "Modalità sfocatura"
+   },
+   "blurTypeLabel": {
+      "description": "Etichetta per il tipo di sfocatura dello sfondo",
+      "message": "Sfocatura"
+   },
+   "cameraType": {
+      "description": "Etichetta del tipo di registrazione della fotocamera nel menu a discesa",
+      "message": "Fotocamera"
+   },
+   "cancelRecordingTooltip": {
+      "description": "Suggerimento per annullare la registrazione",
+      "message": "Annulla la registrazione"
+   },
+   "chromePermissionsModalAction": {
+      "description": "Azione del modalità di autorizzazioni",
+      "message": "Abilita la registrazione dello schermo"
+   },
+   "chromePermissionsModalCancel": {
+      "description": "Annulla del modalità di autorizzazioni",
+      "message": "Annulla"
+   },
+   "chromePermissionsModalDescription": {
+      "description": "Descrizione del modalità di autorizzazioni",
+      "message": "Per abilitare la registrazione dello schermo, devi concedere le autorizzazioni a Screenity."
+   },
+   "chromePermissionsModalTitle": {
+      "description": "Titolo del modalità di autorizzazioni",
+      "message": "Screenity non ha il permesso di registrare il tuo schermo"
+   },
+   "clearBlurredElementsTooltip": {
+      "description": "Suggerimento per cancellare tutti gli elementi sfocati",
+      "message": "Cancella tutti gli elementi sfocati"
+   },
+   "clearCanvasTooltip": {
+      "description": "Suggerimento per cancellare la tela",
+      "message": "Cancella tela"
+   },
+   "clearSpaceButton": {
+      "description": "Pulsante Cancella le registrazioni precedenti",
+      "message": "Cancella le registrazioni precedenti"
+   },
+   "clickHereDrawOnboarding": {
+      "description": "Istruzioni per fare clic qui",
+      "message": "Clicca qui per disegnare"
+   },
+   "countdownLabel": {
+      "description": "Etichetta del conto alla rovescia",
+      "message": "Conto alla rovescia"
+   },
+   "countdownMessage": {
+      "description": "Messaggio del conto alla rovescia",
+      "message": "Rilassati. Fai clic ovunque per interrompere il conto alla rovescia."
+   },
+   "cropButtonDescription": {
+      "description": "Etichetta del ritaglio",
+      "message": "Taglia e ridimensiona il video"
+   },
+   "cropButtonTitle": {
+      "description": "Etichetta del pulsante di ritaglio",
+      "message": "Taglia"
+   },
+   "croppingInfoDescription": {
+      "description": "Descrizione delle informazioni sul ritaglio",
+      "message": "Iscriviti per modificare i video più velocemente"
+   },
+   "croppingInfoTitle": {
+      "description": "Titolo delle informazioni sul ritaglio",
+      "message": "Il ritaglio del video potrebbe richiedere del tempo"
+   },
+   "customAreaLabel": {
+      "description": "Etichetta dell'interruttore dell'area personalizzata",
+      "message": "Imposta un'area di registrazione"
+   },
+   "customAreaRecordingDisabledAction": {
+      "description": "Azione del messaggio di avviso per la registrazione dell'area personalizzata disabilitata nelle versioni di Chrome precedenti alla 104",
+      "message": "Aggiorna"
+   },
+   "customAreaRecordingDisabledDescription": {
+      "description": "Descrizione del messaggio di avviso per la registrazione dell'area personalizzata disabilitata nelle versioni di Chrome precedenti alla 104",
+      "message": "Aggiorna Chrome alla versione 110+"
+   },
+   "customAreaRecordingDisabledTitle": {
+      "description": "Titolo del messaggio di avviso per la registrazione dell'area personalizzata disabilitata nelle versioni di Chrome precedenti alla 104",
+      "message": "Registrazione area personalizzata disabilitata"
+   },
+   "disableCameraTooltip": {
+      "description": "Suggerimento per disattivare la fotocamera",
+      "message": "Disattiva la fotocamera"
+   },
+   "disableMicrophoneTooltip": {
+      "description": "Suggerimento per disattivare il microfono",
+      "message": "Disattiva il microfono"
+   },
+   "discardModalDescription": {
+      "description": "Descrizione del modalità di scarto registrazione",
+      "message": "Perderai tutto il tuo progresso."
+   },
+   "discardModalDiscard": {
+      "description": "Pulsante per scartare la registrazione nel modalità",
+      "message": "Scarta registrazione"
+   },
+   "discardModalResume": {
+      "description": "Pulsante per riprendere la registrazione nel modalità",
+      "message": "Riprendi registrazione"
+   },
+   "discardModalTitle": {
+      "description": "Titolo del modalità di scarto registrazione",
+      "message": "Sei sicuro di voler scartare la registrazione?"
+   },
+   "downloadForTroubleshootingOption": {
+      "description": "Opzione di scaricamento per risolvere problemi",
+      "message": "Scarica dati per risolvere problemi"
+   },
+   "downloadGIFButtonDescription": {
+      "description": "Etichetta di download GIF",
+      "message": "Esporta un GIF (massimo 30 secondi)"
+   },
+   "downloadGIFButtonTitle": {
+      "description": "Pulsante di download GIF",
+      "message": "Scarica come .gif"
+   },
+   "downloadMP4ButtonDescription": {
+      "description": "Etichetta di download MP4",
+      "message": "Esporta un video .mp4 (consigliato)"
+   },
+   "downloadMP4ButtonTitle": {
+      "description": "Pulsante di download MP4",
+      "message": "Scarica come .mp4"
+   },
+   "downloadWEBMButtonDescription": {
+      "description": "Etichetta di download WEBM",
+      "message": "Esporta un video .webm"
+   },
+   "downloadWEBMButtonTitle": {
+      "description": "Pulsante di download WEBM",
+      "message": "Scarica come .webm"
+   },
+   "downloadingLabel": {
+      "description": "Etichetta di download",
+      "message": "Scaricando..."
+   },
+   "drawingModeToast": {
+      "description": "Messaggio di avviso per la modalità disegno",
+      "message": "Modalità disegno"
+   },
+   "editButtonDescription": {
+      "description": "Etichetta del ritaglio",
+      "message": "Taglia o silenzia il video"
+   },
+   "editButtonTitle": {
+      "description": "Etichetta del pulsante di ritaglio",
+      "message": "Modifica video"
+   },
+   "enableCameraTooltip": {
+      "description": "Suggerimento per attivare la fotocamera",
+      "message": "Attiva la fotocamera"
+   },
+   "enableMicrophoneTooltip": {
+      "description": "Suggerimento per attivare il microfono",
+      "message": "Attiva il microfono"
+   },
+   "eraserToolTooltip": {
+      "description": "Suggerimento per lo strumento cancella",
+      "message": "Cancella"
+   },
+   "extDesc": {
+      "description": "Descrizione dell'estensione",
+      "message": "La migliore registrazione dello schermo gratuita per Chrome senza limiti. Cattura, disegna, ingrandisci, sfoca, modifica video e altro ancora, senza la necessità di registrazione e completamente privata."
+   },
+   "extName": {
+      "description": "Nome dell'estensione",
+      "message": "Screenity - Registra lo schermo e annota"
+   },
+   "extensionNotSupportedDescription": {
+      "description": "Descrizione dell'estensione non supportata sulla scheda",
+      "message": "Screenity non è stato supportato nella tua scheda precedente. Puoi comunque iniziare la registrazione qui e passare alla scheda, ma la tua fotocamera e la barra degli strumenti non saranno visibili."
+   },
+   "extensionNotSupportedTitle": {
+      "description": "Titolo dell'estensione non supportata sulla scheda",
+      "message": "Estensione non supportata sulla scheda"
+   },
+   "finishRecordingTooltip": {
+      "description": "Suggerimento per terminare la registrazione",
+      "message": "Termina la registrazione"
+   },
+   "flipCameraLabel": {
+      "description": "Etichetta dell'interruttore per rovesciare la fotocamera",
+      "message": "Rovescia la fotocamera"
+   },
+   "followForUpdates": {
+      "description": "Pulsante per seguire per gli aggiornamenti",
+      "message": "Rimani informato"
+   },
+   "getHelpNav": {
+      "description": "Elemento di navigazione per il centro assistenza",
+      "message": "Centro assistenza"
+   },
+   "havingIssuesButton": {
+      "description": "Pulsante dei problemi nell'editor",
+      "message": "Riscontri problemi?"
+   },
+   "havingIssuesModalButton": {
+      "description": "Pulsante nel modal dei problemi nell'editor",
+      "message": "Scarica dati video grezzi"
+   },
+   "havingIssuesModalButton2": {
+      "description": "Secondo pulsante nel modal dei problemi nell'editor",
+      "message": "Segnala un errore"
+   },
+   "havingIssuesModalDescription": {
+      "description": "Descrizione del modal dei problemi nell'editor",
+      "message": "Se hai completato la tua registrazione e ti trovi su questa pagina senza vedere il tuo video, puoi tentare di scaricare i dati video grezzi se sono disponibili. Puoi anche metterti in contatto e inviare una segnalazione di errore."
+   },
+   "havingIssuesModalTitle": {
+      "description": "Titolo del modal dei problemi nell'editor",
+      "message": "Non riesci a vedere la tua registrazione?"
+   },
+   "heightLabel": {
+      "description": "Etichetta altezza per le proprietà",
+      "message": "Altezza"
+   },
+   "helpPopup": {
+      "description": "Pulsante di popup di aiuto",
+      "message": "Aiuto"
+   },
+   "hideToolbarLabel": {
+      "description": "Etichetta per nascondere la barra degli strumenti",
+      "message": "Nascondi la barra degli strumenti"
+   },
+   "hideUIAlerts": {
+      "description": "Pulsante per nascondere gli avvisi dell'interfaccia",
+      "message": "Nascondi le notifiche dell'interfaccia"
+   },
+   "highestQuality": {
+      "description": "Etichetta per attivare la qualità più alta nella finestra popup",
+      "message": "Qualità più alta"
+   },
+   "highlightClicksTooltip": {
+      "description": "Suggerimento per evidenziare clic",
+      "message": "Evidenzia clic"
+   },
+   "highlightCursorTooltip": {
+      "description": "Suggerimento per evidenziare il cursore",
+      "message": "Evidenzia cursore"
+   },
+   "highlighterToolTooltip": {
+      "description": "Suggerimento per lo strumento evidenziatore",
+      "message": "Evidenziatore"
+   },
+   "imageToolTooltip": {
+      "description": "Suggerimento per lo strumento immagini",
+      "message": "Immagini"
+   },
+   "learnMoreDot": {
+      "description": "Scopri di più con un punto",
+      "message": "Scopri di più."
+   },
+   "learnMoreLabel": {
+      "description": "Pulsante per saperne di più",
+      "message": "Scopri di più"
+   },
+   "leaveReview": {
+      "description": "Pulsante per lasciare una recensione",
+      "message": "Lascia una recensione"
+   },
+   "leftLabel": {
+      "description": "Etichetta sinistra per le proprietà",
+      "message": "Sinistra"
+   },
+   "maxFPSLabel": {
+      "description": "Etichetta FPS massimi nel menu delle impostazioni",
+      "message": "FPS massimi"
+   },
+   "maxResolutionLabel": {
+      "description": "Etichetta risoluzione massima nel menu delle impostazioni",
+      "message": "Risoluzione massima"
+   },
+   "maxResolutionTooltip": {
+      "description": "Tooltip che indica che non è possibile registrare a questa risoluzione nel menu delle impostazioni",
+      "message": "Impossibile registrare a questa risoluzione sul tuo dispositivo"
+   },
+   "mediumStrokeTooltip": {
+      "description": "Suggerimento per pennello medio",
+      "message": "Pennello medio"
+   },
+   "memoryLimitDescription": {
+      "description": "Descrizione del limite di memoria raggiunto",
+      "message": "Il tuo dispositivo ha esaurito la memoria disponibile per la registrazione, causando l'interruzione automatica della registrazione. Se desideri registrare per un periodo più lungo, puoi provare a ridurre la qualità del video o a liberare spazio sul tuo dispositivo."
+   },
+   "memoryLimitTitle": {
+      "description": "Titolo del limite di memoria raggiunto",
+      "message": "Limite di memoria raggiunto"
+   },
+   "micMutedModalAction": {
+      "description": "Continua del modalità di microfono spento",
+      "message": "Sì, continua"
+   },
+   "micMutedModalCancel": {
+      "description": "Annulla del modalità di microfono spento",
+      "message": "Annulla"
+   },
+   "micMutedModalDescription": {
+      "description": "Descrizione del modalità di microfono spento",
+      "message": "Per includere l'audio nella tua registrazione, devi attivare il tuo microfono. Vuoi continuare senza audio?"
+   },
+   "micMutedModalTitle": {
+      "description": "Titolo del modalità di microfono spento",
+      "message": "Il tuo microfono è spento"
+   },
+   "micOffToast": {
+      "description": "Titolo del messaggio del microfono disattivato",
+      "message": "Microfono disattivato"
+   },
+   "micOnToast": {
+      "description": "Titolo del messaggio del microfono attivato",
+      "message": "Microfono attivato"
+   },
+   "micReminderPopup": {
+      "description": "Popup di promemoria del microfono",
+      "message": "Mostra un avviso se il microfono è spento"
+   },
+   "mockupType": {
+      "description": "Etichetta del tipo di registrazione del mockup nel menu a discesa",
+      "message": "Mockup"
+   },
+   "moreColorsTooltip": {
+      "description": "Suggerimento per più colori",
+      "message": "Più colori"
+   },
+   "noCameraDropdownLabel": {
+      "description": "Nessuna fotocamera selezionata",
+      "message": "Nessuna fotocamera"
+   },
+   "noCameraPermissionsTooltip": {
+      "description": "Suggerimento per l'assenza di permessi per la fotocamera",
+      "message": "Nessun permesso per la fotocamera"
+   },
+   "noConnectionLabel": {
+      "description": "Etichetta nessuna connessione",
+      "message": "Nessuna connessione"
+   },
+   "noMicrophoneDropdownLabel": {
+      "description": "Nessun microfono selezionato",
+      "message": "Nessun microfono"
+   },
+   "noMicrophonePermissionsTooltip": {
+      "description": "Suggerimento per l'assenza di permessi per il microfono",
+      "message": "Nessun permesso per il microfono"
+   },
+   "noRecordingFound": {
+      "description": "Avviso di nessuna registrazione trovata nell'editor",
+      "message": "Nessuna registrazione trovata, mi dispiace :("
+   },
+   "noShowAgain": {
+      "description": "Pulsante di non mostrare più",
+      "message": "Non mostrare più"
+   },
+   "noneDropdownLabel": {
+      "description": "Nessun dispositivo selezionato",
+      "message": "Nessuno"
+   },
+   "notAvailableLabel": {
+      "description": "Etichetta non disponibile",
+      "message": "Non disponibile"
+   },
+   "notEnoughRAM": {
+      "description": "Etichetta 'RAM insufficiente' nel menu delle impostazioni",
+      "message": "RAM insufficiente"
+   },
+   "notEnoughSpaceDescription": {
+      "description": "Descrizione di spazio insufficiente",
+      "message": "Screenity richiede almeno 1 GB di spazio libero per la registrazione. Per favore, libera spazio e riprova."
+   },
+   "notEnoughSpaceTitle": {
+      "description": "Titolo di spazio insufficiente",
+      "message": "Spazio insufficiente"
+   },
+   "offLabel": {
+      "description": "Etichetta per disattivare nel menu a discesa",
+      "message": "Off"
+   },
+   "offlineLabelDescription": {
+      "description": "Descrizione dell'etichetta offline",
+      "message": "Alcune funzioni non sono disponibili "
+   },
+   "offlineLabelTitle": {
+      "description": "Etichetta offline",
+      "message": "Offline"
+   },
+   "offlineLabelTryAgain": {
+      "description": "Pulsante per riprovare dell'etichetta offline",
+      "message": "Riprova"
+   },
+   "overLimitLabelDescription": {
+      "description": "Descrizione del limite superiore a 5 minuti nell'editor",
+      "message": "Modifica ed esportazione in formato MP4 non disponibili"
+   },
+   "overLimitLabelTitle": {
+      "description": "Etichetta di limite superiore a 5 minuti nell'editor",
+      "message": "Video troppo lungo per essere elaborato localmente"
+   },
+   "pauseRecordingTooltip": {
+      "description": "Suggerimento per mettere in pausa la registrazione",
+      "message": "Mettila in pausa"
+   },
+   "pausedRecordingToast": {
+      "description": "Titolo del modalità di registrazione in pausa",
+      "message": "Registrazione in pausa. Premi il pulsante di riproduzione per continuare."
+   },
+   "penToolTooltip": {
+      "description": "Suggerimento per lo strumento penna",
+      "message": "Penna"
+   },
+   "permissionsModalDescription": {
+      "description": "Descrizione del modulo di avviso dei permessi per fotocamera/microfono",
+      "message": "Sembra che Screenity non possa accedere alla tua fotocamera o al tuo microfono. Consenti l'accesso facendo clic sull'icona della fotocamera nella barra degli indirizzi."
+   },
+   "permissionsModalDismiss": {
+      "description": "Pulsante di annullamento del modulo di avviso dei permessi per fotocamera/microfono",
+      "message": "Annulla"
+   },
+   "permissionsModalNoShowAgain": {
+      "description": "Pulsante per non mostrare più nel modalità di autorizzazioni",
+      "message": "Non mostrare più"
+   },
+   "permissionsModalReview": {
+      "description": "Pulsante per la revisione delle autorizzazioni",
+      "message": "Rivedi le autorizzazioni"
+   },
+   "permissionsModalTitle": {
+      "description": "Titolo del modulo di avviso dei permessi per fotocamera/microfono",
+      "message": "Verifica i tuoi permessi"
+   },
+   "preparingLabel": {
+      "description": "Etichetta preparazione",
+      "message": "Preparazione del video, attendere..."
+   },
+   "processingBannerEditor": {
+      "description": "Banner di elaborazione nell'editor",
+      "message": "Il video è in fase di elaborazione, la riproduzione potrebbe essere imprecisa o interrotta."
+   },
+   "pushToTalkLabel": {
+      "description": "Etichetta dell'interruttore di premi per parlare",
+      "message": "Premi per parlare"
+   },
+   "rawRecordingButtonDescription": {
+      "description": "Etichetta del pulsante di download registrazione grezza",
+      "message": "Esporta i dati di registrazione originali"
+   },
+   "rawRecordingButtonTitle": {
+      "description": "Pulsante di download registrazione grezza",
+      "message": "Scarica file video grezzo"
+   },
+   "rawRecordingModalButton": {
+      "description": "Pulsante del modulo registrazione grezza",
+      "message": "Scarica"
+   },
+   "rawRecordingModalDescription": {
+      "description": "Descrizione del modulo registrazione grezza",
+      "message": "Il file video grezzo è il file originale registrato da Screenity. Questo video non è stato elaborato o modificato, quindi potrebbe essere molto grande e potrebbe non essere riproducibile su tutti i dispositivi. Se stai riscontrando problemi con il video elaborato, puoi utilizzare questo file per recuperare il tuo video."
+   },
+   "rawRecordingModalTitle": {
+      "description": "Titolo del modulo registrazione grezza",
+      "message": "Scarica file video grezzo"
+   },
+   "recordAudioWarningMacDescription": {
+      "description": "Descrizione dell'avviso audio per macOS",
+      "message": "Su macOS, puoi registrare solo l'audio della scheda. Seleziona l'opzione 'Scheda Chrome' e assicurati che 'Condividi anche l'audio della scheda' sia abilitato."
+   },
+   "recordAudioWarningMacTitle": {
+      "description": "Titolo dell'avviso audio per macOS",
+      "message": "Registra l'audio del computer"
+   },
+   "recordAudioWarningOtherDescription": {
+      "description": "Descrizione dell'avviso audio per altri sistemi",
+      "message": "Assicurati di attivare l'opzione 'Condividi l'audio del sistema' se desideri registrare l'audio del computer. Se non vedi questa opzione, prova a aggiornare Chrome o passa alla registrazione della scheda."
+   },
+   "recordAudioWarningOtherTitle": {
+      "description": "Titolo dell'avviso audio per altri sistemi",
+      "message": "Registra l'audio del computer"
+   },
+   "recordButtonInProgressLabel": {
+      "description": "Etichetta del pulsante di registrazione in corso",
+      "message": "Registrazione in corso..."
+   },
+   "recordButtonLabel": {
+      "description": "Etichetta del pulsante di registrazione",
+      "message": "Avvia la registrazione"
+   },
+   "recordButtonNoCameraLabel": {
+      "description": "Etichetta del pulsante di registrazione quando è in modalità fotocamera e non è stata selezionata alcuna fotocamera",
+      "message": "Seleziona una fotocamera per registrare"
+   },
+   "recordTab": {
+      "description": "Etichetta della scheda Registra nel menu a discesa",
+      "message": "Registra"
+   },
+   "recorderSelectDescription": {
+      "description": "Descrizione nella pagina di registrazione",
+      "message": "Tieni aperta questa scheda. Si chiuderà una volta che il tuo video sarà salvato."
+   },
+   "recorderSelectProgressTitle": {
+      "description": "Titolo nella pagina di registrazione durante la registrazione",
+      "message": "Registrazione in corso..."
+   },
+   "recorderSelectTitle": {
+      "description": "Titolo nella pagina di registrazione",
+      "message": "Scegli cosa registrare"
+   },
+   "recoveryModeTitle": {
+      "description": "Titolo della modalità di recupero",
+      "message": "Modalità di recupero"
+   },
+   "redoLabel": {
+      "description": "Etichetta ripeti",
+      "message": "Ripeti"
+   },
+   "redoTooltip": {
+      "description": "Suggerimento per rifare",
+      "message": "Rifare"
+   },
+   "regionHeightLabel": {
+      "description": "Etichetta per l'altezza della regione",
+      "message": "Altezza"
+   },
+   "regionWidthLabel": {
+      "description": "Etichetta per la larghezza della regione",
+      "message": "Larghezza"
+   },
+   "replaceAudioEditor": {
+      "description": "Pulsante di sostituzione dell'audio nell'editor",
+      "message": "Sostituisci l'audio esistente"
+   },
+   "resizeWindowLabel": {
+      "description": "Etichetta per il ridimensionamento della finestra nel menu delle impostazioni",
+      "message": "Ridimensiona finestra"
+   },
+   "restartModalDescription": {
+      "description": "Descrizione del modalità di riavvio registrazione",
+      "message": "Perderai tutto il tuo progresso."
+   },
+   "restartModalRestart": {
+      "description": "Pulsante per riavviare la registrazione nel modalità",
+      "message": "Riavvia registrazione"
+   },
+   "restartModalResume": {
+      "description": "Pulsante per riprendere la registrazione nel modalità",
+      "message": "Riprendi registrazione"
+   },
+   "restartModalTitle": {
+      "description": "Titolo del modalità di riavvio registrazione",
+      "message": "Sei sicuro di voler riavviare la registrazione?"
+   },
+   "restartRecordingTooltip": {
+      "description": "Suggerimento per ricominciare la registrazione",
+      "message": "Ricomincia la registrazione"
+   },
+   "restoreRecording": {
+      "description": "Pulsante per ripristinare l'ultima registrazione nella finestra popup",
+      "message": "Ripristina l'ultima registrazione"
+   },
+   "resumeRecordingTooltip": {
+      "description": "Suggerimento per riprendere la registrazione",
+      "message": "Riprendi la registrazione"
+   },
+   "sandboxAdvancedTitle": {
+      "description": "Sezione avanzata nella pagina dell'editor nell'ambiente protetto",
+      "message": "Avanzato"
+   },
+   "sandboxAudioDragAndDrop": {
+      "description": "Trascina e rilascia il file audio nella pagina dell'editor di prova",
+      "message": "Trascina il tuo file audio"
+   },
+   "sandboxAudioOrBrowse": {
+      "description": "O fai clic per cercare il file audio nella pagina dell'editor di prova",
+      "message": "O fai clic per cercare"
+   },
+   "sandboxAudioSettingsTitle": {
+      "description": "Titolo delle impostazioni audio nella pagina dell'editor di prova",
+      "message": "Impostazioni audio"
+   },
+   "sandboxAudioUpdateButton": {
+      "description": "Pulsante di aggiornamento audio nella pagina dell'editor di test",
+      "message": "Applica"
+   },
+   "sandboxAudioVolumeLabel": {
+      "description": "Etichetta del volume audio nella pagina dell'editor di prova",
+      "message": "Volume"
+   },
+   "sandboxCropTitle": {
+      "description": "Titolo del ritaglio nella pagina dell'editor di test",
+      "message": "Taglia"
+   },
+   "sandboxEditTitle": {
+      "description": "Titolo della modifica nella pagina dell'editor di test",
+      "message": "Modifica"
+   },
+   "sandboxEditorCancelButton": {
+      "description": "Pulsante per annullare nella pagina dell'editor di prova",
+      "message": "Annulla"
+   },
+   "sandboxEditorCutButton": {
+      "description": "Pulsante di taglio nell'editor di test",
+      "message": "Rimuovi sezione"
+   },
+   "sandboxEditorCutProgressButton": {
+      "description": "Pulsante di taglio nell'editor di test durante il taglio",
+      "message": "Rimozione..."
+   },
+   "sandboxEditorMainTitle": {
+      "description": "Titolo nella navigazione della pagina dell'editor di prova",
+      "message": "Editor"
+   },
+   "sandboxEditorMuteButton": {
+      "description": "Pulsante di silenziamento nell'editor di test",
+      "message": "Silenzia audio"
+   },
+   "sandboxEditorMuteProgressButton": {
+      "description": "Pulsante di silenziamento nell'editor di test durante il silenziamento",
+      "message": "Silenzio..."
+   },
+   "sandboxEditorResetButton": {
+      "description": "Pulsante per reimpostare nella pagina dell'editor di prova",
+      "message": "Reimposta"
+   },
+   "sandboxEditorRevertButton": {
+      "description": "Pulsante per ripristinare nella pagina dell'editor di prova",
+      "message": "Ripristina originale"
+   },
+   "sandboxEditorSaveButton": {
+      "description": "Pulsante per salvare nella pagina dell'editor di prova",
+      "message": "Salva modifiche"
+   },
+   "sandboxEditorSaveProgressButton": {
+      "description": "Pulsante per salvare nella pagina dell'editor di prova mentre si sta salvando",
+      "message": "Salvataggio..."
+   },
+   "sandboxEditorTooSmallInfo": {
+      "description": "Informazioni sull'editor troppo piccolo",
+      "message": "L'editing del video potrebbe essere impreciso a causa degli intervalli tra i frame con brevi durate."
+   },
+   "sandboxEditorTrimButton": {
+      "description": "Pulsante di ritaglio nell'editor di test",
+      "message": "Taglia video"
+   },
+   "sandboxEditorTrimInfo": {
+      "description": "Informazioni sul ritaglio nell'editor di test",
+      "message": "Trascina le maniglie e usa i pulsanti a sinistra per modificare la sezione selezionata."
+   },
+   "sandboxEditorTrimProgressButton": {
+      "description": "Pulsante di ritaglio nell'editor di test durante il ritaglio",
+      "message": "Tagliando..."
+   },
+   "sandboxExportTitle": {
+      "description": "Titolo dell'esportazione nella pagina dell'editor di prova",
+      "message": "Esporta"
+   },
+   "sandboxProgressDescription": {
+      "description": "Descrizione nella pagina di registrazione mentre si sta registrando/salvando",
+      "message": "Lascia aperta questa scheda. Si aggiornerà con il tuo video una volta pronto."
+   },
+   "sandboxProgressTitle": {
+      "description": "Titolo nella pagina di registrazione mentre si sta registrando/salvando",
+      "message": "Preparazione registrazione..."
+   },
+   "sandboxSaveTitle": {
+      "description": "Titolo del salvataggio nella pagina dell'editor di test",
+      "message": "Integrazioni"
+   },
+   "saveDriveButtonDescription": {
+      "description": "Etichetta per il salvataggio su Google Drive",
+      "message": "Salva la versione attuale su Google Drive"
+   },
+   "saveDriveButtonTitle": {
+      "description": "Pulsante di salvataggio su Google Drive",
+      "message": "Salva su Drive"
+   },
+   "savingDriveLabel": {
+      "description": "Etichetta salvataggio su Google Drive",
+      "message": "Salvataggio..."
+   },
+   "screenTooSmallTooltip": {
+      "description": "Tooltip che indica che lo schermo è troppo piccolo nel menu delle impostazioni",
+      "message": "Lo schermo è troppo piccolo per questa risoluzione"
+   },
+   "screenType": {
+      "description": "Etichetta del tipo di registrazione dello schermo nel menu a discesa",
+      "message": "Schermo"
+   },
+   "selectSourceDropdownPlaceholder": {
+      "description": "Segnaposto per la selezione della sorgente",
+      "message": "Seleziona una sorgente"
+   },
+   "selectToolTooltip": {
+      "description": "Suggerimento per selezionare uno strumento",
+      "message": "Strumento di selezione"
+   },
+   "setupCompleteDescription": {
+      "description": "Descrizione del completamento della configurazione",
+      "message": "Ora puoi iniziare a registrare qui o in qualsiasi altra scheda."
+   },
+   "setupCompleteTitle": {
+      "description": "Titolo del completamento della configurazione",
+      "message": "Fantastico! Sei pronto!"
+   },
+   "setupStep1After": {
+      "description": "Passaggio 1 di configurazione, dopo l'icona. Richiede uno spazio all'inizio.",
+      "message": " delle estensioni"
+   },
+   "setupStep1Before": {
+      "description": "Passaggio 1 di configurazione, prima dell'icona. Richiede uno spazio alla fine.",
+      "message": "1- Fai clic sull'icona "
+   },
+   "setupStep2After": {
+      "description": "Passaggio 2 di configurazione, dopo l'icona. Richiede uno spazio all'inizio.",
+      "message": " del pin"
+   },
+   "setupStep2Before": {
+      "description": "Passaggio 2 di configurazione, prima dell'icona. Richiede uno spazio alla fine.",
+      "message": "2- Premi l'icona "
+   },
+   "setupStep3After": {
+      "description": "Passaggio 3 di configurazione, dopo l'icona. Richiede uno spazio all'inizio.",
+      "message": " per iniziare"
+   },
+   "setupStep3Before": {
+      "description": "Passaggio 3 di configurazione, prima dell'icona. Richiede uno spazio alla fine.",
+      "message": "3- Fai clic sull'icona di Screenity"
+   },
+   "setupTitle": {
+      "description": "Titolo dei passaggi di configurazione",
+      "message": "Inizia a usare Screenity con tre semplici passaggi:"
+   },
+   "shapeToolTooltip": {
+      "description": "Suggerimento per lo strumento forme",
+      "message": "Forme"
+   },
+   "shareModalSandboxButton": {
+      "description": "Spazio riservato per l'email nel modalità di condivisione nella pagina dell'editor di prova",
+      "message": "Iscriviti alla lista d'attesa"
+   },
+   "shareModalSandboxDescription": {
+      "description": "Descrizione del modalità di condivisione nella pagina dell'editor di prova",
+      "message": "Prossimamente! Lascia la tua email per rimanere aggiornato e ricevere notifiche quando sarà disponibile."
+   },
+   "shareModalSandboxTitle": {
+      "description": "Titolo del modalità di condivisione nella pagina dell'editor di prova",
+      "message": "Condividi i tuoi video con un link"
+   },
+   "shareSandboxButton": {
+      "description": "Pulsante di condivisione nella pagina dell'editor di prova",
+      "message": "Condividi video"
+   },
+   "showMoreOptionsLabel": {
+      "description": "Etichetta per mostrare più opzioni",
+      "message": "Mostra più opzioni"
+   },
+   "signInDriveLabel": {
+      "description": "Etichetta per l'accesso a Google Drive",
+      "message": "Accedi e salva su Drive"
+   },
+   "signOutDriveLabel": {
+      "description": "Etichetta esci da Google Drive",
+      "message": "Esci da Google Drive"
+   },
+   "spotlightCursorTooltip": {
+      "description": "Suggerimento per il punto focale sul cursore",
+      "message": "Punto focale sul cursore"
+   },
+   "stayInPagePopup": {
+      "description": "Popup di permanenza nella pagina",
+      "message": "Rimani nella pagina durante la registrazione"
+   },
+   "stopRecording": {
+      "description": "Pulsante per interrompere la registrazione nella schermata di registrazione",
+      "message": "Arresta la registrazione"
+   },
+   "streamErrorModalDescription": {
+      "description": "Descrizione del modalità di errore di streaming",
+      "message": "Si è verificato un errore durante l'avvio della registrazione. Riavvia il tuo browser e riprova. Se il problema persiste, contattaci all'indirizzo support@screenity.io."
+   },
+   "streamErrorModalTitle": {
+      "description": "Titolo del modalità di errore di streaming",
+      "message": "Errore durante l'avvio della registrazione"
+   },
+   "systemAudioLabel": {
+      "description": "Etichetta audio di sistema/etichetta tab",
+      "message": "Includi l'audio di sistema"
+   },
+   "tabType": {
+      "description": "Etichetta del tipo di registrazione dell'area della scheda nel menu a discesa",
+      "message": "Area"
+   },
+   "textToolTooltip": {
+      "description": "Suggerimento per lo strumento testo",
+      "message": "Testo"
+   },
+   "thickStrokeTooltip": {
+      "description": "Suggerimento per pennello spesso",
+      "message": "Pennello spesso"
+   },
+   "thinStrokeTooltip": {
+      "description": "Suggerimento per pennello sottile",
+      "message": "Pennello sottile"
+   },
+   "toggleBlurToolTooltip": {
+      "description": "Suggerimento per attivare/disattivare lo strumento di sfocatura",
+      "message": "Strumento di sfocatura"
+   },
+   "toggleCursorOptionsTooltip": {
+      "description": "Suggerimento per attivare/disattivare le opzioni del cursore",
+      "message": "Opzioni del cursore"
+   },
+   "toggleDrawingToolsTooltip": {
+      "description": "Suggerimento per attivare/disattivare gli strumenti di disegno",
+      "message": "Strumenti di disegno"
+   },
+   "toggleFillTooltip": {
+      "description": "Suggerimento per attivare il riempimento",
+      "message": "Attiva riempimento"
+   },
+   "togglePictureinPictureModeTooltip": {
+      "description": "Suggerimento per attivare la modalità Picture-in-Picture (PIP)",
+      "message": "Modalità Picture-in-Picture (PIP)"
+   },
+   "toolbarHoverOnly": {
+      "description": "Pulsante per mostrare la barra degli strumenti solo passando il cursore",
+      "message": "Nascondi i controlli quando non li usi"
+   },
+   "topLabel": {
+      "description": "Etichetta in alto per le proprietà",
+      "message": "In alto"
+   },
+   "troubleShootButtonDescription": {
+      "description": "Etichetta di risoluzione dei problemi",
+      "message": "Recupera il tuo video e risolvi altri problemi"
+   },
+   "troubleshootButtonTitle": {
+      "description": "Pulsante di risoluzione dei problemi",
+      "message": "Ottieni assistenza per la tua registrazione"
+   },
+   "troubleshootModalButton": {
+      "description": "Pulsante del modulo di risoluzione dei problemi",
+      "message": "Scarica"
+   },
+   "troubleshootModalDescription": {
+      "description": "Descrizione del modulo di risoluzione dei problemi",
+      "message": "Dopo il download, invia il file a support@screenity.io con qualsiasi informazione pertinente. Utilizzeremo questi dati per aiutarti a risolvere eventuali problemi che riscontri con l'estensione e, se possibile, recuperare il tuo video."
+   },
+   "troubleshootModalTitle": {
+      "description": "Titolo del modulo di risoluzione dei problemi",
+      "message": "Scarica informazioni di sistema e dati video per la risoluzione dei problemi"
+   },
+   "understoodButton": {
+      "description": "Pulsante Capito",
+      "message": "Capito"
+   },
+   "undoLabel": {
+      "description": "Etichetta annulla",
+      "message": "Annulla"
+   },
+   "undoTooltip": {
+      "description": "Suggerimento per annullare",
+      "message": "Annulla"
+   },
+   "updateAnnouncementButton": {
+      "description": "Pulsante dell'annuncio di aggiornamento per gli utenti esistenti",
+      "message": "Inizia"
+   },
+   "updateAnnouncementDescription": {
+      "description": "Descrizione dell'annuncio di aggiornamento per gli utenti esistenti",
+      "message": "Abbiamo aggiornato il design e sviluppato nuove funzionalità, ma non preoccuparti, rimane comunque l'estensione gratuita, privata e open source di sempre."
+   },
+   "updateAnnouncementLearnMore": {
+      "description": "Link 'Scopri di più' dell'annuncio di aggiornamento per gli utenti esistenti",
+      "message": "Scopri di più sull'aggiornamento."
+   },
+   "updateAnnouncementTitle": {
+      "description": "Titolo dell'annuncio di aggiornamento per gli utenti esistenti",
+      "message": "Benvenuto nella nuova versione di Screenity!"
+   },
+   "updateChromeLabelDescription": {
+      "description": "Descrizione dell'etichetta per aggiornare Chrome",
+      "message": "Aggiorna per accedere a più funzionalità"
+   },
+   "updateChromeLabelTitle": {
+      "description": "Etichetta per aggiornare Chrome",
+      "message": "Chrome deve essere aggiornato"
+   },
+   "videoProcessingLabelDescription": {
+      "description": "Descrizione dell'elaborazione video nell'editor",
+      "message": "Abbonati per modificare video più rapidamente"
+   },
+   "videoProcessingLabelTitle": {
+      "description": "Etichetta per l'elaborazione video nell'editor",
+      "message": "Il video è in fase di elaborazione..."
+   },
+   "videosTab": {
+      "description": "Etichetta della scheda I tuoi video nel menu a discesa",
+      "message": "Tus videos"
+   },
+   "widthLabel": {
+      "description": "Etichetta larghezza per le proprietà",
+      "message": "Larghezza"
+   },
+   "zoomToPointPopup": {
+      "description": "Popup di zoom sul punto",
+      "message": "Zoom sul cursore"
+   }
+}

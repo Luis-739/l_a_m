@@ -1,0 +1,2 @@
+2025-08-10 04:41:33.631 [O] Created AdlSdk Logger level [error], API version [6.3.1.44]
+2025-08-10 04:41:33.631 [E] Invalid log level was specified by environment variable ADLSDK_LOG_LEVEL[]; fall back to the default [error].

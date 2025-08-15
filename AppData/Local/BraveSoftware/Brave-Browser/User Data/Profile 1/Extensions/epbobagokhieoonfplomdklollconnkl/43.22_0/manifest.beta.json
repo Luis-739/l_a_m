@@ -1,0 +1,142 @@
+{
+  "name": "Scribbr Citation Generator - BETA",
+  "description": "Instantly get accurate citations for any webpage in APA, MLA, Chicago, Harvard and any other style with our Citation Generator.",
+  "version": "43.15",
+  "manifest_version": 3,
+  "permissions": [
+    "scripting",
+    "tabs",
+    "storage",
+    "identity"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Scribbr Citation Generator"
+  },
+  "options_page": "settings.html",
+  "icons": {
+    "16": "icon-16.png",
+    "32": "icon-32.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAgm9Vsj8o8QvXPAciOMF4zBvwOBMiaf+LujwYHjh2Jr72JlipyFvYw7xiVAanpMZ1to45fv+qzFXXKnHngRDJVuL3ZmxQ8G6YPIhVbAlgvKP+MLRN97J54EGwgHnq88r2Io8sTLqMDTDJtdf737gTY8emmDx6gP0WLCPgMlClQT+EJcF6S7HZiQixbIhVZtkjTKllS7QyXByvr0Yg4OyABVSUplw9kakny+XTdVSSUZgUVo6dDP5vaCQuKQB+7+WmuLtXM6y2imHujR2IVx9GY8wyVVedekPgmKJrs0GsmNQDA5RG9NgQsdBysH8hOCkOF01SOnfrqqK1ipGjecknYQIDAQAB",
+  "oauth2": {
+    "client_id": "644836939942-votih13bkjneedcathnct2fmgbl5iad5.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/documents"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*/*",
+        "http://*/*"
+      ],
+      "js": [
+        "main.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://*.ncbi.nlm.nih.gov/*",
+        "https://*.sciencedirect.com/*",
+        "https://*.researchgate.net/*",
+        "https://*.cdc.gov/*",
+        "https://*.britannica.com/*",
+        "https://*.forbes.com/*",
+        "https://*.investopedia.com/*",
+        "https://*.mayoclinic.org/*",
+        "https://*.nytimes.com/*",
+        "https://*.wikipedia.org/*",
+        "https://*.indeed.com/jobs*",
+        "https://*.indeed.com/cmp/*",
+        "https://*.indeed.com/companies/*",
+        "https://*.indeed.com/career/*",
+        "https://*.indeed.com/career-advice/*",
+        "https://*.linkedin.com/pulse/*",
+        "https://*.linkedin.com/advice/*",
+        "https://*.linkedin.com/learning/*",
+        "https://*.linkedin.com/posts/*",
+        "https://*.psychologytoday.com/*",
+        "https://*.hbr.org/*",
+        "https://*.cnn.com/*",
+        "https://*.proquest.com/*",
+        "https://*.apa.org/*",
+        "https://*.tandfonline.com/*",
+        "https://*.who.int/*"
+      ],
+      "js": [
+        "citation-badge.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://docs.google.com/document/*"
+      ],
+      "js": [
+        "docs-widget.js"
+      ]
+    }
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "https://*.ncbi.nlm.nih.gov/*",
+        "https://*.sciencedirect.com/*",
+        "https://*.researchgate.net/*",
+        "https://*.cdc.gov/*",
+        "https://*.britannica.com/*",
+        "https://*.forbes.com/*",
+        "https://*.investopedia.com/*",
+        "https://*.mayoclinic.org/*",
+        "https://*.nytimes.com/*",
+        "https://*.wikipedia.org/*",
+        "https://*.indeed.com/*",
+        "https://*.linkedin.com/*",
+        "https://*.psychologytoday.com/*",
+        "https://*.hbr.org/*",
+        "https://*.cnn.com/*",
+        "https://*.proquest.com/*",
+        "https://*.apa.org/*",
+        "https://*.tandfonline.com/*",
+        "https://*.who.int/*"
+      ],
+      "resources": [
+        "index.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://docs.google.com/*"
+      ],
+      "resources": [
+        "gdocs.css",
+        "settings.html",
+        "google-docs.html"
+      ]
+    }
+  ],
+  "externally_connectable": {
+    "matches": [
+      "https://*.scribbr.com/*",
+      "https://*.scribbr.co.uk/*",
+      "https://*.scribbr.nl/*",
+      "https://*.scribbr.fr/*",
+      "https://*.scribbr.de/*",
+      "https://*.scribbr.ch/*",
+      "https://*.scribbr.at/*",
+      "https://*.scribbr.es/*",
+      "https://*.scribbr.dk/*",
+      "https://*.scribbr.it/*",
+      "http://localhost/*"
+    ]
+  }
+}

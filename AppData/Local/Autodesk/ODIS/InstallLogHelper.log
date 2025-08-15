@@ -1,0 +1,9 @@
+2025-02-04T01:00:11.143 [InstallLogHelper: 9880, single] [InstallLogHelper INFO] ======================== Start InstallLogHelper ========================
+2025-02-04T01:00:11.144 [InstallLogHelper: 9880, single] [InstallLogHelper INFO] Version : 1.44.0.2
+2025-02-04T01:00:11.144 [InstallLogHelper: 9880, single] [InstallLogHelper INFO] OS-Name : Windows
+2025-02-04T01:00:11.144 [InstallLogHelper: 9880, single] [InstallLogHelper INFO] OS-Version : 10.0
+2025-02-04T01:00:11.144 [InstallLogHelper: 9880, single] [InstallLogHelper INFO] OS-Locale : es-MX
+2025-02-04T01:00:11.144 [InstallLogHelper: 9880, single] [InstallLogHelper INFO] Running-Mode : root
+2025-02-04T01:00:11.144 [InstallLogHelper: 9880, single] [InstallLogHelper INFO] Build-Mode : Release
+2025-02-04T01:00:11.144 [InstallLogHelper: 9880, single] [InstallLogHelper INFO] ==================================================================
+2025-02-04T01:00:11.145 [InstallLogHelper: 9880, single] [InstallLogHelper WARN] [ wmain ]   Another installation is in progress. Exiting IHT. 

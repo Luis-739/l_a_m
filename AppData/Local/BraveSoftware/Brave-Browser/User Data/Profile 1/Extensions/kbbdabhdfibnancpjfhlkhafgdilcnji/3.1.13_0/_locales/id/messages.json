@@ -1,0 +1,1036 @@
+{
+   "addAudioButtonDescription": {
+      "description": "Label Tambahkan audio",
+      "message": "Unggah audio Anda sendiri untuk ditambahkan ke video"
+   },
+   "addAudioButtonTitle": {
+      "description": "Tombol Tambahkan audio label",
+      "message": "Tambahkan audio"
+   },
+   "addImageToastTitle": {
+      "description": "Pemberitahuan ketika menambahkan gambar baru",
+      "message": "Klik untuk menempatkan gambar"
+   },
+   "alarmLabel": {
+      "description": "Label alarm",
+      "message": "Atur batas waktu"
+   },
+   "allowCameraAccessButton": {
+      "description": "Tombol izinkan akses kamera",
+      "message": "Izinkan akses kamera"
+   },
+   "allowMicrophoneAccessButton": {
+      "description": "Tombol izinkan akses mikrofon",
+      "message": "Izinkan akses mikrofon"
+   },
+   "arrowToolTooltip": {
+      "description": "Petunjuk untuk alat panah",
+      "message": "Alat panah"
+   },
+   "audioWarningDescription": {
+      "description": "Deskripsi Peringatan Audio",
+      "message": "Untuk merekam audio dari halaman ini, Anda harus menggunakan opsi '$tab$'.",
+      "placeholders": {
+         "tab": {
+            "content": "$1",
+            "example": "Area Tab"
+         }
+      }
+   },
+   "audioWarningTitle": {
+      "description": "Judul Peringatan Audio",
+      "message": "Merekam Audio dari Halaman"
+   },
+   "backgroundEffectsLabel": {
+      "description": "Label sakelar efek latar belakang",
+      "message": "Efek latar belakang"
+   },
+   "backupPermissionFailDescription": {
+      "description": "Deskripsi Gagal Izin Cadangan",
+      "message": "Anda tidak memilih folder untuk membuat salinan lokal dari rekaman Anda. Bergantung pada versi browser atau sistem operasi Anda, Anda mungkin diminta untuk memilih folder setiap kali Anda mulai merekam. Anda dapat mencoba lagi atau menonaktifkan cadangan sepenuhnya jika Anda tidak ingin memberikan izin berkali-kali."
+   },
+   "backupPermissionFailTitle": {
+      "description": "Judul Gagal Izin Cadangan",
+      "message": "Izin Tidak Diberikan untuk Membuat Cadangan Rekaman"
+   },
+   "backupsClose": {
+      "description": "Tombol Tutup Tab Anyway",
+      "message": "Tutup Tab Anyway"
+   },
+   "backupsConfirmAllow": {
+      "description": "Tombol Izinkan dalam Konfirmasi Cadangan",
+      "message": "Izinkan Screenity untuk Terus Membuat Cadangan Rekaman"
+   },
+   "backupsConfirmDescription": {
+      "description": "Deskripsi Konfirmasi Cadangan",
+      "message": "Maaf, tetapi kami perlu izin Anda sekali lagi untuk terus membuat salinan lokal dari rekaman Anda. Sayangnya, kami akan perlu bertanya setiap kali Anda menutup tab ini, yang bisa terjadi jika Anda menutup browser atau me-restart komputer Anda."
+   },
+   "backupsConfirmTitle": {
+      "description": "Judul Konfirmasi Cadangan",
+      "message": "Mohon Konfirmasi Kembali Akses ke Folder Cadangan Lokal Screenity Anda"
+   },
+   "backupsDescription1": {
+      "description": "Deskripsi Cadangan",
+      "message": "Simpan salinan dari semua rekaman yang Anda buat. Jika Anda tidak mengatur cadangan, rekaman Anda hanya akan disimpan saat Anda memutuskan untuk mengunduhnya."
+   },
+   "backupsDescription2": {
+      "description": "Deskripsi Cadangan",
+      "message": "Anda mungkin perlu membuat folder baru terlebih dahulu jika Anda mencoba menyimpannya di folder seperti 'Unduhan' atau folder sistem lainnya."
+   },
+   "backupsNotNow": {
+      "description": "Tombol Tidak Sekarang",
+      "message": "Tidak Sekarang"
+   },
+   "backupsOnDescription": {
+      "description": "Deskripsi Cadangan Aktif",
+      "message": "Untuk menghindari permintaan izin setiap kali Anda merekam, kami sarankan Anda menjaga tab ini tetap terbuka."
+   },
+   "backupsOnTitle": {
+      "description": "Judul Cadangan Aktif",
+      "message": "Rekaman Anda Sedang Disinkronkan Secara Lokal"
+   },
+   "backupsSelectFolder": {
+      "description": "Tombol Pilih Folder",
+      "message": "Pilih Folder"
+   },
+   "backupsStop": {
+      "description": "Tombol Hentikan Cadangan",
+      "message": "Hentikan Semua Cadangan Rekaman"
+   },
+   "backupsTitle": {
+      "description": "Judul Cadangan",
+      "message": "Konfigurasi Cadangan Lokal untuk Rekaman Screenity Anda"
+   },
+   "backupsToggle": {
+      "description": "Label Aktifkan/Nonaktifkan Cadangan",
+      "message": "Membuat Cadangan Rekaman"
+   },
+   "blurModeToast": {
+      "description": "Pemberitahuan tentang mode blur",
+      "message": "Mode blur"
+   },
+   "blurTypeLabel": {
+      "description": "Label latar belakang blur",
+      "message": "Blur"
+   },
+   "cameraType": {
+      "description": "Label jenis perekaman kamera pada popup",
+      "message": "Kamera"
+   },
+   "cancelRecordingTooltip": {
+      "description": "Petunjuk untuk membatalkan perekaman",
+      "message": "Batal perekaman"
+   },
+   "chromePermissionsModalAction": {
+      "description": "Aksi modal Izin",
+      "message": "Aktifkan perekaman layar"
+   },
+   "chromePermissionsModalCancel": {
+      "description": "Batal modal Izin",
+      "message": "Batal"
+   },
+   "chromePermissionsModalDescription": {
+      "description": "Deskripsi modal Izin",
+      "message": "Untuk mengaktifkan perekaman layar, Anda harus memberikan izin kepada Screenity untuk menangkap layar Anda ketika diminta."
+   },
+   "chromePermissionsModalTitle": {
+      "description": "Judul modal Izin",
+      "message": "Screenity tidak memiliki izin untuk merekam layar Anda"
+   },
+   "clearBlurredElementsTooltip": {
+      "description": "Petunjuk untuk menghapus semua elemen yang diblur",
+      "message": "Hapus semua elemen yang diblur"
+   },
+   "clearCanvasTooltip": {
+      "description": "Petunjuk untuk menghapus kanvas",
+      "message": "Hapus kanvas"
+   },
+   "clearSpaceButton": {
+      "description": "Tombol Hapus Rekaman Sebelumnya",
+      "message": "Hapus Rekaman Sebelumnya"
+   },
+   "clickHereDrawOnboarding": {
+      "description": "Panduan Klik di sini",
+      "message": "Klik di sini untuk menggambar"
+   },
+   "countdownLabel": {
+      "description": "Label hitung mundur",
+      "message": "Hitung mundur"
+   },
+   "countdownMessage": {
+      "description": "Pesan hitungan mundur",
+      "message": "Tenang. Klik di mana saja untuk menghentikan hitungan mundur."
+   },
+   "cropButtonDescription": {
+      "description": "Label Potong",
+      "message": "Potong dan ubah ukuran video"
+   },
+   "cropButtonTitle": {
+      "description": "Tombol Potong label",
+      "message": "Potong"
+   },
+   "croppingInfoDescription": {
+      "description": "Deskripsi info potong",
+      "message": "Upgrade untuk pemrosesan yang lebih cepat"
+   },
+   "croppingInfoTitle": {
+      "description": "Judul info potong",
+      "message": "Penggunaan alat potong mungkin memerlukan waktu"
+   },
+   "customAreaLabel": {
+      "description": "Label sakelar area kustom",
+      "message": "Atur area untuk direkam"
+   },
+   "customAreaRecordingDisabledAction": {
+      "description": "Tindakan peringatan perekaman area kustom dinonaktifkan pada popup untuk versi Chrome yang lebih lama dari 104",
+      "message": "Perbarui"
+   },
+   "customAreaRecordingDisabledDescription": {
+      "description": "Deskripsi peringatan perekaman area kustom dinonaktifkan pada popup untuk versi Chrome yang lebih lama dari 104",
+      "message": "Perbarui versi Chrome ke 110+"
+   },
+   "customAreaRecordingDisabledTitle": {
+      "description": "Peringatan perekaman area kustom dinonaktifkan pada popup untuk versi Chrome yang lebih lama dari 104",
+      "message": "Perekaman area kustom dinonaktifkan"
+   },
+   "disableCameraTooltip": {
+      "description": "Petunjuk untuk mematikan kamera",
+      "message": "Matikan kamera"
+   },
+   "disableMicrophoneTooltip": {
+      "description": "Petunjuk untuk mematikan mikrofon",
+      "message": "Matikan mikrofon"
+   },
+   "discardModalDescription": {
+      "description": "Deskripsi modal Membuang Perekaman",
+      "message": "Progress video Anda saat ini akan hilang."
+   },
+   "discardModalDiscard": {
+      "description": "Tombol membuang modal Membuang Perekaman",
+      "message": "Membuang perekaman"
+   },
+   "discardModalResume": {
+      "description": "Tombol lanjutkan modal Membuang Perekaman",
+      "message": "Lanjutkan perekaman"
+   },
+   "discardModalTitle": {
+      "description": "Judul modal Membuang Perekaman",
+      "message": "Apakah Anda yakin ingin membuang perekaman?"
+   },
+   "downloadForTroubleshootingOption": {
+      "description": "Pilihan unduhan untuk perbaikan masalah",
+      "message": "Unduh data untuk perbaikan masalah"
+   },
+   "downloadGIFButtonDescription": {
+      "description": "Label Unduh GIF",
+      "message": "Ekspor GIF (maksimal 30 detik)"
+   },
+   "downloadGIFButtonTitle": {
+      "description": "Tombol Unduh GIF label",
+      "message": "Unduh sebagai .gif"
+   },
+   "downloadMP4ButtonDescription": {
+      "description": "Label Unduh MP4",
+      "message": "Ekspor video .mp4 (direkomendasikan)"
+   },
+   "downloadMP4ButtonTitle": {
+      "description": "Tombol Unduh MP4 label",
+      "message": "Unduh sebagai .mp4"
+   },
+   "downloadWEBMButtonDescription": {
+      "description": "Label Unduh WEBM",
+      "message": "Ekspor video .webm"
+   },
+   "downloadWEBMButtonTitle": {
+      "description": "Tombol Unduh WEBM label",
+      "message": "Unduh sebagai .webm"
+   },
+   "downloadingLabel": {
+      "description": "Label Mengunduh",
+      "message": "Mengunduh..."
+   },
+   "drawingModeToast": {
+      "description": "Pemberitahuan tentang mode menggambar",
+      "message": "Mode menggambar"
+   },
+   "editButtonDescription": {
+      "description": "Label Potong",
+      "message": "Potong, potong, atau matikan suara video"
+   },
+   "editButtonTitle": {
+      "description": "Tombol Potong di editor",
+      "message": "Edit video"
+   },
+   "enableCameraTooltip": {
+      "description": "Petunjuk untuk menghidupkan kamera",
+      "message": "Hidupkan kamera"
+   },
+   "enableMicrophoneTooltip": {
+      "description": "Petunjuk untuk menghidupkan mikrofon",
+      "message": "Hidupkan mikrofon"
+   },
+   "eraserToolTooltip": {
+      "description": "Petunjuk untuk alat penghapus",
+      "message": "Alat penghapus"
+   },
+   "extDesc": {
+      "description": "Deskripsi ekstensi",
+      "message": "Perekam layar terbaik gratis tanpa batasan. Tangkap, beri anotasi, zoom, kaburkan, sunting video, dan banyak lagi - tanpa perlu masuk, & ramah privasi."
+   },
+   "extName": {
+      "description": "Nama ekstensi",
+      "message": "Screenity - Perekam Layar & Alat Anotasi"
+   },
+   "extensionNotSupportedDescription": {
+      "description": "Deskripsi Ekstensi Tidak Didukung di Tab",
+      "message": "Screenity tidak mendukung di tab sebelumnya Anda. Meskipun begitu, Anda masih bisa memulai perekaman di sini dan kemudian beralih ke tab lain, tetapi kamera dan toolbar Anda tidak akan terlihat."
+   },
+   "extensionNotSupportedTitle": {
+      "description": "Judul Ekstensi Tidak Didukung di Tab",
+      "message": "Ekstensi Tidak Didukung di Halaman"
+   },
+   "finishRecordingTooltip": {
+      "description": "Petunjuk untuk menyelesaikan perekaman",
+      "message": "Selesaikan perekaman"
+   },
+   "flipCameraLabel": {
+      "description": "Label sakelar putar kamera",
+      "message": "Putar kamera"
+   },
+   "followForUpdates": {
+      "description": "Tombol Ikuti untuk pembaruan",
+      "message": "Ikuti untuk pembaruan"
+   },
+   "getHelpNav": {
+      "description": "Elemen Navigasi Bantuan",
+      "message": "Pusat Bantuan"
+   },
+   "havingIssuesButton": {
+      "description": "Tombol masalah di editor",
+      "message": "Mengalami masalah?"
+   },
+   "havingIssuesModalButton": {
+      "description": "Tombol modal masalah di editor",
+      "message": "Unduh data video mentah"
+   },
+   "havingIssuesModalButton2": {
+      "description": "Tombol kedua dalam modal masalah di editor",
+      "message": "Laporkan bug"
+   },
+   "havingIssuesModalDescription": {
+      "description": "Deskripsi modal masalah di editor",
+      "message": "Jika Anda telah menyelesaikan rekaman Anda dan mendapati diri Anda berada di halaman ini tanpa melihat video Anda, Anda dapat mencoba mengunduh data video mentah jika tersedia. Anda juga dapat menghubungi kami dan mengirimkan laporan bug."
+   },
+   "havingIssuesModalTitle": {
+      "description": "Judul modal masalah di editor",
+      "message": "Tidak dapat melihat rekaman Anda?"
+   },
+   "heightLabel": {
+      "description": "Label tinggi untuk properti",
+      "message": "Tinggi"
+   },
+   "helpPopup": {
+      "description": "Tombol Popup Bantuan",
+      "message": "Bantuan"
+   },
+   "hideToolbarLabel": {
+      "description": "Label sembunyikan toolbar",
+      "message": "Sembunyikan toolbar"
+   },
+   "hideUIAlerts": {
+      "description": "Tombol Sembunyikan notifikasi UI",
+      "message": "Sembunyikan notifikasi UI"
+   },
+   "highestQuality": {
+      "description": "Label untuk mengganti kualitas tertinggi di popup",
+      "message": "Kualitas Tertinggi"
+   },
+   "highlightClicksTooltip": {
+      "description": "Petunjuk untuk sorotan klik",
+      "message": "Sorot klik"
+   },
+   "highlightCursorTooltip": {
+      "description": "Petunjuk untuk sorotan kursor",
+      "message": "Sorotan kursor"
+   },
+   "highlighterToolTooltip": {
+      "description": "Petunjuk untuk alat penyorot",
+      "message": "Alat penyorot"
+   },
+   "imageToolTooltip": {
+      "description": "Petunjuk untuk alat gambar",
+      "message": "Alat gambar"
+   },
+   "learnMoreDot": {
+      "description": "Pelajari lebih lanjut dengan titik",
+      "message": "Pelajari lebih lanjut."
+   },
+   "learnMoreLabel": {
+      "description": "Tombol Pelajari lebih lanjut",
+      "message": "Pelajari lebih lanjut"
+   },
+   "leaveReview": {
+      "description": "Tombol tinggalkan ulasan",
+      "message": "Tinggalkan ulasan"
+   },
+   "leftLabel": {
+      "description": "Label kiri untuk properti",
+      "message": "Kiri"
+   },
+   "maxFPSLabel": {
+      "description": "Label FPS maksimum dalam menu pengaturan",
+      "message": "FPS Maksimum"
+   },
+   "maxResolutionLabel": {
+      "description": "Label resolusi maksimum dalam menu pengaturan",
+      "message": "Resolusi Maksimum"
+   },
+   "maxResolutionTooltip": {
+      "description": "Tooltip Resolusi maksimum di menu pengaturan",
+      "message": "Tidak dapat merekam pada resolusi ini di perangkat Anda"
+   },
+   "mediumStrokeTooltip": {
+      "description": "Petunjuk untuk goresan sedang",
+      "message": "Goresan sedang"
+   },
+   "memoryLimitDescription": {
+      "description": "Deskripsi Batas Memori Tercapai",
+      "message": "Perangkat Anda telah kehabisan memori untuk merekam, sehingga perekaman telah berhenti secara otomatis. Jika Anda ingin merekam lebih lama, Anda dapat mencoba mengurangi kualitas video atau membersihkan beberapa ruang pada perangkat Anda."
+   },
+   "memoryLimitTitle": {
+      "description": "Judul Batas Memori Tercapai",
+      "message": "Batas Memori Tercapai"
+   },
+   "micMutedModalAction": {
+      "description": "Lanjutkan modal Mikrofon dimatikan",
+      "message": "Ya, lanjutkan"
+   },
+   "micMutedModalCancel": {
+      "description": "Batal modal Mikrofon dimatikan",
+      "message": "Batal"
+   },
+   "micMutedModalDescription": {
+      "description": "Deskripsi modal Mikrofon dimatikan",
+      "message": "Untuk menyertakan audio dalam perekaman Anda, Anda perlu mengaktifkan kembali mikrofon Anda. Apakah Anda ingin melanjutkan tanpa audio?"
+   },
+   "micMutedModalTitle": {
+      "description": "Judul modal Mikrofon dimatikan",
+      "message": "Mikrofon Anda dimatikan"
+   },
+   "micOffToast": {
+      "description": "Judul toast Mikrofon dimatikan",
+      "message": "Mikrofon dimatikan"
+   },
+   "micOnToast": {
+      "description": "Judul toast Mikrofon diaktifkan",
+      "message": "Mikrofon diaktifkan"
+   },
+   "micReminderPopup": {
+      "description": "Popup Pengingat mikrofon",
+      "message": "Peringatan mikrofon mati"
+   },
+   "mockupType": {
+      "description": "Label jenis perekaman mockup pada popup",
+      "message": "Mockup"
+   },
+   "moreColorsTooltip": {
+      "description": "Petunjuk untuk warna lebih banyak",
+      "message": "Warna lebih banyak"
+   },
+   "noCameraDropdownLabel": {
+      "description": "Tidak ada kamera yang dipilih",
+      "message": "Tidak ada kamera"
+   },
+   "noCameraPermissionsTooltip": {
+      "description": "Petunjuk untuk tidak ada izin kamera",
+      "message": "Tidak ada izin kamera"
+   },
+   "noConnectionLabel": {
+      "description": "Label Tidak ada koneksi",
+      "message": "Tidak ada koneksi"
+   },
+   "noMicrophoneDropdownLabel": {
+      "description": "Tidak ada mikrofon yang dipilih",
+      "message": "Tidak ada mikrofon"
+   },
+   "noMicrophonePermissionsTooltip": {
+      "description": "Petunjuk untuk tidak ada izin mikrofon",
+      "message": "Tidak ada izin mikrofon"
+   },
+   "noRecordingFound": {
+      "description": "Peringatan tidak ada rekaman ditemukan di editor",
+      "message": "Tidak ada rekaman yang ditemukan, maaf :("
+   },
+   "noShowAgain": {
+      "description": "Tombol Jangan tampilkan lagi",
+      "message": "Jangan tampilkan lagi"
+   },
+   "noneDropdownLabel": {
+      "description": "Tidak ada perangkat yang dipilih",
+      "message": "Tidak ada"
+   },
+   "notAvailableLabel": {
+      "description": "Label Tidak tersedia",
+      "message": "Tidak tersedia"
+   },
+   "notEnoughRAM": {
+      "description": "Label 'Tidak cukup RAM' dalam menu pengaturan",
+      "message": "Tidak cukup RAM"
+   },
+   "notEnoughSpaceDescription": {
+      "description": "Deskripsi Ruang Tidak Cukup",
+      "message": "Screenity memerlukan setidaknya 1 GB ruang kosong untuk merekam. Silakan mengosongkan beberapa ruang pada perangkat Anda dan coba lagi."
+   },
+   "notEnoughSpaceTitle": {
+      "description": "Judul Ruang Tidak Cukup",
+      "message": "Ruang Tidak Cukup"
+   },
+   "offLabel": {
+      "description": "Label Mati pada dropdown",
+      "message": "Mati"
+   },
+   "offlineLabelDescription": {
+      "description": "Deskripsi label Offline",
+      "message": "Beberapa fitur tidak tersedia sampai Anda terhubung kembali"
+   },
+   "offlineLabelTitle": {
+      "description": "Label Offline",
+      "message": "Anda saat ini offline"
+   },
+   "offlineLabelTryAgain": {
+      "description": "Tombol Coba lagi label Offline",
+      "message": "Coba lagi"
+   },
+   "overLimitLabelDescription": {
+      "description": "Deskripsi batas lebih dari 5 menit dalam editor",
+      "message": "Pengeditan dan ekspor ke format MP4 tidak tersedia"
+   },
+   "overLimitLabelTitle": {
+      "description": "Label batas lebih dari 5 menit dalam editor",
+      "message": "Video terlalu panjang untuk diproses secara lokal"
+   },
+   "overLimitModalButton": {
+      "description": "Tombol modal batas lebih dari 5 menit",
+      "message": "Saya mengerti risikonya, coba saja"
+   },
+   "overLimitModalDescription": {
+      "description": "Deskripsi modal batas lebih dari 5 menit",
+      "message": "Karena Screenity sepenuhnya privat dan berjalan secara lokal, ia dibatasi oleh perangkat keras perangkat Anda. Memproses video sepanjang ini akan memakan waktu terlalu lama dan sangat intensif dalam penggunaan sumber daya. Jangan khawatir, Anda masih dapat mengunduh file WEBM atau rekaman mentah, tetapi pengeditan dan ekspor ke MP4 tidak tersedia. Namun demikian, Anda masih dapat mencoba memproses video ini jika Anda memahami risikonya."
+   },
+   "overLimitModalLearnMore": {
+      "description": "Tautan 'Pelajari lebih lanjut' dalam modal batas lebih dari 5 menit dengan titik",
+      "message": "Pelajari lebih lanjut tentang pengolahan video panjang."
+   },
+   "overLimitModalTitle": {
+      "description": "Judul modal batas lebih dari 5 menit",
+      "message": "Video terlalu panjang untuk diproses di perangkat Anda"
+   },
+   "pauseRecordingTooltip": {
+      "description": "Petunjuk untuk menjeda perekaman",
+      "message": "Jeda perekaman"
+   },
+   "pausedRecordingToast": {
+      "description": "Judul modal Perekaman dijeda",
+      "message": "Perekaman dijeda. Tekan tombol putar untuk melanjutkan."
+   },
+   "penToolTooltip": {
+      "description": "Petunjuk untuk alat pena",
+      "message": "Alat pena"
+   },
+   "permissionsModalDescription": {
+      "description": "Deskripsi modal peringatan izin kamera/mikrofon",
+      "message": "Sepertinya Screenity tidak dapat mengakses kamera atau mikrofon Anda. Pastikan untuk mengizinkan akses dengan mengklik ikon kamera di bilah alamat."
+   },
+   "permissionsModalDismiss": {
+      "description": "Tombol abaikan modal peringatan izin kamera/mikrofon",
+      "message": "Abaikan"
+   },
+   "permissionsModalNoShowAgain": {
+      "description": "Tombol tolak modal Izin",
+      "message": "Jangan tampilkan lagi"
+   },
+   "permissionsModalReview": {
+      "description": "Tombol Ulasan Izin",
+      "message": "Ulasan Izin"
+   },
+   "permissionsModalTitle": {
+      "description": "Judul modal peringatan izin kamera/mikrofon",
+      "message": "Periksa izin Anda"
+   },
+   "preparingLabel": {
+      "description": "Label Persiapan",
+      "message": "Persiapan video, harap tunggu..."
+   },
+   "processingBannerEditor": {
+      "description": "Banner pemrosesan di editor",
+      "message": "Video sedang diproses, pemutaran mungkin tidak akurat atau terputus."
+   },
+   "pushToTalkLabel": {
+      "description": "Label sakelar Tekan untuk berbicara",
+      "message": "Tekan untuk berbicara"
+   },
+   "rawRecordingButtonDescription": {
+      "description": "Label Unduh berkas perekaman mentah",
+      "message": "Ekspor data perekaman asli"
+   },
+   "rawRecordingButtonTitle": {
+      "description": "Tombol Unduh berkas perekaman mentah",
+      "message": "Unduh berkas video mentah"
+   },
+   "rawRecordingModalButton": {
+      "description": "Tombol modal berkas perekaman mentah",
+      "message": "Unduh"
+   },
+   "rawRecordingModalDescription": {
+      "description": "Deskripsi modal berkas perekaman mentah",
+      "message": "Berkas video mentah adalah berkas video asli yang direkam oleh Screenity. Video ini tidak diproses atau diedit, sehingga mungkin sangat besar dan mungkin tidak dapat diputar di semua perangkat. Jika Anda mengalami masalah dengan video yang diproses, Anda dapat menggunakan berkas ini untuk memulihkan video Anda."
+   },
+   "rawRecordingModalTitle": {
+      "description": "Judul modal berkas perekaman mentah",
+      "message": "Unduh berkas video mentah"
+   },
+   "recordAudioWarningMacDescription": {
+      "description": "Deskripsi Peringatan Audio untuk macOS",
+      "message": "Di macOS, Anda hanya dapat merekam audio dari tab. Pilih opsi 'Tab Chrome' dan pastikan 'Bagikan juga audio tab' diaktifkan."
+   },
+   "recordAudioWarningMacTitle": {
+      "description": "Judul Peringatan Audio untuk macOS",
+      "message": "Merekam Audio dari Komputer"
+   },
+   "recordAudioWarningOtherDescription": {
+      "description": "Deskripsi Peringatan Audio untuk Sistem Lainnya",
+      "message": "Pastikan Anda mengaktifkan opsi 'Bagikan audio sistem' jika Anda ingin merekam audio dari komputer. Jika Anda tidak melihat opsi ini, coba perbarui Chrome atau beralih ke opsi merekam tab."
+   },
+   "recordAudioWarningOtherTitle": {
+      "description": "Judul Peringatan Audio untuk Sistem Lainnya",
+      "message": "Merekam Audio dari Komputer"
+   },
+   "recordButtonInProgressLabel": {
+      "description": "Label tombol rekam dalam proses",
+      "message": "Memulai merekam..."
+   },
+   "recordButtonLabel": {
+      "description": "Label tombol rekam",
+      "message": "Mulai merekam"
+   },
+   "recordButtonNoCameraLabel": {
+      "description": "Label tombol rekam saat dalam mode kamera dan tidak ada kamera yang dipilih",
+      "message": "Atur kamera untuk merekam"
+   },
+   "recordTab": {
+      "description": "Label tab Rekam pada popup",
+      "message": "Rekam"
+   },
+   "recorderSelectDescription": {
+      "description": "Deskripsi halaman perekaman",
+      "message": "Simpan tab ini terbuka. Ini akan ditutup setelah perekaman Anda disimpan."
+   },
+   "recorderSelectProgressTitle": {
+      "description": "Judul halaman perekaman saat merekam",
+      "message": "Merekam..."
+   },
+   "recorderSelectTitle": {
+      "description": "Judul halaman perekaman",
+      "message": "Pilih apa yang ingin Anda rekam"
+   },
+   "recoveryModeTitle": {
+      "description": "Judul Mode Pemulihan",
+      "message": "Mode Pemulihan"
+   },
+   "redoLabel": {
+      "description": "Label ulangi",
+      "message": "Ulangi"
+   },
+   "redoTooltip": {
+      "description": "Petunjuk untuk mengulangi",
+      "message": "Ulangi"
+   },
+   "regionHeightLabel": {
+      "description": "Label tinggi daerah",
+      "message": "Tinggi"
+   },
+   "regionWidthLabel": {
+      "description": "Label lebar daerah",
+      "message": "Lebar"
+   },
+   "replaceAudioEditor": {
+      "description": "Tombol Ganti audio di editor",
+      "message": "Ganti audio yang ada"
+   },
+   "resizeWindowLabel": {
+      "description": "Label Ubah Ukuran Jendela di menu pengaturan",
+      "message": "Ubah Ukuran Jendela"
+   },
+   "restartModalDescription": {
+      "description": "Deskripsi modal Memulai Ulang Perekaman",
+      "message": "Progress video Anda saat ini akan hilang."
+   },
+   "restartModalRestart": {
+      "description": "Tombol memulai ulang modal Memulai Ulang Perekaman",
+      "message": "Memulai ulang perekaman"
+   },
+   "restartModalResume": {
+      "description": "Tombol lanjutkan modal Memulai Ulang Perekaman",
+      "message": "Lanjutkan perekaman"
+   },
+   "restartModalTitle": {
+      "description": "Judul modal Memulai Ulang Perekaman",
+      "message": "Apakah Anda yakin ingin memulai ulang perekaman?"
+   },
+   "restartRecordingTooltip": {
+      "description": "Petunjuk untuk memulai ulang perekaman",
+      "message": "Mulai ulang perekaman"
+   },
+   "restoreRecording": {
+      "description": "Tombol untuk mengembalikan rekaman terakhir di popup",
+      "message": "Kembalikan Rekaman Terakhir"
+   },
+   "resumeRecordingTooltip": {
+      "description": "Petunjuk untuk melanjutkan perekaman",
+      "message": "Lanjutkan perekaman"
+   },
+   "sandboxAdvancedTitle": {
+      "description": "Bagian Lanjutan pada halaman editor sandbox",
+      "message": "Lanjutan"
+   },
+   "sandboxAudioDragAndDrop": {
+      "description": "Seret dan lepaskan file audio di halaman editor sandbox",
+      "message": "Seret dan lepaskan file audio Anda"
+   },
+   "sandboxAudioOrBrowse": {
+      "description": "Atau klik untuk mencari file audio di halaman editor sandbox",
+      "message": "Atau klik untuk mencari"
+   },
+   "sandboxAudioSettingsTitle": {
+      "description": "Judul pengaturan audio di halaman editor sandbox",
+      "message": "Pengaturan"
+   },
+   "sandboxAudioUpdateButton": {
+      "description": "Tombol perbarui audio di halaman editor sandbox",
+      "message": "Perbarui"
+   },
+   "sandboxAudioVolumeLabel": {
+      "description": "Label volume audio di halaman editor sandbox",
+      "message": "Volume"
+   },
+   "sandboxCropTitle": {
+      "description": "Judul potong di halaman editor sandbox",
+      "message": "Potong"
+   },
+   "sandboxEditTitle": {
+      "description": "Judul Edit di halaman editor Sandbox",
+      "message": "Edit"
+   },
+   "sandboxEditorCancelButton": {
+      "description": "Tombol batal di halaman editor sandbox",
+      "message": "Batal"
+   },
+   "sandboxEditorCutButton": {
+      "description": "Tombol potong bagian di halaman editor sandbox",
+      "message": "Potong bagian"
+   },
+   "sandboxEditorCutProgressButton": {
+      "description": "Tombol potong bagian di halaman editor sandbox saat memotong",
+      "message": "Memotong..."
+   },
+   "sandboxEditorMainTitle": {
+      "description": "Judul navigasi halaman editor sandbox",
+      "message": "Editor"
+   },
+   "sandboxEditorMuteButton": {
+      "description": "Tombol bisu di halaman editor sandbox",
+      "message": "Bisukan audio"
+   },
+   "sandboxEditorMuteProgressButton": {
+      "description": "Tombol bisu di halaman editor sandbox saat mematikan",
+      "message": "Mematikan..."
+   },
+   "sandboxEditorResetButton": {
+      "description": "Tombol atur ulang di halaman editor sandbox",
+      "message": "Atur ulang"
+   },
+   "sandboxEditorRevertButton": {
+      "description": "Tombol kembali di halaman editor sandbox",
+      "message": "Kembalikan ke asli"
+   },
+   "sandboxEditorSaveButton": {
+      "description": "Tombol simpan di halaman editor sandbox",
+      "message": "Simpan perubahan"
+   },
+   "sandboxEditorSaveProgressButton": {
+      "description": "Tombol simpan di halaman editor sandbox saat menyimpan",
+      "message": "Menyimpan..."
+   },
+   "sandboxEditorTooSmallInfo": {
+      "description": "Info tentang editor yang terlalu kecil",
+      "message": "Edit mungkin tidak akurat untuk rentang waktu singkat karena interval antara bingkai."
+   },
+   "sandboxEditorTrimButton": {
+      "description": "Tombol potong di halaman editor sandbox",
+      "message": "Potong video"
+   },
+   "sandboxEditorTrimInfo": {
+      "description": "Info tentang pemangkasan di halaman editor sandbox",
+      "message": "Seret pegangan dan gunakan tombol di sebelah kiri untuk mengedit bagian yang dipilih."
+   },
+   "sandboxEditorTrimProgressButton": {
+      "description": "Tombol potong di halaman editor sandbox saat memotong",
+      "message": "Memotong..."
+   },
+   "sandboxExportTitle": {
+      "description": "Judul Ekspor di halaman editor Sandbox",
+      "message": "Ekspor"
+   },
+   "sandboxProgressDescription": {
+      "description": "Deskripsi halaman sandbox saat merekam / menyimpan",
+      "message": "Simpan tab ini terbuka. Ini akan diperbarui dengan perekaman Anda saat sudah siap."
+   },
+   "sandboxProgressTitle": {
+      "description": "Judul halaman sandbox saat merekam / menyimpan",
+      "message": "Mempersiapkan perekaman..."
+   },
+   "sandboxSaveTitle": {
+      "description": "Judul Simpan di halaman editor Sandbox",
+      "message": "Simpan"
+   },
+   "saveDriveButtonDescription": {
+      "description": "Label Simpan ke Google Drive",
+      "message": "Simpan versi saat ini ke Google Drive"
+   },
+   "saveDriveButtonTitle": {
+      "description": "Tombol Simpan ke Google Drive",
+      "message": "Simpan ke Drive"
+   },
+   "savingDriveLabel": {
+      "description": "Label Menyimpan ke Google Drive",
+      "message": "Menyimpan..."
+   },
+   "screenTooSmallTooltip": {
+      "description": "Tooltip Layar terlalu kecil di menu pengaturan",
+      "message": "Layar terlalu kecil untuk resolusi ini"
+   },
+   "screenType": {
+      "description": "Label jenis perekaman layar pada popup",
+      "message": "Layar"
+   },
+   "selectSourceDropdownPlaceholder": {
+      "description": "Pilih tempat untuk sumber",
+      "message": "Pilih sumber"
+   },
+   "selectToolTooltip": {
+      "description": "Petunjuk untuk memilih alat",
+      "message": "Pilih alat"
+   },
+   "setupCompleteDescription": {
+      "description": "Deskripsi pengaturan selesai",
+      "message": "Anda sekarang dapat mulai merekam di sini atau di tab lain."
+   },
+   "setupCompleteTitle": {
+      "description": "Judul pengaturan selesai",
+      "message": "Keren! Anda sudah siap"
+   },
+   "setupStep1After": {
+      "description": "Langkah pengaturan 1, setelah ikon. Diperlukan spasi di awal.",
+      "message": " ekstensi"
+   },
+   "setupStep1Before": {
+      "description": "Langkah pengaturan 1, sebelum ikon. Diperlukan spasi di akhir.",
+      "message": "1- Klik ikon "
+   },
+   "setupStep2After": {
+      "description": "Langkah pengaturan 2, setelah ikon. Diperlukan spasi di awal.",
+      "message": " pin"
+   },
+   "setupStep2Before": {
+      "description": "Langkah pengaturan 2, sebelum ikon. Diperlukan spasi di akhir.",
+      "message": "2- Tekan ikon "
+   },
+   "setupStep3After": {
+      "description": "Langkah pengaturan 3, setelah ikon. Diperlukan spasi di awal.",
+      "message": " Screenity untuk memulai"
+   },
+   "setupStep3Before": {
+      "description": "Langkah pengaturan 3, sebelum ikon. Diperlukan spasi di akhir.",
+      "message": "3- Klik ikon "
+   },
+   "setupTitle": {
+      "description": "Judul langkah pengaturan",
+      "message": "Mulailah dengan Screenity dalam tiga langkah sederhana:"
+   },
+   "shapeToolTooltip": {
+      "description": "Petunjuk untuk alat bentuk",
+      "message": "Alat bentuk"
+   },
+   "shareModalSandboxButton": {
+      "description": "Kotak masuk modal Bagikan di halaman editor Sandbox",
+      "message": "Gabung dalam daftar tunggu"
+   },
+   "shareModalSandboxDescription": {
+      "description": "Deskripsi modal Bagikan di halaman editor Sandbox",
+      "message": "Segera hadir! Tinggalkan email Anda untuk tetap diperbarui dan mendapatkan pemberitahuan saat berbagi tersedia."
+   },
+   "shareModalSandboxTitle": {
+      "description": "Judul modal Bagikan di halaman editor Sandbox",
+      "message": "Bagikan video Anda dengan orang lain"
+   },
+   "shareSandboxButton": {
+      "description": "Tombol Bagikan di halaman editor Sandbox",
+      "message": "Bagikan video"
+   },
+   "showMoreOptionsLabel": {
+      "description": "Label tampilkan opsi lebih lanjut",
+      "message": "Tampilkan opsi lebih lanjut"
+   },
+   "signInDriveLabel": {
+      "description": "Masuk ke Google Drive label",
+      "message": "Masuk dan simpan ke Drive"
+   },
+   "signOutDriveLabel": {
+      "description": "Label Keluar dari Google Drive",
+      "message": "Keluar dari Drive"
+   },
+   "spotlightCursorTooltip": {
+      "description": "Tooltip Kursor Spotlight",
+      "message": "Kursor Spotlight"
+   },
+   "stayInPagePopup": {
+      "description": "Popup Tetap di halaman",
+      "message": "Tetap di halaman saat merekam"
+   },
+   "stopRecording": {
+      "description": "Tombol Hentikan perekaman di layar perekaman",
+      "message": "Hentikan perekaman"
+   },
+   "streamErrorModalDescription": {
+      "description": "Deskripsi modal kesalahan stream",
+      "message": "Sepertinya ada kesalahan saat memulai perekaman. Restart browser Anda dan coba lagi. Jika masalah masih berlanjut, silakan hubungi kami di support@screenity.io."
+   },
+   "streamErrorModalTitle": {
+      "description": "Judul modal kesalahan stream",
+      "message": "Kesalahan saat memulai perekaman"
+   },
+   "systemAudioLabel": {
+      "description": "Label audio sistem/tab",
+      "message": "Sertakan audio sistem"
+   },
+   "tabType": {
+      "description": "Label jenis perekaman area tab pada popup",
+      "message": "Area tab"
+   },
+   "textToolTooltip": {
+      "description": "Petunjuk untuk alat teks",
+      "message": "Alat teks"
+   },
+   "thickStrokeTooltip": {
+      "description": "Petunjuk untuk goresan tebal",
+      "message": "Goresan tebal"
+   },
+   "thinStrokeTooltip": {
+      "description": "Petunjuk untuk goresan tipis",
+      "message": "Goresan tipis"
+   },
+   "toggleBlurToolTooltip": {
+      "description": "Petunjuk untuk mengaktifkan/menonaktifkan alat blur",
+      "message": "Hidupkan/Matikan alat blur"
+   },
+   "toggleCursorOptionsTooltip": {
+      "description": "Petunjuk untuk mengaktifkan/menonaktifkan opsi kursor",
+      "message": "Hidupkan/Matikan opsi kursor"
+   },
+   "toggleDrawingToolsTooltip": {
+      "description": "Petunjuk untuk mengaktifkan/menonaktifkan alat gambar",
+      "message": "Hidupkan/Matikan alat gambar"
+   },
+   "toggleFillTooltip": {
+      "description": "Petunjuk untuk mengaktifkan/menonaktifkan isian",
+      "message": "Hidupkan/Matikan isian"
+   },
+   "togglePictureinPictureModeTooltip": {
+      "description": "Petunjuk untuk mengaktifkan/menonaktifkan mode gambar dalam gambar",
+      "message": "Hidupkan/Matikan mode gambar dalam gambar"
+   },
+   "toolbarHoverOnly": {
+      "description": "Tombol Hanya tampilkan toolbar saat dihover",
+      "message": "Sembunyikan toolbar saat tidak digunakan"
+   },
+   "topLabel": {
+      "description": "Label atas untuk properti",
+      "message": "Atas"
+   },
+   "troubleShootButtonDescription": {
+      "description": "Label Penyelesaian Masalah",
+      "message": "Pulihkan video Anda dan selesaikan masalah lainnya"
+   },
+   "troubleshootButtonTitle": {
+      "description": "Tombol Penyelesaian Masalah",
+      "message": "Dapatkan bantuan untuk perekaman Anda"
+   },
+   "troubleshootModalButton": {
+      "description": "Tombol modal Penyelesaian Masalah",
+      "message": "Unduh"
+   },
+   "troubleshootModalDescription": {
+      "description": "Deskripsi modal Penyelesaian Masalah",
+      "message": "Setelah mengunduh, kirim berkas ini ke support@screenity.io dengan informasi relevan. Kami akan menggunakan data ini untuk membantu Anda menyelesaikan masalah dengan ekstensi dan memulihkan video Anda jika memungkinkan."
+   },
+   "troubleshootModalTitle": {
+      "description": "Judul modal Penyelesaian Masalah",
+      "message": "Unduh informasi sistem dan data video untuk penyelesaian masalah"
+   },
+   "understoodButton": {
+      "description": "Tombol Dimengerti",
+      "message": "Dimengerti"
+   },
+   "undoLabel": {
+      "description": "Label urungkan",
+      "message": "Urungkan"
+   },
+   "undoTooltip": {
+      "description": "Petunjuk untuk membatalkan",
+      "message": "Batalkan"
+   },
+   "updateAnnouncementButton": {
+      "description": "Tombol pengumuman pembaruan untuk pengguna yang sudah ada",
+      "message": "Mulai sekarang"
+   },
+   "updateAnnouncementDescription": {
+      "description": "Deskripsi pengumuman pembaruan untuk pengguna yang sudah ada",
+      "message": "Kami memperkenalkan tampilan baru dan banyak fitur menarik, tetapi jangan khawatir, ini masih merupakan perluasan gratis, pribadi, dan open source yang sama yang Anda kenal dan cintai."
+   },
+   "updateAnnouncementLearnMore": {
+      "description": "Tautan pelajari lebih lanjut pengumuman pembaruan untuk pengguna yang sudah ada",
+      "message": "Pelajari lebih lanjut tentang pembaruan."
+   },
+   "updateAnnouncementTitle": {
+      "description": "Judul pengumuman pembaruan untuk pengguna yang sudah ada",
+      "message": "Selamat datang di Screenity yang baru!"
+   },
+   "updateChromeLabelDescription": {
+      "description": "Deskripsi label Perbarui Chrome",
+      "message": "Perbarui untuk mengakses lebih banyak fitur"
+   },
+   "updateChromeLabelTitle": {
+      "description": "Label Perbarui Chrome",
+      "message": "Chrome perlu diperbarui"
+   },
+   "videoProcessingLabelDescription": {
+      "description": "Deskripsi Proses video di editor",
+      "message": "Upgrade untuk pengeditan yang lebih cepat"
+   },
+   "videoProcessingLabelTitle": {
+      "description": "Label Proses video di editor",
+      "message": "Video sedang diproses..."
+   },
+   "videosTab": {
+      "description": "Label tab Video pada popup",
+      "message": "Video Anda"
+   },
+   "widthLabel": {
+      "description": "Label lebar untuk properti",
+      "message": "Lebar"
+   },
+   "zoomToPointPopup": {
+      "description": "Popup Perbesar ke titik",
+      "message": "Perbesar ke kursor"
+   }
+}

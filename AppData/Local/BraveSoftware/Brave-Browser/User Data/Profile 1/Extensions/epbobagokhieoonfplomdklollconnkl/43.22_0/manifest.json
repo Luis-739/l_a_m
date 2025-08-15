@@ -1,0 +1,53 @@
+{
+   "action": {
+      "default_popup": "popup.html",
+      "default_title": "Scribbr Citation Generator"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "main.js" ],
+      "matches": [ "https://*/*", "http://*/*" ],
+      "run_at": "document_start"
+   }, {
+      "js": [ "citation-badge.js" ],
+      "matches": [ "https://*.ncbi.nlm.nih.gov/*", "https://*.sciencedirect.com/*", "https://*.researchgate.net/*", "https://*.cdc.gov/*", "https://*.britannica.com/*", "https://*.forbes.com/*", "https://*.investopedia.com/*", "https://*.mayoclinic.org/*", "https://*.nytimes.com/*", "https://*.wikipedia.org/*", "https://*.indeed.com/jobs*", "https://*.indeed.com/cmp/*", "https://*.indeed.com/companies/*", "https://*.indeed.com/career/*", "https://*.indeed.com/career-advice/*", "https://*.linkedin.com/pulse/*", "https://*.linkedin.com/advice/*", "https://*.linkedin.com/learning/*", "https://*.linkedin.com/posts/*", "https://*.psychologytoday.com/*", "https://*.hbr.org/*", "https://*.cnn.com/*", "https://*.proquest.com/*", "https://*.apa.org/*", "https://*.tandfonline.com/*", "https://*.who.int/*" ]
+   }, {
+      "js": [ "docs-widget.js" ],
+      "matches": [ "https://docs.google.com/document/*" ]
+   } ],
+   "description": "Instantly get accurate citations for any webpage in APA, MLA, Chicago, Harvard and any other style with our Citation Generator.",
+   "externally_connectable": {
+      "matches": [ "https://*.scribbr.com/*", "https://*.scribbr.co.uk/*", "https://*.scribbr.nl/*", "https://*.scribbr.fr/*", "https://*.scribbr.de/*", "https://*.scribbr.ch/*", "https://*.scribbr.at/*", "https://*.scribbr.es/*", "https://*.scribbr.dk/*", "https://*.scribbr.it/*", "http://localhost/*" ]
+   },
+   "host_permissions": [ "https://*/*", "http://*/*" ],
+   "icons": {
+      "128": "icon-128.png",
+      "16": "icon-16.png",
+      "32": "icon-32.png",
+      "48": "icon-48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhUArp/+Jvit2MsWhWMxIKF5aqdPwTQS+N5LBfH9SCigUXfZVM3ktOl7HsBZ/VeLN/J6p1s4vCFopyA+J2ADEcNabnK+A8U3d0T59mkI167yujtIFd7kkXMaNLmZKznZBQG8QLuJS7U9WZN7bzpOzr/HQjVB5FXoeNjcW4vbBQq1zK3o+0jn021rhyFaLNT7Zsh0sMX+60frI6YZB+F1rvUA05dRM12lw02r1nVapAeB/D8RhBfYX7YzapW25NWOm4n7oHexdeMrrTSeVfSNM6pAW9agZMhl8xqWYaQf2m04xSSBHNZs8B3HCdKtdebfMEnBbkikjBaqcbKtNIY2BHwIDAQAB",
+   "manifest_version": 3,
+   "name": "Scribbr Citation Generator",
+   "oauth2": {
+      "client_id": "644836939942-votih13bkjneedcathnct2fmgbl5iad5.apps.googleusercontent.com",
+      "scopes": [ "https://www.googleapis.com/auth/documents" ]
+   },
+   "options_page": "settings.html",
+   "permissions": [ "scripting", "tabs", "storage", "identity" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "43.22",
+   "web_accessible_resources": [ {
+      "matches": [ "https://*.ncbi.nlm.nih.gov/*", "https://*.sciencedirect.com/*", "https://*.researchgate.net/*", "https://*.cdc.gov/*", "https://*.britannica.com/*", "https://*.forbes.com/*", "https://*.investopedia.com/*", "https://*.mayoclinic.org/*", "https://*.nytimes.com/*", "https://*.wikipedia.org/*", "https://*.indeed.com/*", "https://*.linkedin.com/*", "https://*.psychologytoday.com/*", "https://*.hbr.org/*", "https://*.cnn.com/*", "https://*.proquest.com/*", "https://*.apa.org/*", "https://*.tandfonline.com/*", "https://*.who.int/*" ],
+      "resources": [ "index.css" ]
+   }, {
+      "matches": [ "https://docs.google.com/*" ],
+      "resources": [ "gdocs.css", "settings.html", "google-docs.html" ]
+   }, {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "pdf-injection.js" ],
+      "use_dynamic_url": true
+   } ]
+}

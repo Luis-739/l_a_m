@@ -1,0 +1,14 @@
+{
+   "aq2bhnmHUYyydIc0Wrl6fbKERW7DYaVu9N+/GhRqlUk=": {
+      "expiry": 1783316177.783541,
+      "mode": "force-https",
+      "sts_include_subdomains": true,
+      "sts_observed": 1751780177.783546
+   },
+   "b9k30js9FxEUX3pd+9Ixeii5JZHQB43fvfzuuu9HMAU=": {
+      "expiry": 1783316178.482251,
+      "mode": "force-https",
+      "sts_include_subdomains": false,
+      "sts_observed": 1751780178.482253
+   }
+}

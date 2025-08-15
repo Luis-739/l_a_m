@@ -1,0 +1,8 @@
+2025-08-14T18:10:06.383 [dwggraph INFO] ======================== Start  dwggraph  ======================== 
+2025-08-14T18:10:06.383 [dwggraph INFO] session-id: 375242e9-d113-47e6-8b2b-3ecc9328992f 
+2025-08-14T18:10:06.383 [dwggraph INFO] upi2: {B3CA6FA7-3041-3390-AEB3-18F9FB78DBFE} 
+2025-08-14T18:10:06.383 [dwggraph INFO] ================================================================== 
+2025-08-14T18:10:06.393 [dwggraph INFO] [ AdIXHandler::IsInstalled ]  Checking if package is Installed 
+2025-08-14T18:10:06.393 [dwggraph INFO] [ InstallOperationLibrary::IsInstalled ]  Checking if package is INSTALLED 
+2025-08-14T18:10:06.431 [dwggraph INFO] [ IOLFileHandler::IsInstalledUninstallMode ]  Checking Package is Installed during Uninstall Mode 
+2025-08-14T18:10:06.435 [dwggraph INFO] [ InstallOperationLibrary::IsInstalled ]  Package is INSTALLED (name: FileHandler upi2: {B3CA6FA7-3041-3390-AEB3-18F9FB78DBFE} ) 

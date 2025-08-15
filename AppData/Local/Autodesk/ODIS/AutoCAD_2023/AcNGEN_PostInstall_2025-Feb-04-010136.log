@@ -1,0 +1,19 @@
+[Info] Command: D:\AutoCAD_2023_English_Win_64bit\x64\acad\AcNGEN.exe install 24.2.53.0 D:\AutoCAD_2023_English_Win_64bit\x64\acad\acad.acngen C:\Program Files\Autodesk\AutoCAD 2023" 
+[Info] Action: install
+[Info] Assembly Version: 24.2.53.0
+[Info] AcNGEN File: D:\AutoCAD_2023_English_Win_64bit\x64\acad\acad.acngen
+[Info] Install Location: C:\Program Files\Autodesk\AutoCAD 2023
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\AdWindows.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\AdApplicationFrame.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\AdUIMgd.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\AdUiPalettes.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\AcWindows.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\accoremgd.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\acdbmgd.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\acmgd.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\AcCui.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\AcLayer.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\AcCloudRender.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\Autodesk.AutoCAD.Interop.Common.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\Autodesk.AutoCAD.Interop.dll" /queue:1 /NoDependencies
+[Info] > "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe" install "C:\Program Files\Autodesk\AutoCAD 2023\mfcmifc80.dll" /queue:1 /NoDependencies

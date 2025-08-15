@@ -1,0 +1,37 @@
+Failed to find SSO server app AdSSO.exe in the following paths:
+C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent
+Failed to find SSO server app AdSSO.exe in the following paths:
+C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent
+Failed to find SSO server app AdSSO.exe in the following paths:
+C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent
+Failed to find version compatibility file SSOVersionCompatibility.config in the following paths:
+%SSOServerAppPath%
+Version compatibility file SSOVersionCompatibility.config not found
+Failed to find compatible client plugin version for AdSSOServices version 13.7.7.1807 since version compatibility file SSOVersionCompatibility.config is not found
+Client plugin module not found: 
+AdSSOServices.dll module loaded (Version: 13.7.7.1807 Config: x64-Release File: C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent/AdSSOServices.dll)
+Searching for client config file SSOClient.config in the following paths:
+C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent
+Found client config file at C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent/SSOClient.config
+Loading client config file C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent/SSOClient.config
+Unable to get AdSSO path from registry, failed with error: 2
+Searching for SSO server app AdSSO.exe in the following paths:
+C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent
+Failed to find SSO server app AdSSO.exe in the following paths:
+C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent
+Searching for version compatibility file SSOVersionCompatibility.config in the following paths:
+%SSOServerAppPath%
+Searching for SSO server app AdSSO.exe in the following paths:
+C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent
+Failed to find SSO server app AdSSO.exe in the following paths:
+C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent
+Searching for SSO server app AdSSO.exe in the following paths:
+C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent
+Failed to find SSO server app AdSSO.exe in the following paths:
+C:/Program Files (x86)/Common Files/Autodesk Shared/AdskLicensing/15.1.0.12339/AdskLicensingAgent
+Failed to find version compatibility file SSOVersionCompatibility.config in the following paths:
+%SSOServerAppPath%
+Searching for compatible client plugin version for AdSSOServices version 13.7.7.1807 in version compatibility file SSOVersionCompatibility.config
+Version compatibility file SSOVersionCompatibility.config not found
+Failed to find compatible client plugin version for AdSSOServices version 13.7.7.1807 since version compatibility file SSOVersionCompatibility.config is not found
+Client plugin module not found: 
