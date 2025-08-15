@@ -537892,3 +537892,47 @@ C:/Program Files/Autodesk/AdskIdentityManager/1.12.0.7
 2025-08-15T01:19:56.322Z [AdskIdentityManager:632, 12600] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953:0,000,013,EAA,D12,900: Disconnecting client since client closed the connection. Error: 2: End of file [asio.misc:2]
 2025-08-15T01:19:56.322Z [AdskIdentityManager:632, 12600] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953: Client disconnected. 0 client(s) connected currently.
 2025-08-15T01:20:02.077Z [AdskIdentityManager:632, 7368] [IdIPCServer.Ipc INFO] Server info written to shared memory IDSDKIpcServers-v2. Process name: Autodesk.IDSDK.DefaultProcess-v2, Server name: Autodesk.IDSDK.DefaultServer-v2.Events, Last request time: 2025-08-15T01:20:02Z (1755220802)
+2025-08-15T01:20:16.472Z [AdskIdentityManager:632, 3384] [IdIPCServer INFO] Found AdSSO server app at C:\Program Files\Autodesk\Autodesk AdSSO\
+2025-08-15T01:20:21.179Z [AdskAccessCore:604, 11556] [IdSDKPlugin INFO] Preparing to send request HeartBeat
+2025-08-15T01:20:21.180Z [AdskAccessCore:604, 11556] [IdSDKPlugin INFO] IPC use the timed mutex, the timeout duration is: 3000ms
+2025-08-15T01:20:21.340Z [AdskAccessCore:604, 11556] [IdSDKPlugin INFO] Sending request HeartBeat with 15s timeout
+2025-08-15T01:20:21.379Z [AdskAccessCore:604, 16560] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:0:0:0000020DEB74DA10: Querying server info in shared memory to connect
+2025-08-15T01:20:21.438Z [AdskAccessCore:604, 16560] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:632:0:0000020DEB74DA10: Shared dir path used for IPC: C:\ProgramData/Autodesk/IDSDK/6C5F615F6D/interprocess/88000000_D20A0000
+2025-08-15T01:20:21.438Z [AdskAccessCore:604, 16560] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:632:0:0000020DEB74DA10: Connecting to server at port 50953
+2025-08-15T01:20:21.439Z [AdskIdentityManager:632, 12688] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953: Client is connecting
+2025-08-15T01:20:21.439Z [AdskAccessCore:604, 16560] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:632:50953:0000020DEB74DA10: Connected to server at port 50953
+2025-08-15T01:20:21.439Z [AdskIdentityManager:632, 12688] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953: Client connected. 1 client(s) connected currently.
+2025-08-15T01:20:21.439Z [AdskAccessCore:604, 11556] [IdSDKPlugin INFO] Finished request without response HeartBeat.
+2025-08-15T01:20:21.439Z [AdskIdentityManager:632, 12688] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953: Starting async call to listen for new connection
+2025-08-15T01:20:21.442Z [AdskIdentityManager:632, 12600] [IdIPCServer.Ipc INFO] Server info written to shared memory IDSDKIpcServers-v2. Process name: Autodesk.IDSDK.DefaultProcess-v2, Server name: Autodesk.IDSDK.DefaultServer-v2, Last request time: 2025-08-15T01:20:21Z (1755220821)
+2025-08-15T01:20:21.442Z [AdskIdentityManager:632, 12600] [IdIPCServer INFO] Request HeartBeat received from product AdskAccessCore::604:18810575870720002
+2025-08-15T01:20:21.442Z [AdskIdentityManager:632, 12600] [IdServicesCore.Refresher INFO] : IdServicesMgr::HeartBeat called
+2025-08-15T01:20:21.442Z [AdskIdentityManager:632, 12600] [IdServicesCore.Session INFO] Failed to refresh token. Not logged in.
+2025-08-15T01:20:21.442Z [AdskIdentityManager:632, 12600] [IdIPCServer INFO] Request HeartBeat finished from product AdskAccessCore::604:18810575870720002
+2025-08-15T01:20:22.291Z [AdskIdentityManager:632, 10212] [IdIPCServer.Ipc INFO] Server info written to shared memory IDSDKIpcServers-v2. Process name: Autodesk.IDSDK.DefaultProcess-v2, Server name: Autodesk.IDSDK.DefaultServer-v2.Events, Last request time: 2025-08-15T01:20:22Z (1755220822)
+2025-08-15T01:20:26.584Z [AdskAccessCore:604, 16560] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:632:50953:0000020DEB74DA10: Disconnecting connection and ending connection thread since connection has been idle for 5s
+2025-08-15T01:20:26.584Z [AdskAccessCore:604, 16560] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:632:50953:0000020DEB74DA10: Disconnecting from server at port 50953
+2025-08-15T01:20:26.584Z [AdskIdentityManager:632, 12600] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953:0,000,013,EAA,D13,6E0: Disconnecting client since client closed the connection. Error: 2: End of file [asio.misc:2]
+2025-08-15T01:20:26.584Z [AdskIdentityManager:632, 12600] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953: Client disconnected. 0 client(s) connected currently.
+2025-08-15T01:20:42.586Z [AdskIdentityManager:632, 10212] [IdIPCServer.Ipc INFO] Server info written to shared memory IDSDKIpcServers-v2. Process name: Autodesk.IDSDK.DefaultProcess-v2, Server name: Autodesk.IDSDK.DefaultServer-v2.Events, Last request time: 2025-08-15T01:20:42Z (1755220842)
+2025-08-15T01:20:46.485Z [AdskIdentityManager:632, 3384] [IdIPCServer INFO] Found AdSSO server app at C:\Program Files\Autodesk\Autodesk AdSSO\
+2025-08-15T01:20:51.440Z [AdskAccessCore:604, 11556] [IdSDKPlugin INFO] Preparing to send request HeartBeat
+2025-08-15T01:20:51.493Z [AdskAccessCore:604, 11556] [IdSDKPlugin INFO] IPC use the timed mutex, the timeout duration is: 3000ms
+2025-08-15T01:20:51.499Z [AdskAccessCore:604, 11556] [IdSDKPlugin INFO] Sending request HeartBeat with 15s timeout
+2025-08-15T01:20:51.500Z [AdskAccessCore:604, 16788] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:0:0:0000020DEB74CB10: Querying server info in shared memory to connect
+2025-08-15T01:20:51.518Z [AdskAccessCore:604, 16788] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:632:0:0000020DEB74CB10: Shared dir path used for IPC: C:\ProgramData/Autodesk/IDSDK/6C5F615F6D/interprocess/88000000_D20A0000
+2025-08-15T01:20:51.518Z [AdskAccessCore:604, 16788] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:632:0:0000020DEB74CB10: Connecting to server at port 50953
+2025-08-15T01:20:51.519Z [AdskIdentityManager:632, 12688] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953: Client is connecting
+2025-08-15T01:20:51.519Z [AdskAccessCore:604, 16788] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:632:50953:0000020DEB74CB10: Connected to server at port 50953
+2025-08-15T01:20:51.519Z [AdskIdentityManager:632, 12688] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953: Client connected. 1 client(s) connected currently.
+2025-08-15T01:20:51.519Z [AdskAccessCore:604, 11556] [IdSDKPlugin INFO] Finished request without response HeartBeat.
+2025-08-15T01:20:51.519Z [AdskIdentityManager:632, 12688] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953: Starting async call to listen for new connection
+2025-08-15T01:20:51.532Z [AdskIdentityManager:632, 6972] [IdIPCServer.Ipc INFO] Server info written to shared memory IDSDKIpcServers-v2. Process name: Autodesk.IDSDK.DefaultProcess-v2, Server name: Autodesk.IDSDK.DefaultServer-v2, Last request time: 2025-08-15T01:20:51Z (1755220851)
+2025-08-15T01:20:51.533Z [AdskIdentityManager:632, 6972] [IdIPCServer INFO] Request HeartBeat received from product AdskAccessCore::604:18810575870720002
+2025-08-15T01:20:51.533Z [AdskIdentityManager:632, 6972] [IdServicesCore.Refresher INFO] : IdServicesMgr::HeartBeat called
+2025-08-15T01:20:51.533Z [AdskIdentityManager:632, 6972] [IdServicesCore.Session INFO] Failed to refresh token. Not logged in.
+2025-08-15T01:20:51.534Z [AdskIdentityManager:632, 6972] [IdIPCServer INFO] Request HeartBeat finished from product AdskAccessCore::604:18810575870720002
+2025-08-15T01:20:56.564Z [AdskAccessCore:604, 16788] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:632:50953:0000020DEB74CB10: Disconnecting connection and ending connection thread since connection has been idle for 5s
+2025-08-15T01:20:56.564Z [AdskAccessCore:604, 16788] [IdSDKPlugin.Ipc INFO] Client:Autodesk.IDSDK.DefaultServer-v2:632:50953:0000020DEB74CB10: Disconnecting from server at port 50953
+2025-08-15T01:20:56.578Z [AdskIdentityManager:632, 12600] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953:0,000,013,EAA,D11,D70: Disconnecting client since client closed the connection. Error: 2: End of file [asio.misc:2]
+2025-08-15T01:20:56.579Z [AdskIdentityManager:632, 12600] [IdIPCServer.Ipc INFO] Server:Autodesk.IDSDK.DefaultServer-v2:632:50953: Client disconnected. 0 client(s) connected currently.
